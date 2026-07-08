@@ -37,7 +37,7 @@ python ingest_gemini.py
 
 ### 2''. Hoặc miễn phí — Ollama
 ```bash
-ollama pull qwen2.5:7b && ollama pull bge-m3
+ollama pull qwen2.5:3b && ollama pull bge-m3
 python ingest_ollama_free.py
 ```
 
