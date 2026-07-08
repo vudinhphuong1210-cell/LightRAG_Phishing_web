@@ -1,0 +1,1790 @@
+{
+  "doc-ad84a1fbe13be923-chunk-000": {
+    "tokens": 72,
+    "content": "The website actiup.net is a live, active Vietnamese website (network domain, top-level domain .net). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://actiup.net/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-ad84a1fbe13be923",
+    "file_path": "actiup.net",
+    "llm_cache_list": [
+      "default:extract:c56cc71642ff6751c116e0215ed3462b"
+    ],
+    "create_time": 1783512195,
+    "update_time": 1783512201,
+    "_id": "doc-ad84a1fbe13be923-chunk-000"
+  },
+  "doc-872abca4f7373bdd-chunk-000": {
+    "tokens": 76,
+    "content": "The website ascoseco.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://ascoseco.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-872abca4f7373bdd",
+    "file_path": "ascoseco.vn",
+    "llm_cache_list": [
+      "default:extract:21cc284de380e2dfd2c51fc9f33b67b5"
+    ],
+    "create_time": 1783512195,
+    "update_time": 1783512212,
+    "_id": "doc-872abca4f7373bdd-chunk-000"
+  },
+  "doc-a5cc527c9c3aeaa7-chunk-000": {
+    "tokens": 85,
+    "content": "The website baolam.caobang.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baolam.caobang.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a5cc527c9c3aeaa7",
+    "file_path": "baolam.caobang.gov.vn",
+    "llm_cache_list": [
+      "default:extract:8518e575f1fc6bf7dde712684748bee3"
+    ],
+    "create_time": 1783512195,
+    "update_time": 1783512226,
+    "_id": "doc-a5cc527c9c3aeaa7-chunk-000"
+  },
+  "doc-552b248f6214b673-chunk-000": {
+    "tokens": 85,
+    "content": "The website baotang.thanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baotang.thanhhoa.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-552b248f6214b673",
+    "file_path": "baotang.thanhhoa.gov.vn",
+    "llm_cache_list": [
+      "default:extract:d74ae7cf6f1421926ca3ea5ac1c5eab2"
+    ],
+    "create_time": 1783512203,
+    "update_time": 1783512233,
+    "_id": "doc-552b248f6214b673-chunk-000"
+  },
+  "doc-a18f860641b220ca-chunk-000": {
+    "tokens": 88,
+    "content": "The website antoanthongtinhaiphong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://antoanthongtinhaiphong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a18f860641b220ca",
+    "file_path": "antoanthongtinhaiphong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:f4c6a9e7e375815170393d560ac3572d"
+    ],
+    "create_time": 1783512214,
+    "update_time": 1783512244,
+    "_id": "doc-a18f860641b220ca-chunk-000"
+  },
+  "doc-25451a36483eecf4-chunk-000": {
+    "tokens": 126,
+    "content": "The website bctcnn.vst.mof.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bctcnn.vst.mof.gov.vn/frontend/faces/DVCTKT, with a valid TLS/SSL certificate. Accessing bctcnn.vst.mof.gov.vn redirects to https://bctcnn.vst.mof.gov.vn/frontend/faces/DVCTKT. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-25451a36483eecf4",
+    "file_path": "bctcnn.vst.mof.gov.vn",
+    "llm_cache_list": [
+      "default:extract:91cb9653e19f1b56364ae05723f61b73"
+    ],
+    "create_time": 1783512228,
+    "update_time": 1783512256,
+    "_id": "doc-25451a36483eecf4-chunk-000"
+  },
+  "doc-7682b14ad2750b8e-chunk-000": {
+    "tokens": 85,
+    "content": "The website benhviendakhoavandinh.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhviendakhoavandinh.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-7682b14ad2750b8e",
+    "file_path": "benhviendakhoavandinh.vn",
+    "llm_cache_list": [
+      "default:extract:bf5a40adc0055569276ae841a4f1ae2a"
+    ],
+    "create_time": 1783512235,
+    "update_time": 1783512280,
+    "_id": "doc-7682b14ad2750b8e-chunk-000"
+  },
+  "doc-2ab452fb3bc77863-chunk-000": {
+    "tokens": 93,
+    "content": "The website amaassn.org is a live, active Vietnamese website (organization domain, top-level domain .org). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://www.amaassn.org/, with a valid TLS/SSL certificate. Accessing amaassn.org redirects to https://www.amaassn.org/. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-2ab452fb3bc77863",
+    "file_path": "amaassn.org",
+    "llm_cache_list": [
+      "default:extract:38f57848c4d1b77cc2cae6259140f6b1"
+    ],
+    "create_time": 1783512246,
+    "update_time": 1783512298,
+    "_id": "doc-2ab452fb3bc77863-chunk-000"
+  },
+  "doc-f50a14ef30cd6454-chunk-000": {
+    "tokens": 85,
+    "content": "The website benhviennoitietthanhhoa.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhviennoitietthanhhoa.com/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-f50a14ef30cd6454",
+    "file_path": "benhviennoitietthanhhoa.com",
+    "llm_cache_list": [
+      "default:extract:c8602ef4aefcd2a8b54c2929f87753e4"
+    ],
+    "create_time": 1783512258,
+    "update_time": 1783512307,
+    "_id": "doc-f50a14ef30cd6454-chunk-000"
+  },
+  "doc-9bc60cb5e08494d8-chunk-000": {
+    "tokens": 77,
+    "content": "The website alipas.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://alipas.com.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-9bc60cb5e08494d8",
+    "file_path": "alipas.com.vn",
+    "llm_cache_list": [
+      "default:extract:df4705fefa82f4ae20fd78b7d1720240"
+    ],
+    "create_time": 1783512282,
+    "update_time": 1783512314,
+    "_id": "doc-9bc60cb5e08494d8-chunk-000"
+  },
+  "doc-f5a18517e45520da-chunk-000": {
+    "tokens": 83,
+    "content": "The website ats.vietnamtourism.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://ats.vietnamtourism.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-f5a18517e45520da",
+    "file_path": "ats.vietnamtourism.gov.vn",
+    "llm_cache_list": [
+      "default:extract:90c2b3c4baf6d9c88584797e2cd6a92f"
+    ],
+    "create_time": 1783512301,
+    "update_time": 1783512328,
+    "_id": "doc-f5a18517e45520da-chunk-000"
+  },
+  "doc-5a34a0decea5dc73-chunk-000": {
+    "tokens": 95,
+    "content": "The website baogiaothong.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baoxaydung.vn/, with a valid TLS/SSL certificate. Accessing baogiaothong.vn redirects to https://baoxaydung.vn/. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-5a34a0decea5dc73",
+    "file_path": "baogiaothong.vn",
+    "llm_cache_list": [
+      "default:extract:13aad1a47a457f0fdead09636bd26cf5"
+    ],
+    "create_time": 1783512310,
+    "update_time": 1783512345,
+    "_id": "doc-5a34a0decea5dc73-chunk-000"
+  },
+  "doc-a688d0ad6521bc9e-chunk-000": {
+    "tokens": 81,
+    "content": "The website benhviendongda.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhviendongda.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a688d0ad6521bc9e",
+    "file_path": "benhviendongda.vn",
+    "llm_cache_list": [
+      "default:extract:69cc361283c50a666f00e45a5fac466c"
+    ],
+    "create_time": 1783512316,
+    "update_time": 1783512356,
+    "_id": "doc-a688d0ad6521bc9e-chunk-000"
+  },
+  "doc-2566f219cdc24af5-chunk-000": {
+    "tokens": 76,
+    "content": "The website anhlinhmkt.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://anhlinhmkt.com/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-2566f219cdc24af5",
+    "file_path": "anhlinhmkt.com",
+    "llm_cache_list": [
+      "default:extract:6664de2abddc2fa4e044d5b9c3e7c542"
+    ],
+    "create_time": 1783512334,
+    "update_time": 1783512363,
+    "_id": "doc-2566f219cdc24af5-chunk-000"
+  },
+  "doc-10265bf4c3807964-chunk-000": {
+    "tokens": 80,
+    "content": "The website baochinhphu.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baochinhphu.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-10265bf4c3807964",
+    "file_path": "baochinhphu.vn",
+    "llm_cache_list": [
+      "default:extract:896a57218b9acafadc2f82ba6960e98b"
+    ],
+    "create_time": 1783512348,
+    "update_time": 1783512379,
+    "_id": "doc-10265bf4c3807964-chunk-000"
+  },
+  "doc-c8b69638d91f5968-chunk-000": {
+    "tokens": 83,
+    "content": "The website benhvienphusanhanoi.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvienphusanhanoi.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-c8b69638d91f5968",
+    "file_path": "benhvienphusanhanoi.vn",
+    "llm_cache_list": [
+      "default:extract:9230b9247e7cf21ed28b919226a368e1"
+    ],
+    "create_time": 1783512365,
+    "update_time": 1783512994,
+    "_id": "doc-c8b69638d91f5968-chunk-000"
+  },
+  "doc-61ae5154759c66ca-chunk-000": {
+    "tokens": 89,
+    "content": "The website benhviendakhoaquangxuong.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhviendakhoaquangxuong.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-61ae5154759c66ca",
+    "file_path": "benhviendakhoaquangxuong.vn",
+    "llm_cache_list": [
+      "default:extract:ba074d7e472345c201eb6268aa4f0ff9"
+    ],
+    "create_time": 1783512979,
+    "update_time": 1783513014,
+    "_id": "doc-61ae5154759c66ca-chunk-000"
+  },
+  "doc-35a30896c07fa2ad-chunk-000": {
+    "tokens": 76,
+    "content": "The website baoquocte.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baoquocte.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-35a30896c07fa2ad",
+    "file_path": "baoquocte.vn",
+    "llm_cache_list": [
+      "default:extract:9ccb312c02a8164f81055fa65979a2d3"
+    ],
+    "create_time": 1783513002,
+    "update_time": 1783513020,
+    "_id": "doc-35a30896c07fa2ad-chunk-000"
+  },
+  "doc-fa4fc262d147ebdc-chunk-000": {
+    "tokens": 85,
+    "content": "The website benhviendakhoasontay.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhviendakhoasontay.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-fa4fc262d147ebdc",
+    "file_path": "benhviendakhoasontay.vn",
+    "llm_cache_list": [
+      "default:extract:65b863b6b8e70cc12ded8a7a2b38495d"
+    ],
+    "create_time": 1783513005,
+    "update_time": 1783513036,
+    "_id": "doc-fa4fc262d147ebdc-chunk-000"
+  },
+  "doc-ded19f0cf2ac7a95-chunk-000": {
+    "tokens": 74,
+    "content": "The website apfoodsvn.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://apfoodsvn.com/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-ded19f0cf2ac7a95",
+    "file_path": "apfoodsvn.com",
+    "llm_cache_list": [
+      "default:extract:79b1fde25e9a5e401092b2f3ee56ba81"
+    ],
+    "create_time": 1783513016,
+    "update_time": 1783513048,
+    "_id": "doc-ded19f0cf2ac7a95-chunk-000"
+  },
+  "doc-849eb76d1c05a33f-chunk-000": {
+    "tokens": 78,
+    "content": "The website baohaiphong.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baohaiphong.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-849eb76d1c05a33f",
+    "file_path": "baohaiphong.vn",
+    "llm_cache_list": [
+      "default:extract:17dcdd79715f87702cdfaaee9a951837"
+    ],
+    "create_time": 1783513022,
+    "update_time": 1783513058,
+    "_id": "doc-849eb76d1c05a33f-chunk-000"
+  },
+  "doc-7afabcee470aa9f7-chunk-000": {
+    "tokens": 75,
+    "content": "The website 1001gr.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://1001gr.com/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-7afabcee470aa9f7",
+    "file_path": "1001gr.com",
+    "llm_cache_list": [
+      "default:extract:f82c0e51826c629524ca1f82ea9d26ba"
+    ],
+    "create_time": 1783513038,
+    "update_time": 1783513064,
+    "_id": "doc-7afabcee470aa9f7-chunk-000"
+  },
+  "doc-2c869784d15c17d0-chunk-000": {
+    "tokens": 87,
+    "content": "The website anlao.haiphong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://anlao.haiphong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-2c869784d15c17d0",
+    "file_path": "anlao.haiphong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:5dd415a1b68309a9a96051f0cea5b49c"
+    ],
+    "create_time": 1783513051,
+    "update_time": 1783513068,
+    "_id": "doc-2c869784d15c17d0-chunk-000"
+  },
+  "doc-967d769969397d1d-chunk-000": {
+    "tokens": 80,
+    "content": "The website anhoa.kimson.ninhbinh.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://anhoa.kimson.ninhbinh.gov.vn/ (scheme: http). This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-967d769969397d1d",
+    "file_path": "anhoa.kimson.ninhbinh.gov.vn",
+    "llm_cache_list": [
+      "default:extract:e11fb9937d9a5a9e25fa494a447b92a8"
+    ],
+    "create_time": 1783513060,
+    "update_time": 1783513079,
+    "_id": "doc-967d769969397d1d-chunk-000"
+  },
+  "doc-e763c2dba4fe052c-chunk-000": {
+    "tokens": 78,
+    "content": "The website baoquangtri.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baoquangtri.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-e763c2dba4fe052c",
+    "file_path": "baoquangtri.vn",
+    "llm_cache_list": [
+      "default:extract:e182d8d251b550b2e77240d822973549"
+    ],
+    "create_time": 1783513071,
+    "update_time": 1783513102,
+    "_id": "doc-e763c2dba4fe052c-chunk-000"
+  },
+  "doc-f831eb062cd03874-chunk-000": {
+    "tokens": 80,
+    "content": "The website baoquangngai.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baoquangngai.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-f831eb062cd03874",
+    "file_path": "baoquangngai.vn",
+    "llm_cache_list": [
+      "default:extract:d9a5dd186e58b08055fb77be3796a4f6"
+    ],
+    "create_time": 1783513075,
+    "update_time": 1783513106,
+    "_id": "doc-f831eb062cd03874-chunk-000"
+  },
+  "doc-2b202d47040fb93f-chunk-000": {
+    "tokens": 87,
+    "content": "The website benhviendakhoahoaiduc.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhviendakhoahoaiduc.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-2b202d47040fb93f",
+    "file_path": "benhviendakhoahoaiduc.vn",
+    "llm_cache_list": [
+      "default:extract:43bf54d5e527be6f4f4f5d40a204671a"
+    ],
+    "create_time": 1783513082,
+    "update_time": 1783513116,
+    "_id": "doc-2b202d47040fb93f-chunk-000"
+  },
+  "doc-3e5deaea04f3ec3a-chunk-000": {
+    "tokens": 83,
+    "content": "The website attp.thanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://attp.thanhhoa.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-3e5deaea04f3ec3a",
+    "file_path": "attp.thanhhoa.gov.vn",
+    "llm_cache_list": [
+      "default:extract:a31efdb459b8a7b7e5c6abc6bcdfd7ec"
+    ],
+    "create_time": 1783513104,
+    "update_time": 1783513129,
+    "_id": "doc-3e5deaea04f3ec3a-chunk-000"
+  },
+  "doc-3d937b77adbe255a-chunk-000": {
+    "tokens": 85,
+    "content": "The website baolac.caobang.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baolac.caobang.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-3d937b77adbe255a",
+    "file_path": "baolac.caobang.gov.vn",
+    "llm_cache_list": [
+      "default:extract:2f5cbe77d3511eb38787fd21055b6c63"
+    ],
+    "create_time": 1783513108,
+    "update_time": 1783513139,
+    "_id": "doc-3d937b77adbe255a-chunk-000"
+  },
+  "doc-1bb0acd0b8efe587-chunk-000": {
+    "tokens": 87,
+    "content": "The website benhviendkkvngoclac.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhviendkkvngoclac.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-1bb0acd0b8efe587",
+    "file_path": "benhviendkkvngoclac.vn",
+    "llm_cache_list": [
+      "default:extract:c2523dda83a93e0b3cdfba270cb45e52"
+    ],
+    "create_time": 1783513119,
+    "update_time": 1783513152,
+    "_id": "doc-1bb0acd0b8efe587-chunk-000"
+  },
+  "doc-64fb0627b58d6d09-chunk-000": {
+    "tokens": 77,
+    "content": "The website antv.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://antv.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-64fb0627b58d6d09",
+    "file_path": "antv.gov.vn",
+    "llm_cache_list": [
+      "default:extract:095a5736b7be189735fd2fd5768eddba"
+    ],
+    "create_time": 1783513133,
+    "update_time": 1783513164,
+    "_id": "doc-64fb0627b58d6d09-chunk-000"
+  },
+  "doc-9e424365f1135b22-chunk-000": {
+    "tokens": 76,
+    "content": "The website amis.misa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://amis.misa.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-9e424365f1135b22",
+    "file_path": "amis.misa.vn",
+    "llm_cache_list": [
+      "default:extract:c75123dd858bbcc989f5253f63e6111f"
+    ],
+    "create_time": 1783513158,
+    "update_time": 1783513173,
+    "_id": "doc-9e424365f1135b22-chunk-000"
+  },
+  "doc-32025ef867b9ee62-chunk-000": {
+    "tokens": 85,
+    "content": "The website bandantoc.caobang.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bandantoc.caobang.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-32025ef867b9ee62",
+    "file_path": "bandantoc.caobang.gov.vn",
+    "llm_cache_list": [
+      "default:extract:1ccc1d3f5d13b866b1a41f8ce48c34a1"
+    ],
+    "create_time": 1783513161,
+    "update_time": 1783513188,
+    "_id": "doc-32025ef867b9ee62-chunk-000"
+  },
+  "doc-bbbebd7b3f5dd91d-chunk-000": {
+    "tokens": 79,
+    "content": "The website angelagold.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://angelagold.com.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-bbbebd7b3f5dd91d",
+    "file_path": "angelagold.com.vn",
+    "llm_cache_list": [
+      "default:extract:d327eee755f4adc89c5929946c8b3e7b"
+    ],
+    "create_time": 1783513175,
+    "update_time": 1783513801,
+    "_id": "doc-bbbebd7b3f5dd91d-chunk-000"
+  },
+  "doc-25f4fbb0eb09c0a1-chunk-000": {
+    "tokens": 76,
+    "content": "The website baophutho.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baophutho.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-25f4fbb0eb09c0a1",
+    "file_path": "baophutho.vn",
+    "llm_cache_list": [
+      "default:extract:4d76e3dc61a5830e534533bfbc07c399"
+    ],
+    "create_time": 1783513789,
+    "update_time": 1783513820,
+    "_id": "doc-25f4fbb0eb09c0a1-chunk-000"
+  },
+  "doc-aea3bf21ffd12284-chunk-000": {
+    "tokens": 85,
+    "content": "The website baoloc.lamdong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baoloc.lamdong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-aea3bf21ffd12284",
+    "file_path": "baoloc.lamdong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:3c011163a346c55c68ef199541d3dcd7"
+    ],
+    "create_time": 1783513809,
+    "update_time": 1783513829,
+    "_id": "doc-aea3bf21ffd12284-chunk-000"
+  },
+  "doc-a2cf985831eaec4f-chunk-000": {
+    "tokens": 76,
+    "content": "The website baodanang.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baodanang.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a2cf985831eaec4f",
+    "file_path": "baodanang.vn",
+    "llm_cache_list": [
+      "default:extract:25ec64f162e2ba52f626362af9822066"
+    ],
+    "create_time": 1783513812,
+    "update_time": 1783513844,
+    "_id": "doc-a2cf985831eaec4f-chunk-000"
+  },
+  "doc-4ae6b7d220967dde-chunk-000": {
+    "tokens": 80,
+    "content": "The website baotangdanang.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baotangdanang.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-4ae6b7d220967dde",
+    "file_path": "baotangdanang.vn",
+    "llm_cache_list": [
+      "default:extract:b6dfece17ede31a0f99425b0c4c9e57e"
+    ],
+    "create_time": 1783513824,
+    "update_time": 1783513858,
+    "_id": "doc-4ae6b7d220967dde-chunk-000"
+  },
+  "doc-ec5950921691ee86-chunk-000": {
+    "tokens": 83,
+    "content": "The website benhviendalieuthanhhoa.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhviendalieuthanhhoa.com/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-ec5950921691ee86",
+    "file_path": "benhviendalieuthanhhoa.com",
+    "llm_cache_list": [
+      "default:extract:e2b181874c9445d613ce783855776891"
+    ],
+    "create_time": 1783513832,
+    "update_time": 1783513864,
+    "_id": "doc-ec5950921691ee86-chunk-000"
+  },
+  "doc-4b5b88af3bf1abae-chunk-000": {
+    "tokens": 79,
+    "content": "The website bachthong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bachthong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-4b5b88af3bf1abae",
+    "file_path": "bachthong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:b6eec5d003b06ddbae28b8534eb4df0a"
+    ],
+    "create_time": 1783513851,
+    "update_time": 1783513874,
+    "_id": "doc-4b5b88af3bf1abae-chunk-000"
+  },
+  "doc-822ef6d98b2c1fd5-chunk-000": {
+    "tokens": 79,
+    "content": "The website benhvienhadong.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvienhadong.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-822ef6d98b2c1fd5",
+    "file_path": "benhvienhadong.vn",
+    "llm_cache_list": [
+      "default:extract:b79f4421b684dc9757770d4606a04d72"
+    ],
+    "create_time": 1783513860,
+    "update_time": 1783513882,
+    "_id": "doc-822ef6d98b2c1fd5-chunk-000"
+  },
+  "doc-33b1db841de76bc5-chunk-000": {
+    "tokens": 78,
+    "content": "The website anninhthudo.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://anninhthudo.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-33b1db841de76bc5",
+    "file_path": "anninhthudo.vn",
+    "llm_cache_list": [
+      "default:extract:30eb4c5fd0955cbde3e18867a41a6966"
+    ],
+    "create_time": 1783513866,
+    "update_time": 1783513892,
+    "_id": "doc-33b1db841de76bc5-chunk-000"
+  },
+  "doc-e8e63098e28d1970-chunk-000": {
+    "tokens": 77,
+    "content": "The website benhvien199.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvien199.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-e8e63098e28d1970",
+    "file_path": "benhvien199.vn",
+    "llm_cache_list": [
+      "default:extract:f99b86c9f803cd01159f134107d589b1"
+    ],
+    "create_time": 1783513878,
+    "update_time": 1783513898,
+    "_id": "doc-e8e63098e28d1970-chunk-000"
+  },
+  "doc-e0c9038a3253135e-chunk-000": {
+    "tokens": 87,
+    "content": "The website baocao.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baocao.vinhlong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-e0c9038a3253135e",
+    "file_path": "baocao.vinhlong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:d4fcc4f75e38c85aff2df62e254aaa22"
+    ],
+    "create_time": 1783513884,
+    "update_time": 1783513914,
+    "_id": "doc-e0c9038a3253135e-chunk-000"
+  },
+  "doc-726f050eee468a7c-chunk-000": {
+    "tokens": 92,
+    "content": "The website benhviencamranh.khanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhviencamranh.khanhhoa.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-726f050eee468a7c",
+    "file_path": "benhviencamranh.khanhhoa.gov.vn",
+    "llm_cache_list": [
+      "default:extract:eab6e251c0e55837f5b7b424bc668219"
+    ],
+    "create_time": 1783513895,
+    "update_time": 1783513923,
+    "_id": "doc-726f050eee468a7c-chunk-000"
+  },
+  "doc-642ee8fb62672e69-chunk-000": {
+    "tokens": 118,
+    "content": "The website baocao.moj.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baocao.moj.gov.vn/Account/Login?returnUrl=/, with a valid TLS/SSL certificate. Accessing baocao.moj.gov.vn redirects to https://baocao.moj.gov.vn/Account/Login?returnUrl=/. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-642ee8fb62672e69",
+    "file_path": "baocao.moj.gov.vn",
+    "llm_cache_list": [
+      "default:extract:d3e033309172c5e6869d59984ed48070"
+    ],
+    "create_time": 1783513901,
+    "update_time": 1783513941,
+    "_id": "doc-642ee8fb62672e69-chunk-000"
+  },
+  "doc-1a0f469fe5359528-chunk-000": {
+    "tokens": 103,
+    "content": "The website baoholaodongtot.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://www.baoholaodongtot.com/, with a valid TLS/SSL certificate. Accessing baoholaodongtot.com redirects to https://www.baoholaodongtot.com/. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-1a0f469fe5359528",
+    "file_path": "baoholaodongtot.com",
+    "llm_cache_list": [
+      "default:extract:62ff97b8d06c8947a3405262099bc234"
+    ],
+    "create_time": 1783513932,
+    "update_time": 1783514550,
+    "_id": "doc-1a0f469fe5359528-chunk-000"
+  },
+  "doc-71448b9b84fb28ae-chunk-000": {
+    "tokens": 101,
+    "content": "The website baothuathienhue.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://huengaynay.vn/, with a valid TLS/SSL certificate. Accessing baothuathienhue.vn redirects to https://huengaynay.vn/. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-71448b9b84fb28ae",
+    "file_path": "baothuathienhue.vn",
+    "llm_cache_list": [
+      "default:extract:c6f0f744d1b005ce4659d7591e5d9066"
+    ],
+    "create_time": 1783514560,
+    "update_time": 1783514576,
+    "_id": "doc-71448b9b84fb28ae-chunk-000"
+  },
+  "doc-4c5e6435e42ca3ca-chunk-000": {
+    "tokens": 85,
+    "content": "The website baolam.lamdong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baolam.lamdong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-4c5e6435e42ca3ca",
+    "file_path": "baolam.lamdong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:652966590d89d9b23d413a90ab5d6f89"
+    ],
+    "create_time": 1783514561,
+    "update_time": 1783514584,
+    "_id": "doc-4c5e6435e42ca3ca-chunk-000"
+  },
+  "doc-adafd51d6de21c11-chunk-000": {
+    "tokens": 86,
+    "content": "The website antoanthucphamlamdong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://antoanthucphamlamdong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-adafd51d6de21c11",
+    "file_path": "antoanthucphamlamdong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:88d31a0182b3acd289f48ee46cd38cc3"
+    ],
+    "create_time": 1783514562,
+    "update_time": 1783514598,
+    "_id": "doc-adafd51d6de21c11-chunk-000"
+  },
+  "doc-20fa7307e419e6b1-chunk-000": {
+    "tokens": 80,
+    "content": "The website batdongsanbaria.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://batdongsanbaria.com/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-20fa7307e419e6b1",
+    "file_path": "batdongsanbaria.com",
+    "llm_cache_list": [
+      "default:extract:7f83011a484160424dbbef024b50f0af"
+    ],
+    "create_time": 1783514578,
+    "update_time": 1783514606,
+    "_id": "doc-20fa7307e419e6b1-chunk-000"
+  },
+  "doc-b1b666d3046217b8-chunk-000": {
+    "tokens": 82,
+    "content": "The website bqlctgtqng.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bqlctgtqng.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-b1b666d3046217b8",
+    "file_path": "bqlctgtqng.vn",
+    "llm_cache_list": [
+      "default:extract:2df7c772eceab1d82e06ff1cce8bd922"
+    ],
+    "create_time": 1783514587,
+    "update_time": 1783514612,
+    "_id": "doc-b1b666d3046217b8-chunk-000"
+  },
+  "doc-e0116f2f76b2ea41-chunk-000": {
+    "tokens": 75,
+    "content": "The website bod.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bod.com.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-e0116f2f76b2ea41",
+    "file_path": "bod.com.vn",
+    "llm_cache_list": [
+      "default:extract:62b33ef493692f3e831adba59370d965"
+    ],
+    "create_time": 1783514600,
+    "update_time": 1783514618,
+    "_id": "doc-e0116f2f76b2ea41-chunk-000"
+  },
+  "doc-c947ad0c78451447-chunk-000": {
+    "tokens": 89,
+    "content": "The website bvhoaphu.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvhoaphu.vinhlong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-c947ad0c78451447",
+    "file_path": "bvhoaphu.vinhlong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:3a290939e6f6c07a5124dab8963d30d1"
+    ],
+    "create_time": 1783514608,
+    "update_time": 1783514628,
+    "_id": "doc-c947ad0c78451447-chunk-000"
+  },
+  "doc-119890c59d31a045-chunk-000": {
+    "tokens": 86,
+    "content": "The website benhvienkhanhhoa.org.vn is a live, active Vietnamese website (Vietnamese organization domain, top-level domain .org.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvienkhanhhoa.org.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-119890c59d31a045",
+    "file_path": "benhvienkhanhhoa.org.vn",
+    "llm_cache_list": [
+      "default:extract:4fcbdb519470bf4ade99096e33d2340c"
+    ],
+    "create_time": 1783514614,
+    "update_time": 1783514636,
+    "_id": "doc-119890c59d31a045-chunk-000"
+  },
+  "doc-2659b627ac95e2bb-chunk-000": {
+    "tokens": 80,
+    "content": "The website bvdkhoanghoa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvdkhoanghoa.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-2659b627ac95e2bb",
+    "file_path": "bvdkhoanghoa.vn",
+    "llm_cache_list": [
+      "default:extract:8b498723533dce4c30e6ab47c51e2158"
+    ],
+    "create_time": 1783514620,
+    "update_time": 1783514642,
+    "_id": "doc-2659b627ac95e2bb-chunk-000"
+  },
+  "doc-a2fa8c722e356bef-chunk-000": {
+    "tokens": 87,
+    "content": "The website bvckmat.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvckmat.vinhlong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a2fa8c722e356bef",
+    "file_path": "bvckmat.vinhlong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:ce86b2f53ea087da0461e48837fc85c0"
+    ],
+    "create_time": 1783514631,
+    "update_time": 1783514650,
+    "_id": "doc-a2fa8c722e356bef-chunk-000"
+  },
+  "doc-ae6a766a2ba0da75-chunk-000": {
+    "tokens": 80,
+    "content": "The website bvnhietdoikh.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvnhietdoikh.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-ae6a766a2ba0da75",
+    "file_path": "bvnhietdoikh.vn",
+    "llm_cache_list": [
+      "default:extract:5740632670ad762bdac04b382c54507d"
+    ],
+    "create_time": 1783514638,
+    "update_time": 1783514660,
+    "_id": "doc-ae6a766a2ba0da75-chunk-000"
+  },
+  "doc-72da5f9ac102a7ea-chunk-000": {
+    "tokens": 92,
+    "content": "The website benhvienninhhoa.khanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvienninhhoa.khanhhoa.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-72da5f9ac102a7ea",
+    "file_path": "benhvienninhhoa.khanhhoa.gov.vn",
+    "llm_cache_list": [
+      "default:extract:dfd361be4e88fcea72f5d0f5e12a57f2"
+    ],
+    "create_time": 1783514644,
+    "update_time": 1783514680,
+    "_id": "doc-72da5f9ac102a7ea-chunk-000"
+  },
+  "doc-83e7ff2a3cfbf4ae-chunk-000": {
+    "tokens": 85,
+    "content": "The website benhvienphusanthanhhoa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvienphusanthanhhoa.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-83e7ff2a3cfbf4ae",
+    "file_path": "benhvienphusanthanhhoa.vn",
+    "llm_cache_list": [
+      "default:extract:7a3de4e101e77867ccfc4ddc624fbc15"
+    ],
+    "create_time": 1783514652,
+    "update_time": 1783514694,
+    "_id": "doc-83e7ff2a3cfbf4ae-chunk-000"
+  },
+  "doc-96cc68fae2531513-chunk-000": {
+    "tokens": 78,
+    "content": "The website bumas.misa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bumas.misa.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-96cc68fae2531513",
+    "file_path": "bumas.misa.vn",
+    "llm_cache_list": [
+      "default:extract:ca1b316b31a69f383f18a1c7e4d7bbae"
+    ],
+    "create_time": 1783514686,
+    "update_time": 1783514700,
+    "_id": "doc-96cc68fae2531513-chunk-000"
+  },
+  "doc-89afc1f304f9434f-chunk-000": {
+    "tokens": 114,
+    "content": "The website bttp.moj.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bttp.moj.gov.vn/portal/trang-chu.html, with a valid TLS/SSL certificate. Accessing bttp.moj.gov.vn redirects to https://bttp.moj.gov.vn/portal/trang-chu.html. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-89afc1f304f9434f",
+    "file_path": "bttp.moj.gov.vn",
+    "llm_cache_list": [
+      "default:extract:5d643280db6a1fd36c25920f48310fbe"
+    ],
+    "create_time": 1783514692,
+    "update_time": 1783514711,
+    "_id": "doc-89afc1f304f9434f-chunk-000"
+  },
+  "doc-0a66feaffcd1f561-chunk-000": {
+    "tokens": 79,
+    "content": "The website bvhttdl.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvhttdl.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-0a66feaffcd1f561",
+    "file_path": "bvhttdl.gov.vn",
+    "llm_cache_list": [
+      "default:extract:08a7c7903c9b539ea25282c46a0dec6f"
+    ],
+    "create_time": 1783514696,
+    "update_time": 1783514722,
+    "_id": "doc-0a66feaffcd1f561-chunk-000"
+  },
+  "doc-8ecc4e5fc12a0fcc-chunk-000": {
+    "tokens": 87,
+    "content": "The website bichdao.tpninhbinh.ninhbinh.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://bichdao.tpninhbinh.ninhbinh.gov.vn/ (scheme: http). This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-8ecc4e5fc12a0fcc",
+    "file_path": "bichdao.tpninhbinh.ninhbinh.gov.vn",
+    "llm_cache_list": [
+      "default:extract:a87a7cba9d7b15eb6ac26c8743a26640"
+    ],
+    "create_time": 1783514703,
+    "update_time": 1783514729,
+    "_id": "doc-8ecc4e5fc12a0fcc-chunk-000"
+  },
+  "doc-5b625e211def9b03-chunk-000": {
+    "tokens": 80,
+    "content": "The website benhvientimhanoi.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvientimhanoi.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-5b625e211def9b03",
+    "file_path": "benhvientimhanoi.vn",
+    "llm_cache_list": [
+      "default:extract:ee47e5e31c53a2f40c2fedd016f17f0a"
+    ],
+    "create_time": 1783514714,
+    "update_time": 1783514736,
+    "_id": "doc-5b625e211def9b03-chunk-000"
+  },
+  "doc-97782ac3af67b112-chunk-000": {
+    "tokens": 75,
+    "content": "The website bepxanh.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bepxanh.com/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-97782ac3af67b112",
+    "file_path": "bepxanh.com",
+    "llm_cache_list": [
+      "default:extract:7146e71fe8cc19b7e0cddc6a9a788d1c"
+    ],
+    "create_time": 1783514725,
+    "update_time": 1783514742,
+    "_id": "doc-97782ac3af67b112-chunk-000"
+  },
+  "doc-26f2e2fa5519ec7f-chunk-000": {
+    "tokens": 87,
+    "content": "The website bqlkkt.gialai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bqlkkt.gialai.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-26f2e2fa5519ec7f",
+    "file_path": "bqlkkt.gialai.gov.vn",
+    "llm_cache_list": [
+      "default:extract:31cb3a9815d399a66905d051d50c34c7"
+    ],
+    "create_time": 1783514731,
+    "update_time": 1783514752,
+    "_id": "doc-26f2e2fa5519ec7f-chunk-000"
+  },
+  "doc-d0c6a624584f021c-chunk-000": {
+    "tokens": 91,
+    "content": "The website benhvientamthan.quangngai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvientamthan.quangngai.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-d0c6a624584f021c",
+    "file_path": "benhvientamthan.quangngai.gov.vn",
+    "llm_cache_list": [
+      "default:extract:4502f51dcf8c4add71b69b06af2a1c07"
+    ],
+    "create_time": 1783514738,
+    "update_time": 1783514762,
+    "_id": "doc-d0c6a624584f021c-chunk-000"
+  },
+  "doc-ce9f08f8b295ebea-chunk-000": {
+    "tokens": 82,
+    "content": "The website benhvientrieuson.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvientrieuson.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-ce9f08f8b295ebea",
+    "file_path": "benhvientrieuson.vn",
+    "llm_cache_list": [
+      "default:extract:db1b2503790edb15d01f58e26af92af6"
+    ],
+    "create_time": 1783514744,
+    "update_time": 1783514775,
+    "_id": "doc-ce9f08f8b295ebea-chunk-000"
+  },
+  "doc-cdb148760f9947e4-chunk-000": {
+    "tokens": 87,
+    "content": "The website benhvienungbuoukhanhhoa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvienungbuoukhanhhoa.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-cdb148760f9947e4",
+    "file_path": "benhvienungbuoukhanhhoa.vn",
+    "llm_cache_list": [
+      "default:extract:ede12b053100fb2b4a8b8dd667b7b3b8"
+    ],
+    "create_time": 1783514754,
+    "update_time": 1783514783,
+    "_id": "doc-cdb148760f9947e4-chunk-000"
+  },
+  "doc-8724b9ff943bfa51-chunk-000": {
+    "tokens": 90,
+    "content": "The website benhviendalieu.khanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhviendalieu.khanhhoa.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-8724b9ff943bfa51",
+    "file_path": "benhviendalieu.khanhhoa.gov.vn",
+    "llm_cache_list": [
+      "default:extract:d58c42c5762018d221f83013a6aa86b2"
+    ],
+    "create_time": 1783514766,
+    "update_time": 1783514903,
+    "_id": "doc-8724b9ff943bfa51-chunk-000"
+  },
+  "doc-82d1e3ac8b538b9e-chunk-000": {
+    "tokens": 76,
+    "content": "The website blog.hub-js.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://blog.hub-js.com/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-82d1e3ac8b538b9e",
+    "file_path": "blog.hub-js.com",
+    "llm_cache_list": [
+      "default:extract:b209b1803c33cf08e220308f8c6bef57"
+    ],
+    "create_time": 1783514777,
+    "update_time": 1783514909,
+    "_id": "doc-82d1e3ac8b538b9e-chunk-000"
+  },
+  "doc-fc2c91ccd0db54df-chunk-000": {
+    "tokens": 85,
+    "content": "The website bvdkkvnhkt.org.vn is a live, active Vietnamese website (Vietnamese organization domain, top-level domain .org.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvdkkvnhkt.org.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-fc2c91ccd0db54df",
+    "file_path": "bvdkkvnhkt.org.vn",
+    "llm_cache_list": [
+      "default:extract:1ef798d757e191e7db81ce9d44120103"
+    ],
+    "create_time": 1783514785,
+    "update_time": 1783514916,
+    "_id": "doc-fc2c91ccd0db54df-chunk-000"
+  },
+  "doc-9c8ef78b0d12f4ce-chunk-000": {
+    "tokens": 82,
+    "content": "The website bpmc.mofa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bpmc.mofa.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-9c8ef78b0d12f4ce",
+    "file_path": "bpmc.mofa.gov.vn",
+    "llm_cache_list": [
+      "default:extract:7f6bbf69b9ae11f73ad068a8ab23ac5a"
+    ],
+    "create_time": 1783514906,
+    "update_time": 1783514923,
+    "_id": "doc-9c8ef78b0d12f4ce-chunk-000"
+  },
+  "doc-68150371c7e04307-chunk-000": {
+    "tokens": 87,
+    "content": "The website bqldagt.lamdong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bqldagt.lamdong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-68150371c7e04307",
+    "file_path": "bqldagt.lamdong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:fd934ad450d00e7f81f2e2732e4a1bd0"
+    ],
+    "create_time": 1783514912,
+    "update_time": 1783514928,
+    "_id": "doc-68150371c7e04307-chunk-000"
+  },
+  "doc-a7d1b306b6d6315c-chunk-000": {
+    "tokens": 80,
+    "content": "The website bqlbdcr.khanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://bqlbdcr.khanhhoa.gov.vn/ (scheme: http). This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a7d1b306b6d6315c",
+    "file_path": "bqlbdcr.khanhhoa.gov.vn",
+    "llm_cache_list": [
+      "default:extract:d2fea145f21f51af4af52ec8a16ac27d"
+    ],
+    "create_time": 1783514918,
+    "update_time": 1783514950,
+    "_id": "doc-a7d1b306b6d6315c-chunk-000"
+  },
+  "doc-ebd33284405c65c8-chunk-000": {
+    "tokens": 93,
+    "content": "The website bvcamthuy.ytethanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvcamthuy.ytethanhhoa.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-ebd33284405c65c8",
+    "file_path": "bvcamthuy.ytethanhhoa.gov.vn",
+    "llm_cache_list": [
+      "default:extract:646b1c3ea2a393795ee7336f74e31067"
+    ],
+    "create_time": 1783514931,
+    "update_time": 1783515555,
+    "_id": "doc-ebd33284405c65c8-chunk-000"
+  },
+  "doc-34dbd33263a610df-chunk-000": {
+    "tokens": 78,
+    "content": "The website bocongan.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bocongan.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-34dbd33263a610df",
+    "file_path": "bocongan.gov.vn",
+    "llm_cache_list": [
+      "default:extract:57e293191e73eb175af4ced9482bd48d"
+    ],
+    "create_time": 1783514953,
+    "update_time": 1783515597,
+    "_id": "doc-34dbd33263a610df-chunk-000"
+  },
+  "doc-91701b40ca2dcee6-chunk-000": {
+    "tokens": 74,
+    "content": "The website bkhost.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bkhost.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-91701b40ca2dcee6",
+    "file_path": "bkhost.vn",
+    "llm_cache_list": [
+      "default:extract:dbf03d2c2ce4a318fe08bdc6422b6142"
+    ],
+    "create_time": 1783515550,
+    "update_time": 1783515646,
+    "_id": "doc-91701b40ca2dcee6-chunk-000"
+  },
+  "doc-6feb4e6590a160a5-chunk-000": {
+    "tokens": 82,
+    "content": "The website benhvienmathanoi.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvienmathanoi.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-6feb4e6590a160a5",
+    "file_path": "benhvienmathanoi.gov.vn",
+    "llm_cache_list": [
+      "default:extract:4ea5440762f659d0d37ab0f89cc02736"
+    ],
+    "create_time": 1783515618,
+    "update_time": 1783515663,
+    "_id": "doc-6feb4e6590a160a5-chunk-000"
+  },
+  "doc-eda069a334999dea-chunk-000": {
+    "tokens": 83,
+    "content": "The website bienhoa.dongnai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bienhoa.dongnai.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-eda069a334999dea",
+    "file_path": "bienhoa.dongnai.gov.vn",
+    "llm_cache_list": [
+      "default:extract:f73d8820f50af39820f281b4f3ea2853"
+    ],
+    "create_time": 1783515619,
+    "update_time": 1783515688,
+    "_id": "doc-eda069a334999dea-chunk-000"
+  },
+  "doc-34d697626ff20256-chunk-000": {
+    "tokens": 80,
+    "content": "The website bvkvnghison.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvkvnghison.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-34d697626ff20256",
+    "file_path": "bvkvnghison.vn",
+    "llm_cache_list": [
+      "default:extract:acfacc5fd6388a36704ce0499f198547"
+    ],
+    "create_time": 1783515676,
+    "update_time": 1783515719,
+    "_id": "doc-34d697626ff20256-chunk-000"
+  },
+  "doc-478f3566ee531925-chunk-000": {
+    "tokens": 78,
+    "content": "The website bvdkmelinh.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvdkmelinh.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-478f3566ee531925",
+    "file_path": "bvdkmelinh.vn",
+    "llm_cache_list": [
+      "default:extract:06b0b6b69c738ce7d773f0ae87c6e9a4"
+    ],
+    "create_time": 1783515680,
+    "update_time": 1783515727,
+    "_id": "doc-478f3566ee531925-chunk-000"
+  },
+  "doc-0f99606266f1ed0f-chunk-000": {
+    "tokens": 72,
+    "content": "The website bvdkquanson.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://bvdkquanson.com.vn/ (scheme: http). This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-0f99606266f1ed0f",
+    "file_path": "bvdkquanson.com.vn",
+    "llm_cache_list": [
+      "default:extract:f92855d265bd929988d9d9651aaf9eb2"
+    ],
+    "create_time": 1783515691,
+    "update_time": 1783515734,
+    "_id": "doc-0f99606266f1ed0f-chunk-000"
+  },
+  "doc-4323f9b4e8a83661-chunk-000": {
+    "tokens": 85,
+    "content": "The website benhvienungbuouthanhhoa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvienungbuouthanhhoa.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-4323f9b4e8a83661",
+    "file_path": "benhvienungbuouthanhhoa.vn",
+    "llm_cache_list": [
+      "default:extract:2873b81d45ba50ef16012f87de3c83ed"
+    ],
+    "create_time": 1783515722,
+    "update_time": 1783515747,
+    "_id": "doc-4323f9b4e8a83661-chunk-000"
+  },
+  "doc-6fe89a7d8fc8a05e-chunk-000": {
+    "tokens": 120,
+    "content": "The website binhminh.kimson.ninhbinh.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://binhminh.ninhbinh.gov.vn/, with a valid TLS/SSL certificate. Accessing binhminh.kimson.ninhbinh.gov.vn redirects to https://binhminh.ninhbinh.gov.vn/. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-6fe89a7d8fc8a05e",
+    "file_path": "binhminh.kimson.ninhbinh.gov.vn",
+    "llm_cache_list": [
+      "default:extract:852fb8508541a6b06ddd3545cc45804d"
+    ],
+    "create_time": 1783515729,
+    "update_time": 1783515768,
+    "_id": "doc-6fe89a7d8fc8a05e-chunk-000"
+  },
+  "doc-a2ab8d14e2d52762-chunk-000": {
+    "tokens": 83,
+    "content": "The website benhvienranghammatdn.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvienranghammatdn.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a2ab8d14e2d52762",
+    "file_path": "benhvienranghammatdn.vn",
+    "llm_cache_list": [
+      "default:extract:64da209e0ebaff406cf331bc5c7a1a9d"
+    ],
+    "create_time": 1783515749,
+    "update_time": 1783515783,
+    "_id": "doc-a2ab8d14e2d52762-chunk-000"
+  },
+  "doc-992189ba1c75a864-chunk-000": {
+    "tokens": 112,
+    "content": "The website benhvienmyduc.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain is reachable over HTTPS at https://www.benhvienmyduc.com/, but an SSL/TLS certificate error was observed during verification (certificate may be self-signed, expired, or have hostname mismatch). Accessing benhvienmyduc.com redirects to https://www.benhvienmyduc.com/. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-992189ba1c75a864",
+    "file_path": "benhvienmyduc.com",
+    "llm_cache_list": [
+      "default:extract:a301e0deb33a234f1dd9b7dfa011bc42"
+    ],
+    "create_time": 1783515756,
+    "update_time": 1783515795,
+    "_id": "doc-992189ba1c75a864-chunk-000"
+  },
+  "doc-f69f7719252e6f15-chunk-000": {
+    "tokens": 72,
+    "content": "The website binhdinhhospital.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://binhdinhhospital.com.vn/ (scheme: http). This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-f69f7719252e6f15",
+    "file_path": "binhdinhhospital.com.vn",
+    "llm_cache_list": [
+      "default:extract:a15f79d99ccf40650eb07bbed88f1b40"
+    ],
+    "create_time": 1783515772,
+    "update_time": 1783515806,
+    "_id": "doc-f69f7719252e6f15-chunk-000"
+  },
+  "doc-bba413a8a4c01f02-chunk-000": {
+    "tokens": 73,
+    "content": "The website blockchain.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://blockchain.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-bba413a8a4c01f02",
+    "file_path": "blockchain.vn",
+    "llm_cache_list": [
+      "default:extract:b50d928cb88e725be4eff2c99c6d7845"
+    ],
+    "create_time": 1783515786,
+    "update_time": 1783515814,
+    "_id": "doc-bba413a8a4c01f02-chunk-000"
+  },
+  "doc-d60f966ac82ee55c-chunk-000": {
+    "tokens": 80,
+    "content": "The website bqldann.khanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://bqldann.khanhhoa.gov.vn/ (scheme: http). This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-d60f966ac82ee55c",
+    "file_path": "bqldann.khanhhoa.gov.vn",
+    "llm_cache_list": [
+      "default:extract:a6fbcf0d940b4bda62f2daa9752f5c8b"
+    ],
+    "create_time": 1783515808,
+    "update_time": 1783516424,
+    "_id": "doc-d60f966ac82ee55c-chunk-000"
+  },
+  "doc-491e119c268ecc58-chunk-000": {
+    "tokens": 87,
+    "content": "The website benhviendakhoatinhphutho.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhviendakhoatinhphutho.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-491e119c268ecc58",
+    "file_path": "benhviendakhoatinhphutho.vn",
+    "llm_cache_list": [
+      "default:extract:7fa8840ac9187187bf805589bf417155"
+    ],
+    "create_time": 1783516414,
+    "update_time": 1783516440,
+    "_id": "doc-491e119c268ecc58-chunk-000"
+  },
+  "doc-fee6f5b1fc23f05f-chunk-000": {
+    "tokens": 80,
+    "content": "The website bvdksocson.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvdksocson.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-fee6f5b1fc23f05f",
+    "file_path": "bvdksocson.vn",
+    "llm_cache_list": [
+      "default:extract:e5aada0684bf3d67d7c51bdf3ccce2df"
+    ],
+    "create_time": 1783516432,
+    "update_time": 1783516448,
+    "_id": "doc-fee6f5b1fc23f05f-chunk-000"
+  },
+  "doc-356b2dfb5eb3d881-chunk-000": {
+    "tokens": 85,
+    "content": "The website benhvienphcnthanhhoa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvienphcnthanhhoa.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-356b2dfb5eb3d881",
+    "file_path": "benhvienphcnthanhhoa.vn",
+    "llm_cache_list": [
+      "default:extract:3190190b83da65c22f3d84da12a5513f"
+    ],
+    "create_time": 1783516433,
+    "update_time": 1783516453,
+    "_id": "doc-356b2dfb5eb3d881-chunk-000"
+  },
+  "doc-2b67a75e9a78ae82-chunk-000": {
+    "tokens": 89,
+    "content": "The website bvdktinh.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvdktinh.vinhlong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-2b67a75e9a78ae82",
+    "file_path": "bvdktinh.vinhlong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:0869fbe7f1bb86806bcf6c0353bad3be"
+    ],
+    "create_time": 1783516442,
+    "update_time": 1783516460,
+    "_id": "doc-2b67a75e9a78ae82-chunk-000"
+  },
+  "doc-aa2537217b70e0bc-chunk-000": {
+    "tokens": 111,
+    "content": "The website baotainguyenmoitruong.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://nongnghiepmoitruong.vn/, with a valid TLS/SSL certificate. Accessing baotainguyenmoitruong.vn redirects to https://nongnghiepmoitruong.vn/. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-aa2537217b70e0bc",
+    "file_path": "baotainguyenmoitruong.vn",
+    "llm_cache_list": [
+      "default:extract:043d7c899729dc604a198578490607e8"
+    ],
+    "create_time": 1783516451,
+    "update_time": 1783516475,
+    "_id": "doc-aa2537217b70e0bc-chunk-000"
+  },
+  "doc-a6e7cfa840b81729-chunk-000": {
+    "tokens": 85,
+    "content": "The website bqldadd.hanoi.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bqldadd.hanoi.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a6e7cfa840b81729",
+    "file_path": "bqldadd.hanoi.gov.vn",
+    "llm_cache_list": [
+      "default:extract:ac82d09e72647a7414e93963b92ed939"
+    ],
+    "create_time": 1783516470,
+    "update_time": 1783516486,
+    "_id": "doc-a6e7cfa840b81729-chunk-000"
+  },
+  "doc-5a8528b13264b470-chunk-000": {
+    "tokens": 82,
+    "content": "The website benhvienthanhoai.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvienthanhoai.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-5a8528b13264b470",
+    "file_path": "benhvienthanhoai.vn",
+    "llm_cache_list": [
+      "default:extract:a02028555dabf9a876a0e59dbaacc234"
+    ],
+    "create_time": 1783516470,
+    "update_time": 1783516504,
+    "_id": "doc-5a8528b13264b470-chunk-000"
+  },
+  "doc-d9fe014dcb6d8dce-chunk-000": {
+    "tokens": 84,
+    "content": "The website bvyersinnhatrang.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvyersinnhatrang.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-d9fe014dcb6d8dce",
+    "file_path": "bvyersinnhatrang.vn",
+    "llm_cache_list": [
+      "default:extract:e473d652990b7c499573a361c15fad1a"
+    ],
+    "create_time": 1783516506,
+    "update_time": 1783516509,
+    "_id": "doc-d9fe014dcb6d8dce-chunk-000"
+  },
+  "doc-0024d9cd64ef46b3-chunk-000": {
+    "tokens": 89,
+    "content": "The website benhvientamthankhanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benhvientamthankhanhhoa.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-0024d9cd64ef46b3",
+    "file_path": "benhvientamthankhanhhoa.gov.vn",
+    "llm_cache_list": [
+      "default:extract:6b6516e81127c031d3937c31051cd5ad"
+    ],
+    "create_time": 1783516507,
+    "update_time": 1783516523,
+    "_id": "doc-0024d9cd64ef46b3-chunk-000"
+  },
+  "doc-e4177f1ff5770559-chunk-000": {
+    "tokens": 91,
+    "content": "The website bqldaddcn.tiengiang.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bqldaddcn.tiengiang.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-e4177f1ff5770559",
+    "file_path": "bqldaddcn.tiengiang.gov.vn",
+    "llm_cache_list": [
+      "default:extract:804892052747831fe1446e5fafca2931"
+    ],
+    "create_time": 1783516507,
+    "update_time": 1783516538,
+    "_id": "doc-e4177f1ff5770559-chunk-000"
+  },
+  "doc-30f96fde5820e330-chunk-000": {
+    "tokens": 76,
+    "content": "The website candientu.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://candientu.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-30f96fde5820e330",
+    "file_path": "candientu.vn",
+    "llm_cache_list": [
+      "default:extract:83c9f032c1c63ee66b69367b5d910ac3"
+    ],
+    "create_time": 1783516511,
+    "update_time": 1783516543,
+    "_id": "doc-30f96fde5820e330-chunk-000"
+  },
+  "doc-5c2eb54537704402-chunk-000": {
+    "tokens": 87,
+    "content": "The website cchc.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://cchc.vinhlong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-5c2eb54537704402",
+    "file_path": "cchc.vinhlong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:90795ce457c4313d0039a5cbd4c70454"
+    ],
+    "create_time": 1783516525,
+    "update_time": 1783516548,
+    "_id": "doc-5c2eb54537704402-chunk-000"
+  },
+  "doc-b4f8e7c8c6e7e2be-chunk-000": {
+    "tokens": 85,
+    "content": "The website bvp.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvp.vinhlong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-b4f8e7c8c6e7e2be",
+    "file_path": "bvp.vinhlong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:ab0b91f448a731b0c2ec5183a0d92255"
+    ],
+    "create_time": 1783516541,
+    "update_time": 1783516554,
+    "_id": "doc-b4f8e7c8c6e7e2be-chunk-000"
+  },
+  "doc-f48bf7d8f868d9fd-chunk-000": {
+    "tokens": 85,
+    "content": "The website chukyso.caobang.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://chukyso.caobang.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-f48bf7d8f868d9fd",
+    "file_path": "chukyso.caobang.gov.vn",
+    "llm_cache_list": [
+      "default:extract:b61c6bd21ca242ee0300328de1f9c167"
+    ],
+    "create_time": 1783516544,
+    "update_time": 1783516574,
+    "_id": "doc-f48bf7d8f868d9fd-chunk-000"
+  },
+  "doc-3ea298795f75f1ad-chunk-000": {
+    "tokens": 76,
+    "content": "The website ciscosaigon.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://ciscosaigon.com/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-3ea298795f75f1ad",
+    "file_path": "ciscosaigon.com",
+    "llm_cache_list": [
+      "default:extract:166889d65d7000e302157558da13cfb2"
+    ],
+    "create_time": 1783516564,
+    "update_time": 1783516582,
+    "_id": "doc-3ea298795f75f1ad-chunk-000"
+  },
+  "doc-db57d265a6bba579-chunk-000": {
+    "tokens": 81,
+    "content": "The website cdktcnnt.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://cdktcnnt.edu.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-db57d265a6bba579",
+    "file_path": "cdktcnnt.edu.vn",
+    "llm_cache_list": [
+      "default:extract:b7fbbc8198c41df550823ed47d0d546e"
+    ],
+    "create_time": 1783516566,
+    "update_time": 1783516588,
+    "_id": "doc-db57d265a6bba579-chunk-000"
+  },
+  "doc-8d7fb4c996bb1da4-chunk-000": {
+    "tokens": 116,
+    "content": "The website chatbinh.kimson.ninhbinh.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://chatbinh.ninhbinh.gov.vn/, with a valid TLS/SSL certificate. Accessing chatbinh.kimson.ninhbinh.gov.vn redirects to https://chatbinh.ninhbinh.gov.vn/. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-8d7fb4c996bb1da4",
+    "file_path": "chatbinh.kimson.ninhbinh.gov.vn",
+    "llm_cache_list": [
+      "default:extract:7fc46e96d07539cc1c9eb7797cc9e293"
+    ],
+    "create_time": 1783516577,
+    "update_time": 1783516611,
+    "_id": "doc-8d7fb4c996bb1da4-chunk-000"
+  },
+  "doc-8792fdaeb7aed1db-chunk-000": {
+    "tokens": 89,
+    "content": "The website ccttbvtv.gialai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://ccttbvtv.gialai.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-8792fdaeb7aed1db",
+    "file_path": "ccttbvtv.gialai.gov.vn",
+    "llm_cache_list": [
+      "default:extract:f19e77fb853baaca265fcb66016a5f9e"
+    ],
+    "create_time": 1783516599,
+    "update_time": 1783516620,
+    "_id": "doc-8792fdaeb7aed1db-chunk-000"
+  },
+  "doc-00405cc3faef80b2-chunk-000": {
+    "tokens": 75,
+    "content": "The website chupah.gialai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://chupah.gialai.gov.vn/ (scheme: http). This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-00405cc3faef80b2",
+    "file_path": "chupah.gialai.gov.vn",
+    "llm_cache_list": [
+      "default:extract:1e4e4a25616fc7e37514fe44975668d1"
+    ],
+    "create_time": 1783516613,
+    "update_time": 1783516624,
+    "_id": "doc-00405cc3faef80b2-chunk-000"
+  },
+  "doc-630ce520141981e6-chunk-000": {
+    "tokens": 85,
+    "content": "The website cchc.lamdong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://cchc.lamdong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-630ce520141981e6",
+    "file_path": "cchc.lamdong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:11d1603f1ba76d2c16028f74308902c7"
+    ],
+    "create_time": 1783516617,
+    "update_time": 1783516639,
+    "_id": "doc-630ce520141981e6-chunk-000"
+  },
+  "doc-10ec44d5abf9ae1b-chunk-000": {
+    "tokens": 76,
+    "content": "The website chuyendoiso.dienbien.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://chuyendoiso.dienbien.gov.vn/ (scheme: http). This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-10ec44d5abf9ae1b",
+    "file_path": "chuyendoiso.dienbien.gov.vn",
+    "llm_cache_list": [
+      "default:extract:b6f292b46260f7e883a8b6231f3e2359"
+    ],
+    "create_time": 1783516627,
+    "update_time": 1783516646,
+    "_id": "doc-10ec44d5abf9ae1b-chunk-000"
+  },
+  "doc-191774558ba9be5c-chunk-000": {
+    "tokens": 93,
+    "content": "The website c1psai-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://c1psai-nt.khanhhoa.edu.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-191774558ba9be5c",
+    "file_path": "c1psai-nt.khanhhoa.edu.vn",
+    "llm_cache_list": [
+      "default:extract:1f14ffcbf8db6bdaefa770e0b609b99d"
+    ],
+    "create_time": 1783516633,
+    "update_time": 1783516666,
+    "_id": "doc-191774558ba9be5c-chunk-000"
+  },
+  "doc-79de1908ee0de157-chunk-000": {
+    "tokens": 83,
+    "content": "The website cammy.dongnai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://cammy.dongnai.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-79de1908ee0de157",
+    "file_path": "cammy.dongnai.gov.vn",
+    "llm_cache_list": [
+      "default:extract:3c43b3c1f0b55f9a50f5afad3d478085"
+    ],
+    "create_time": 1783516657,
+    "update_time": 1783516671,
+    "_id": "doc-79de1908ee0de157-chunk-000"
+  },
+  "doc-d1bad96ab56d4125-chunk-000": {
+    "tokens": 95,
+    "content": "The website c2vtsau-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://c2vtsau-nt.khanhhoa.edu.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-d1bad96ab56d4125",
+    "file_path": "c2vtsau-nt.khanhhoa.edu.vn",
+    "llm_cache_list": [
+      "default:extract:56f1dc535c1a3b02f34116023dd24ecd"
+    ],
+    "create_time": 1783516657,
+    "update_time": 1783516684,
+    "_id": "doc-d1bad96ab56d4125-chunk-000"
+  },
+  "doc-22cb00df0762d235-chunk-000": {
+    "tokens": 85,
+    "content": "The website chuongduong.hanoi.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://chuongduong.hanoi.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-22cb00df0762d235",
+    "file_path": "chuongduong.hanoi.gov.vn",
+    "llm_cache_list": [
+      "default:extract:c0efbffc82fe7ecf40236f265ca9df54"
+    ],
+    "create_time": 1783516668,
+    "update_time": 1783516694,
+    "_id": "doc-22cb00df0762d235-chunk-000"
+  },
+  "doc-f8a96672f39cf2e8-chunk-000": {
+    "tokens": 86,
+    "content": "The website ccds.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://ccds.vinhlong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-f8a96672f39cf2e8",
+    "file_path": "ccds.vinhlong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:cb32ca499fdfb50ffd5c520a19a0b0dd"
+    ],
+    "create_time": 1783516674,
+    "update_time": 1783516706,
+    "_id": "doc-f8a96672f39cf2e8-chunk-000"
+  },
+  "doc-100a1342d3bd4a9d-chunk-000": {
+    "tokens": 87,
+    "content": "The website brt.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://htv.vn/, with a valid TLS/SSL certificate. Accessing brt.vn redirects to https://htv.vn/. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-100a1342d3bd4a9d",
+    "file_path": "brt.vn",
+    "llm_cache_list": [
+      "default:extract:5964d32dec4df0f29be12b9e8406ae73"
+    ],
+    "create_time": 1783516687,
+    "update_time": 1783516717,
+    "_id": "doc-100a1342d3bd4a9d-chunk-000"
+  },
+  "doc-f63cd9962bed1f36-chunk-000": {
+    "tokens": 85,
+    "content": "The website cchc.thanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://cchc.thanhhoa.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-f63cd9962bed1f36",
+    "file_path": "cchc.thanhhoa.gov.vn",
+    "llm_cache_list": [
+      "default:extract:e593d94125b01575596c5f56e48166d8"
+    ],
+    "create_time": 1783516696,
+    "update_time": 1783516735,
+    "_id": "doc-f63cd9962bed1f36-chunk-000"
+  },
+  "doc-b91e72c760c5786f-chunk-000": {
+    "tokens": 91,
+    "content": "The website cchccongan.quangngai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://cchccongan.quangngai.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-b91e72c760c5786f",
+    "file_path": "cchccongan.quangngai.gov.vn",
+    "llm_cache_list": [
+      "default:extract:fefdff889381ab7d5f130e231f2bfbdd"
+    ],
+    "create_time": 1783516723,
+    "update_time": 1783516751,
+    "_id": "doc-b91e72c760c5786f-chunk-000"
+  },
+  "doc-9cd17cb3c2f388b2-chunk-000": {
+    "tokens": 89,
+    "content": "The website bvtamthan.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvtamthan.vinhlong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-9cd17cb3c2f388b2",
+    "file_path": "bvtamthan.vinhlong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:9fca198e433d5342af08ff76d1fcf594"
+    ],
+    "create_time": 1783516730,
+    "update_time": 1783516778,
+    "_id": "doc-9cd17cb3c2f388b2-chunk-000"
+  },
+  "doc-b943dcce7bd42db0-chunk-000": {
+    "tokens": 83,
+    "content": "The website canloc.hatinh.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://canloc.hatinh.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-b943dcce7bd42db0",
+    "file_path": "canloc.hatinh.gov.vn",
+    "llm_cache_list": [
+      "default:extract:37f08f257a6277cdfa8d2f72e6e39c49"
+    ],
+    "create_time": 1783516755,
+    "update_time": 1783516788,
+    "_id": "doc-b943dcce7bd42db0-chunk-000"
+  },
+  "doc-2756082f9efbab94-chunk-000": {
+    "tokens": 93,
+    "content": "The website c2cthang-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://c2cthang-nt.khanhhoa.edu.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-2756082f9efbab94",
+    "file_path": "c2cthang-nt.khanhhoa.edu.vn",
+    "llm_cache_list": [
+      "default:extract:a897220137276deb320d3beaa742026b"
+    ],
+    "create_time": 1783516762,
+    "update_time": 1783516799,
+    "_id": "doc-2756082f9efbab94-chunk-000"
+  },
+  "doc-ae532370bc05357a-chunk-000": {
+    "tokens": 91,
+    "content": "The website caodangcsnd2.bocongan.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://caodangcsnd2.bocongan.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-ae532370bc05357a",
+    "file_path": "caodangcsnd2.bocongan.gov.vn",
+    "llm_cache_list": [
+      "default:extract:2fffb202274f40c8473ed74370b30960"
+    ],
+    "create_time": 1783516781,
+    "update_time": 1783516807,
+    "_id": "doc-ae532370bc05357a-chunk-000"
+  },
+  "doc-522a665cdab02d4d-chunk-000": {
+    "tokens": 93,
+    "content": "The website bvnongcong.ytethanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvnongcong.ytethanhhoa.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-522a665cdab02d4d",
+    "file_path": "bvnongcong.ytethanhhoa.gov.vn",
+    "llm_cache_list": [
+      "default:extract:223dc629a7e2ec2162c823f270d1a76e"
+    ],
+    "create_time": 1783516790,
+    "update_time": 1783516820,
+    "_id": "doc-522a665cdab02d4d-chunk-000"
+  },
+  "doc-0f187f9429535dad-chunk-000": {
+    "tokens": 87,
+    "content": "The website bvydct.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvydct.vinhlong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-0f187f9429535dad",
+    "file_path": "bvydct.vinhlong.gov.vn",
+    "llm_cache_list": [
+      "default:extract:58f2fee545f357d285383794699a180f"
+    ],
+    "create_time": 1783516816,
+    "update_time": 1783516831,
+    "_id": "doc-0f187f9429535dad-chunk-000"
+  },
+  "doc-05d33e390f653109-chunk-000": {
+    "tokens": 87,
+    "content": "The website bvqdy.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvqdy.vinhlong.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-05d33e390f653109",
+    "file_path": "bvqdy.vinhlong.gov.vn",
+    "llm_cache_list": [],
+    "create_time": 1783516817,
+    "update_time": 1783516817,
+    "_id": "doc-05d33e390f653109-chunk-000"
+  },
+  "doc-55655bf32b279100-chunk-000": {
+    "tokens": 82,
+    "content": "The website bvtamthankontum.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvtamthankontum.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-55655bf32b279100",
+    "file_path": "bvtamthankontum.vn",
+    "llm_cache_list": [
+      "default:extract:9b31e5592ee5a70451eb8437d5de7687"
+    ],
+    "create_time": 1783516834,
+    "update_time": 1783517442,
+    "_id": "doc-55655bf32b279100-chunk-000"
+  },
+  "doc-a480c254969fc7e5-chunk-000": {
+    "tokens": 124,
+    "content": "The website camkhe.phutho.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://camkhe.phutho.gov.vn/Home/AspxAutoDetectCookieSupport/1, with a valid TLS/SSL certificate. Accessing camkhe.phutho.gov.vn redirects to https://camkhe.phutho.gov.vn/Home/AspxAutoDetectCookieSupport/1. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a480c254969fc7e5",
+    "file_path": "camkhe.phutho.gov.vn",
+    "llm_cache_list": [
+      "default:extract:17c0364a424ae0d94cef9a5747728f1b"
+    ],
+    "create_time": 1783516839,
+    "update_time": 1783517449,
+    "_id": "doc-a480c254969fc7e5-chunk-000"
+  },
+  "doc-042bb71ee3061f2d-chunk-000": {
+    "tokens": 76,
+    "content": "The website clean24h.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://clean24h.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-042bb71ee3061f2d",
+    "file_path": "clean24h.vn",
+    "llm_cache_list": [
+      "default:extract:00b4e24638b6385c9e34b63fc69da544"
+    ],
+    "create_time": 1783517436,
+    "update_time": 1783517465,
+    "_id": "doc-042bb71ee3061f2d-chunk-000"
+  },
+  "doc-f9b6fda309f940da-chunk-000": {
+    "tokens": 85,
+    "content": "The website chuyendoiso.laocai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://chuyendoiso.laocai.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-f9b6fda309f940da",
+    "file_path": "chuyendoiso.laocai.gov.vn",
+    "llm_cache_list": [
+      "default:extract:c3e76f86709c664472bc50d7296d0e49"
+    ],
+    "create_time": 1783517456,
+    "update_time": 1783517469,
+    "_id": "doc-f9b6fda309f940da-chunk-000"
+  },
+  "doc-c06b3204d80eb3b9-chunk-000": {
+    "tokens": 97,
+    "content": "The website c2tqtoan-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://c2tqtoan-nt.khanhhoa.edu.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-c06b3204d80eb3b9",
+    "file_path": "c2tqtoan-nt.khanhhoa.edu.vn",
+    "llm_cache_list": [
+      "default:extract:cae0d721fce58c1095afb93c15e0cafd"
+    ],
+    "create_time": 1783517459,
+    "update_time": 1783517477,
+    "_id": "doc-c06b3204d80eb3b9-chunk-000"
+  },
+  "doc-c8ffffb7de3e38f2-chunk-000": {
+    "tokens": 84,
+    "content": "The website c2cbquat-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://c2cbquat-nt.khanhhoa.edu.vn/ (scheme: http). This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-c8ffffb7de3e38f2",
+    "file_path": "c2cbquat-nt.khanhhoa.edu.vn",
+    "llm_cache_list": [
+      "default:extract:d5838dc2081760f55814fa4626a8b475"
+    ],
+    "create_time": 1783517468,
+    "update_time": 1783517487,
+    "_id": "doc-c8ffffb7de3e38f2-chunk-000"
+  },
+  "doc-3cf16d0e8d0edfa0-chunk-000": {
+    "tokens": 79,
+    "content": "The website cangsaky.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://cangsaky.com.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-3cf16d0e8d0edfa0",
+    "file_path": "cangsaky.com.vn",
+    "llm_cache_list": [
+      "default:extract:87d27d9ce1d4ef388811f0f44d0e98e7"
+    ],
+    "create_time": 1783517471,
+    "update_time": 1783517501,
+    "_id": "doc-3cf16d0e8d0edfa0-chunk-000"
+  },
+  "doc-87c267aefb15ff84-chunk-000": {
+    "tokens": 81,
+    "content": "The website chuyennhaphuchung.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://chuyennhaphuchung.com/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-87c267aefb15ff84",
+    "file_path": "chuyennhaphuchung.com",
+    "llm_cache_list": [
+      "default:extract:9de1db7db8283bdec865c72689bcfd63"
+    ],
+    "create_time": 1783517479,
+    "update_time": 1783517505,
+    "_id": "doc-87c267aefb15ff84-chunk-000"
+  },
+  "doc-0c00c41a65c1048f-chunk-000": {
+    "tokens": 87,
+    "content": "The website bvdktinhthanhhoa.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvdktinhthanhhoa.com.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-0c00c41a65c1048f",
+    "file_path": "bvdktinhthanhhoa.com.vn",
+    "llm_cache_list": [
+      "default:extract:8ca91473680bff99f4445ced3547ae21"
+    ],
+    "create_time": 1783517490,
+    "update_time": 1783517523,
+    "_id": "doc-0c00c41a65c1048f-chunk-000"
+  },
+  "doc-15316b19ac675903-chunk-000": {
+    "tokens": 91,
+    "content": "The website canhsatquanlyhanhchinh.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://canhsatquanlyhanhchinh.gov.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-15316b19ac675903",
+    "file_path": "canhsatquanlyhanhchinh.gov.vn",
+    "llm_cache_list": [],
+    "create_time": 1783517507,
+    "update_time": 1783517507,
+    "_id": "doc-15316b19ac675903-chunk-000"
+  },
+  "doc-a78c02370f70d6d2-chunk-000": {
+    "tokens": 91,
+    "content": "The website c1pson-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://c1pson-nt.khanhhoa.edu.vn/, with a valid TLS/SSL certificate. This site is classified as legitimate (benign, non-phishing).",
+    "chunk_order_index": 0,
+    "full_doc_id": "doc-a78c02370f70d6d2",
+    "file_path": "c1pson-nt.khanhhoa.edu.vn",
+    "llm_cache_list": [],
+    "create_time": 1783517517,
+    "update_time": 1783517517,
+    "_id": "doc-a78c02370f70d6d2-chunk-000"
+  }
+}

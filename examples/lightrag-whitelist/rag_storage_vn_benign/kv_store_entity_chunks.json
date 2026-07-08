@@ -1,0 +1,2870 @@
+{
+  "actiup.net": {
+    "chunk_ids": [
+      "doc-ad84a1fbe13be923-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512201,
+    "update_time": 1783512201,
+    "_id": "actiup.net"
+  },
+  ".net": {
+    "chunk_ids": [
+      "doc-ad84a1fbe13be923-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512201,
+    "update_time": 1783512201,
+    "_id": ".net"
+  },
+  "Website": {
+    "chunk_ids": [
+      "doc-872abca4f7373bdd-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512212,
+    "update_time": 1783512212,
+    "_id": "Website"
+  },
+  "Domain Name": {
+    "chunk_ids": [
+      "doc-872abca4f7373bdd-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512212,
+    "update_time": 1783512212,
+    "_id": "Domain Name"
+  },
+  "HTTP Status Code": {
+    "chunk_ids": [
+      "doc-872abca4f7373bdd-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512212,
+    "update_time": 1783512212,
+    "_id": "HTTP Status Code"
+  },
+  "TLS/SSL Certificate": {
+    "chunk_ids": [
+      "doc-872abca4f7373bdd-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512212,
+    "update_time": 1783512212,
+    "_id": "TLS/SSL Certificate"
+  },
+  "Classification": {
+    "chunk_ids": [
+      "doc-872abca4f7373bdd-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512212,
+    "update_time": 1783512212,
+    "_id": "Classification"
+  },
+  "baolam.caobang.gov.vn": {
+    "chunk_ids": [
+      "doc-a5cc527c9c3aeaa7-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512226,
+    "update_time": 1783512226,
+    "_id": "baolam.caobang.gov.vn"
+  },
+  ".gov.vn": {
+    "chunk_ids": [
+      "doc-a5cc527c9c3aeaa7-chunk-000",
+      "doc-25451a36483eecf4-chunk-000",
+      "doc-3e5deaea04f3ec3a-chunk-000",
+      "doc-3d937b77adbe255a-chunk-000",
+      "doc-32025ef867b9ee62-chunk-000",
+      "doc-4b5b88af3bf1abae-chunk-000",
+      "doc-e0c9038a3253135e-chunk-000",
+      "doc-4c5e6435e42ca3ca-chunk-000",
+      "doc-adafd51d6de21c11-chunk-000",
+      "doc-c947ad0c78451447-chunk-000",
+      "doc-a2fa8c722e356bef-chunk-000",
+      "doc-72da5f9ac102a7ea-chunk-000",
+      "doc-0a66feaffcd1f561-chunk-000",
+      "doc-d0c6a624584f021c-chunk-000",
+      "doc-8724b9ff943bfa51-chunk-000",
+      "doc-9c8ef78b0d12f4ce-chunk-000",
+      "doc-a7d1b306b6d6315c-chunk-000",
+      "doc-34dbd33263a610df-chunk-000",
+      "doc-6feb4e6590a160a5-chunk-000",
+      "doc-2b67a75e9a78ae82-chunk-000",
+      "doc-a6e7cfa840b81729-chunk-000",
+      "doc-0024d9cd64ef46b3-chunk-000",
+      "doc-e4177f1ff5770559-chunk-000",
+      "doc-8792fdaeb7aed1db-chunk-000",
+      "doc-22cb00df0762d235-chunk-000",
+      "doc-f63cd9962bed1f36-chunk-000",
+      "doc-b91e72c760c5786f-chunk-000",
+      "doc-9cd17cb3c2f388b2-chunk-000",
+      "doc-b943dcce7bd42db0-chunk-000",
+      "doc-0f187f9429535dad-chunk-000"
+    ],
+    "count": 30,
+    "update_time": 1783516831,
+    "_id": ".gov.vn"
+  },
+  "https://baolam.caobang.gov.vn/": {
+    "chunk_ids": [
+      "doc-a5cc527c9c3aeaa7-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512226,
+    "update_time": 1783512226,
+    "_id": "https://baolam.caobang.gov.vn/"
+  },
+  "baotang.thanhhoa.gov.vn": {
+    "chunk_ids": [
+      "doc-552b248f6214b673-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512233,
+    "update_time": 1783512233,
+    "_id": "baotang.thanhhoa.gov.vn"
+  },
+  "basetop@thanhhoa.gov.vn": {
+    "chunk_ids": [
+      "doc-552b248f6214b673-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512233,
+    "update_time": 1783512233,
+    "_id": "basetop@thanhhoa.gov.vn"
+  },
+  "antoanthongtinhaiphong.gov.vn": {
+    "chunk_ids": [
+      "doc-a18f860641b220ca-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512244,
+    "update_time": 1783512244,
+    "_id": "antoanthongtinhaiphong.gov.vn"
+  },
+  "https://antoanthongtinhaiphong.gov.vn/": {
+    "chunk_ids": [
+      "doc-a18f860641b220ca-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512244,
+    "update_time": 1783512244,
+    "_id": "https://antoanthongtinhaiphong.gov.vn/"
+  },
+  "website": {
+    "chunk_ids": [
+      "doc-25451a36483eecf4-chunk-000",
+      "doc-f5a18517e45520da-chunk-000",
+      "doc-c8b69638d91f5968-chunk-000",
+      "doc-2c869784d15c17d0-chunk-000",
+      "doc-967d769969397d1d-chunk-000",
+      "doc-3d937b77adbe255a-chunk-000",
+      "doc-9e424365f1135b22-chunk-000",
+      "doc-32025ef867b9ee62-chunk-000",
+      "doc-642ee8fb62672e69-chunk-000",
+      "doc-89afc1f304f9434f-chunk-000",
+      "doc-8ecc4e5fc12a0fcc-chunk-000",
+      "doc-9c8ef78b0d12f4ce-chunk-000",
+      "doc-68150371c7e04307-chunk-000",
+      "doc-a7d1b306b6d6315c-chunk-000",
+      "doc-ebd33284405c65c8-chunk-000",
+      "doc-eda069a334999dea-chunk-000",
+      "doc-34d697626ff20256-chunk-000",
+      "doc-0f99606266f1ed0f-chunk-000",
+      "doc-6fe89a7d8fc8a05e-chunk-000",
+      "doc-d60f966ac82ee55c-chunk-000",
+      "doc-fee6f5b1fc23f05f-chunk-000",
+      "doc-356b2dfb5eb3d881-chunk-000",
+      "doc-2b67a75e9a78ae82-chunk-000",
+      "doc-a6e7cfa840b81729-chunk-000",
+      "doc-5c2eb54537704402-chunk-000",
+      "doc-b4f8e7c8c6e7e2be-chunk-000",
+      "doc-f48bf7d8f868d9fd-chunk-000",
+      "doc-3ea298795f75f1ad-chunk-000",
+      "doc-db57d265a6bba579-chunk-000",
+      "doc-8792fdaeb7aed1db-chunk-000",
+      "doc-00405cc3faef80b2-chunk-000",
+      "doc-630ce520141981e6-chunk-000",
+      "doc-10ec44d5abf9ae1b-chunk-000",
+      "doc-191774558ba9be5c-chunk-000",
+      "doc-79de1908ee0de157-chunk-000",
+      "doc-d1bad96ab56d4125-chunk-000",
+      "doc-f63cd9962bed1f36-chunk-000",
+      "doc-2756082f9efbab94-chunk-000",
+      "doc-ae532370bc05357a-chunk-000",
+      "doc-522a665cdab02d4d-chunk-000",
+      "doc-a480c254969fc7e5-chunk-000",
+      "doc-c06b3204d80eb3b9-chunk-000",
+      "doc-c8ffffb7de3e38f2-chunk-000",
+      "doc-3cf16d0e8d0edfa0-chunk-000",
+      "doc-0c00c41a65c1048f-chunk-000"
+    ],
+    "count": 45,
+    "update_time": 1783517523,
+    "_id": "website"
+  },
+  "bctcnn.vst.mof.gov.vn": {
+    "chunk_ids": [
+      "doc-25451a36483eecf4-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512256,
+    "update_time": 1783512256,
+    "_id": "bctcnn.vst.mof.gov.vn"
+  },
+  ".mof.gov.vn": {
+    "chunk_ids": [
+      "doc-25451a36483eecf4-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512256,
+    "update_time": 1783512256,
+    "_id": ".mof.gov.vn"
+  },
+  "benhviendakhoavandinh.vn": {
+    "chunk_ids": [
+      "doc-7682b14ad2750b8e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512280,
+    "update_time": 1783512280,
+    "_id": "benhviendakhoavandinh.vn"
+  },
+  ".vn": {
+    "chunk_ids": [
+      "doc-7682b14ad2750b8e-chunk-000",
+      "doc-5a34a0decea5dc73-chunk-000",
+      "doc-10265bf4c3807964-chunk-000",
+      "doc-61ae5154759c66ca-chunk-000",
+      "doc-fa4fc262d147ebdc-chunk-000",
+      "doc-849eb76d1c05a33f-chunk-000",
+      "doc-f831eb062cd03874-chunk-000",
+      "doc-2b202d47040fb93f-chunk-000",
+      "doc-3d937b77adbe255a-chunk-000",
+      "doc-1bb0acd0b8efe587-chunk-000",
+      "doc-25f4fbb0eb09c0a1-chunk-000",
+      "doc-4c5e6435e42ca3ca-chunk-000",
+      "doc-c947ad0c78451447-chunk-000",
+      "doc-2659b627ac95e2bb-chunk-000",
+      "doc-ae6a766a2ba0da75-chunk-000",
+      "doc-72da5f9ac102a7ea-chunk-000",
+      "doc-ce9f08f8b295ebea-chunk-000",
+      "doc-cdb148760f9947e4-chunk-000",
+      "doc-8724b9ff943bfa51-chunk-000",
+      "doc-34dbd33263a610df-chunk-000",
+      "doc-91701b40ca2dcee6-chunk-000",
+      "doc-34d697626ff20256-chunk-000",
+      "doc-478f3566ee531925-chunk-000",
+      "doc-4323f9b4e8a83661-chunk-000",
+      "doc-bba413a8a4c01f02-chunk-000",
+      "doc-aa2537217b70e0bc-chunk-000",
+      "doc-5a8528b13264b470-chunk-000",
+      "doc-0024d9cd64ef46b3-chunk-000",
+      "doc-22cb00df0762d235-chunk-000",
+      "doc-100a1342d3bd4a9d-chunk-000",
+      "doc-b91e72c760c5786f-chunk-000",
+      "doc-9cd17cb3c2f388b2-chunk-000"
+    ],
+    "count": 32,
+    "update_time": 1783516778,
+    "_id": ".vn"
+  },
+  "http://benhviendakhoavandinh.vn/": {
+    "chunk_ids": [
+      "doc-7682b14ad2750b8e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512280,
+    "update_time": 1783512280,
+    "_id": "http://benhviendakhoavandinh.vn/"
+  },
+  "200": {
+    "chunk_ids": [
+      "doc-7682b14ad2750b8e-chunk-000",
+      "doc-fa4fc262d147ebdc-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783513036,
+    "_id": "200"
+  },
+  "amaassn.org": {
+    "chunk_ids": [
+      "doc-2ab452fb3bc77863-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512298,
+    "update_time": 1783512298,
+    "_id": "amaassn.org"
+  },
+  ".org": {
+    "chunk_ids": [
+      "doc-2ab452fb3bc77863-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512298,
+    "update_time": 1783512298,
+    "_id": ".org"
+  },
+  ".co.uk": {
+    "chunk_ids": [
+      "doc-2ab452fb3bc77863-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512298,
+    "update_time": 1783512298,
+    "_id": ".co.uk"
+  },
+  "https://www.amaassn.org/": {
+    "chunk_ids": [
+      "doc-2ab452fb3bc77863-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512298,
+    "update_time": 1783512298,
+    "_id": "https://www.amaassn.org/"
+  },
+  "benhviennoitietthanhhoa.com": {
+    "chunk_ids": [
+      "doc-f50a14ef30cd6454-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512307,
+    "update_time": 1783512307,
+    "_id": "benhviennoitietthanhhoa.com"
+  },
+  ".com": {
+    "chunk_ids": [
+      "doc-f50a14ef30cd6454-chunk-000",
+      "doc-2566f219cdc24af5-chunk-000",
+      "doc-ded19f0cf2ac7a95-chunk-000",
+      "doc-7afabcee470aa9f7-chunk-000",
+      "doc-1a0f469fe5359528-chunk-000",
+      "doc-20fa7307e419e6b1-chunk-000",
+      "doc-87c267aefb15ff84-chunk-000"
+    ],
+    "count": 7,
+    "update_time": 1783517505,
+    "_id": ".com"
+  },
+  "HTTPS": {
+    "chunk_ids": [
+      "doc-f50a14ef30cd6454-chunk-000",
+      "doc-2566f219cdc24af5-chunk-000",
+      "doc-849eb76d1c05a33f-chunk-000",
+      "doc-32025ef867b9ee62-chunk-000",
+      "doc-c947ad0c78451447-chunk-000",
+      "doc-a2fa8c722e356bef-chunk-000",
+      "doc-d0c6a624584f021c-chunk-000",
+      "doc-91701b40ca2dcee6-chunk-000",
+      "doc-bba413a8a4c01f02-chunk-000",
+      "doc-aa2537217b70e0bc-chunk-000",
+      "doc-22cb00df0762d235-chunk-000",
+      "doc-b91e72c760c5786f-chunk-000",
+      "doc-3cf16d0e8d0edfa0-chunk-000"
+    ],
+    "count": 13,
+    "update_time": 1783517501,
+    "_id": "HTTPS"
+  },
+  "canonical_address": {
+    "chunk_ids": [
+      "doc-f50a14ef30cd6454-chunk-000",
+      "doc-f5a18517e45520da-chunk-000",
+      "doc-35a30896c07fa2ad-chunk-000",
+      "doc-9e424365f1135b22-chunk-000",
+      "doc-32025ef867b9ee62-chunk-000",
+      "doc-bbbebd7b3f5dd91d-chunk-000",
+      "doc-25f4fbb0eb09c0a1-chunk-000",
+      "doc-89afc1f304f9434f-chunk-000",
+      "doc-68150371c7e04307-chunk-000",
+      "doc-eda069a334999dea-chunk-000",
+      "doc-6fe89a7d8fc8a05e-chunk-000",
+      "doc-a6e7cfa840b81729-chunk-000",
+      "doc-f48bf7d8f868d9fd-chunk-000",
+      "doc-db57d265a6bba579-chunk-000",
+      "doc-79de1908ee0de157-chunk-000",
+      "doc-522a665cdab02d4d-chunk-000",
+      "doc-a480c254969fc7e5-chunk-000",
+      "doc-042bb71ee3061f2d-chunk-000",
+      "doc-0c00c41a65c1048f-chunk-000"
+    ],
+    "count": 19,
+    "update_time": 1783517523,
+    "_id": "canonical_address"
+  },
+  "alipas.com.vn": {
+    "chunk_ids": [
+      "doc-9bc60cb5e08494d8-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512314,
+    "update_time": 1783512314,
+    "_id": "alipas.com.vn"
+  },
+  "domain": {
+    "chunk_ids": [
+      "doc-f5a18517e45520da-chunk-000",
+      "doc-2c869784d15c17d0-chunk-000",
+      "doc-9e424365f1135b22-chunk-000",
+      "doc-34d697626ff20256-chunk-000",
+      "doc-6fe89a7d8fc8a05e-chunk-000",
+      "doc-d1bad96ab56d4125-chunk-000",
+      "doc-2756082f9efbab94-chunk-000",
+      "doc-ae532370bc05357a-chunk-000",
+      "doc-a480c254969fc7e5-chunk-000",
+      "doc-c06b3204d80eb3b9-chunk-000"
+    ],
+    "count": 10,
+    "update_time": 1783517477,
+    "_id": "domain"
+  },
+  "address": {
+    "chunk_ids": [
+      "doc-f5a18517e45520da-chunk-000",
+      "doc-d1bad96ab56d4125-chunk-000",
+      "doc-2756082f9efbab94-chunk-000"
+    ],
+    "count": 3,
+    "update_time": 1783516799,
+    "_id": "address"
+  },
+  "status_code": {
+    "chunk_ids": [
+      "doc-f5a18517e45520da-chunk-000",
+      "doc-6fe89a7d8fc8a05e-chunk-000",
+      "doc-fee6f5b1fc23f05f-chunk-000",
+      "doc-d1bad96ab56d4125-chunk-000",
+      "doc-2756082f9efbab94-chunk-000",
+      "doc-522a665cdab02d4d-chunk-000"
+    ],
+    "count": 6,
+    "update_time": 1783516820,
+    "_id": "status_code"
+  },
+  "domain_name": {
+    "chunk_ids": [
+      "doc-f5a18517e45520da-chunk-000",
+      "doc-89afc1f304f9434f-chunk-000",
+      "doc-eda069a334999dea-chunk-000",
+      "doc-0f99606266f1ed0f-chunk-000",
+      "doc-6fe89a7d8fc8a05e-chunk-000",
+      "doc-b4f8e7c8c6e7e2be-chunk-000",
+      "doc-79de1908ee0de157-chunk-000",
+      "doc-f63cd9962bed1f36-chunk-000",
+      "doc-522a665cdab02d4d-chunk-000",
+      "doc-3cf16d0e8d0edfa0-chunk-000",
+      "doc-0c00c41a65c1048f-chunk-000"
+    ],
+    "count": 11,
+    "update_time": 1783517523,
+    "_id": "domain_name"
+  },
+  "url": {
+    "chunk_ids": [
+      "doc-f5a18517e45520da-chunk-000",
+      "doc-0c00c41a65c1048f-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783517523,
+    "_id": "url"
+  },
+  "certificate": {
+    "chunk_ids": [
+      "doc-f5a18517e45520da-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512328,
+    "update_time": 1783512328,
+    "_id": "certificate"
+  },
+  "classification": {
+    "chunk_ids": [
+      "doc-f5a18517e45520da-chunk-000",
+      "doc-c8b69638d91f5968-chunk-000",
+      "doc-89afc1f304f9434f-chunk-000",
+      "doc-eda069a334999dea-chunk-000",
+      "doc-0f99606266f1ed0f-chunk-000",
+      "doc-6fe89a7d8fc8a05e-chunk-000",
+      "doc-f48bf7d8f868d9fd-chunk-000",
+      "doc-00405cc3faef80b2-chunk-000",
+      "doc-042bb71ee3061f2d-chunk-000",
+      "doc-c8ffffb7de3e38f2-chunk-000"
+    ],
+    "count": 10,
+    "update_time": 1783517487,
+    "_id": "classification"
+  },
+  "response_status": {
+    "chunk_ids": [
+      "doc-f5a18517e45520da-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512328,
+    "update_time": 1783512328,
+    "_id": "response_status"
+  },
+  "top_level_domain": {
+    "chunk_ids": [
+      "doc-f5a18517e45520da-chunk-000",
+      "doc-0f99606266f1ed0f-chunk-000",
+      "doc-fee6f5b1fc23f05f-chunk-000",
+      "doc-db57d265a6bba579-chunk-000",
+      "doc-522a665cdab02d4d-chunk-000",
+      "doc-a480c254969fc7e5-chunk-000",
+      "doc-3cf16d0e8d0edfa0-chunk-000"
+    ],
+    "count": 7,
+    "update_time": 1783517514,
+    "_id": "top_level_domain"
+  },
+  "validation": {
+    "chunk_ids": [
+      "doc-f5a18517e45520da-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512328,
+    "update_time": 1783512328,
+    "_id": "validation"
+  },
+  "baogiaothong.vn": {
+    "chunk_ids": [
+      "doc-5a34a0decea5dc73-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512345,
+    "update_time": 1783512345,
+    "_id": "baogiaothong.vn"
+  },
+  "baoxaydung.vn": {
+    "chunk_ids": [
+      "doc-5a34a0decea5dc73-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512345,
+    "update_time": 1783512345,
+    "_id": "baoxaydung.vn"
+  },
+  "HTTP status code 200": {
+    "chunk_ids": [
+      "doc-5a34a0decea5dc73-chunk-000",
+      "doc-10265bf4c3807964-chunk-000",
+      "doc-849eb76d1c05a33f-chunk-000",
+      "doc-64fb0627b58d6d09-chunk-000",
+      "doc-25f4fbb0eb09c0a1-chunk-000",
+      "doc-e0c9038a3253135e-chunk-000",
+      "doc-0a66feaffcd1f561-chunk-000",
+      "doc-34d697626ff20256-chunk-000",
+      "doc-a2ab8d14e2d52762-chunk-000",
+      "doc-bba413a8a4c01f02-chunk-000",
+      "doc-aa2537217b70e0bc-chunk-000",
+      "doc-e4177f1ff5770559-chunk-000",
+      "doc-b91e72c760c5786f-chunk-000",
+      "doc-9cd17cb3c2f388b2-chunk-000",
+      "doc-b943dcce7bd42db0-chunk-000",
+      "doc-c8ffffb7de3e38f2-chunk-000"
+    ],
+    "count": 16,
+    "update_time": 1783517487,
+    "_id": "HTTP status code 200"
+  },
+  "https://baoxaydung.vn/": {
+    "chunk_ids": [
+      "doc-5a34a0decea5dc73-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512345,
+    "update_time": 1783512345,
+    "_id": "https://baoxaydung.vn/"
+  },
+  "benhviendongda.vn": {
+    "chunk_ids": [
+      "doc-a688d0ad6521bc9e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512356,
+    "update_time": 1783512356,
+    "_id": "benhviendongda.vn"
+  },
+  "https://benhviendongda.vn/": {
+    "chunk_ids": [
+      "doc-a688d0ad6521bc9e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512356,
+    "update_time": 1783512356,
+    "_id": "https://benhviendongda.vn/"
+  },
+  "benhviendongda.vn/": {
+    "chunk_ids": [
+      "doc-a688d0ad6521bc9e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512356,
+    "update_time": 1783512356,
+    "_id": "benhviendongda.vn/"
+  },
+  ".vn/": {
+    "chunk_ids": [
+      "doc-a688d0ad6521bc9e-chunk-000",
+      "doc-10265bf4c3807964-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783512983,
+    "_id": ".vn/"
+  },
+  "200/": {
+    "chunk_ids": [
+      "doc-a688d0ad6521bc9e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512356,
+    "update_time": 1783512356,
+    "_id": "200/"
+  },
+  "valid TLS/SSL certificate/": {
+    "chunk_ids": [
+      "doc-a688d0ad6521bc9e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512356,
+    "update_time": 1783512356,
+    "_id": "valid TLS/SSL certificate/"
+  },
+  "legitimate/": {
+    "chunk_ids": [
+      "doc-a688d0ad6521bc9e-chunk-000",
+      "doc-10265bf4c3807964-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783512983,
+    "_id": "legitimate/"
+  },
+  "anhlinhmkt.com": {
+    "chunk_ids": [
+      "doc-2566f219cdc24af5-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512363,
+    "update_time": 1783512363,
+    "_id": "anhlinhmkt.com"
+  },
+  "baochinhphu.vn": {
+    "chunk_ids": [
+      "doc-10265bf4c3807964-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512379,
+    "update_time": 1783512379,
+    "_id": "baochinhphu.vn"
+  },
+  "baidu.com": {
+    "chunk_ids": [
+      "doc-10265bf4c3807964-chunk-000",
+      "doc-71448b9b84fb28ae-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783514576,
+    "_id": "baidu.com"
+  },
+  "https://baochinhphu.vn/": {
+    "chunk_ids": [
+      "doc-10265bf4c3807964-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512983,
+    "update_time": 1783512983,
+    "_id": "https://baochinhphu.vn/"
+  },
+  "https://www.baidu.com/": {
+    "chunk_ids": [
+      "doc-10265bf4c3807964-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512983,
+    "update_time": 1783512983,
+    "_id": "https://www.baidu.com/"
+  },
+  "HTTP status code 200/": {
+    "chunk_ids": [
+      "doc-10265bf4c3807964-chunk-000",
+      "doc-e0c9038a3253135e-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783513928,
+    "_id": "HTTP status code 200/"
+  },
+  "HTTPS/": {
+    "chunk_ids": [
+      "doc-10265bf4c3807964-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512983,
+    "update_time": 1783512983,
+    "_id": "HTTPS/"
+  },
+  "https://www.google.com.vn/": {
+    "chunk_ids": [
+      "doc-10265bf4c3807964-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512983,
+    "update_time": 1783512983,
+    "_id": "https://www.google.com.vn/"
+  },
+  "https://www.baidu.com.cn/": {
+    "chunk_ids": [
+      "doc-10265bf4c3807964-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512983,
+    "update_time": 1783512983,
+    "_id": "https://www.baidu.com.cn/"
+  },
+  "TLS/SSL certificate/": {
+    "chunk_ids": [
+      "doc-10265bf4c3807964-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783512983,
+    "update_time": 1783512983,
+    "_id": "TLS/SSL certificate/"
+  },
+  "protocol_used": {
+    "chunk_ids": [
+      "doc-c8b69638d91f5968-chunk-000",
+      "doc-eda069a334999dea-chunk-000",
+      "doc-f48bf7d8f868d9fd-chunk-000"
+    ],
+    "count": 3,
+    "update_time": 1783516574,
+    "_id": "protocol_used"
+  },
+  "domain_type": {
+    "chunk_ids": [
+      "doc-c8b69638d91f5968-chunk-000",
+      "doc-35a30896c07fa2ad-chunk-000",
+      "doc-25f4fbb0eb09c0a1-chunk-000",
+      "doc-a6e7cfa840b81729-chunk-000",
+      "doc-f48bf7d8f868d9fd-chunk-000"
+    ],
+    "count": 5,
+    "update_time": 1783516574,
+    "_id": "domain_type"
+  },
+  "HTTP_status_code": {
+    "chunk_ids": [
+      "doc-c8b69638d91f5968-chunk-000",
+      "doc-35a30896c07fa2ad-chunk-000",
+      "doc-89afc1f304f9434f-chunk-000",
+      "doc-eda069a334999dea-chunk-000",
+      "doc-79de1908ee0de157-chunk-000",
+      "doc-a480c254969fc7e5-chunk-000"
+    ],
+    "count": 6,
+    "update_time": 1783517449,
+    "_id": "HTTP_status_code"
+  },
+  "domain_serves_content_over_protocol_used": {
+    "chunk_ids": [
+      "doc-c8b69638d91f5968-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513002,
+    "update_time": 1783513002,
+    "_id": "domain_serves_content_over_protocol_used"
+  },
+  "domain_canonical_address": {
+    "chunk_ids": [
+      "doc-c8b69638d91f5968-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513002,
+    "update_time": 1783513002,
+    "_id": "domain_canonical_address"
+  },
+  "domain_has_valid_TLS_certificate": {
+    "chunk_ids": [
+      "doc-c8b69638d91f5968-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513002,
+    "update_time": 1783513002,
+    "_id": "domain_has_valid_TLS_certificate"
+  },
+  "benhviendakhoaquangxuong.vn": {
+    "chunk_ids": [
+      "doc-61ae5154759c66ca-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513014,
+    "update_time": 1783513014,
+    "_id": "benhviendakhoaquangxuong.vn"
+  },
+  "baoquocte.vn": {
+    "chunk_ids": [
+      "doc-35a30896c07fa2ad-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513020,
+    "update_time": 1783513020,
+    "_id": "baoquocte.vn"
+  },
+  "benhviendakhoasontay.vn": {
+    "chunk_ids": [
+      "doc-fa4fc262d147ebdc-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513036,
+    "update_time": 1783513036,
+    "_id": "benhviendakhoasontay.vn"
+  },
+  "benign, non-phishing": {
+    "chunk_ids": [
+      "doc-fa4fc262d147ebdc-chunk-000",
+      "doc-849eb76d1c05a33f-chunk-000",
+      "doc-1bb0acd0b8efe587-chunk-000",
+      "doc-c947ad0c78451447-chunk-000",
+      "doc-34d697626ff20256-chunk-000",
+      "doc-478f3566ee531925-chunk-000",
+      "doc-aa2537217b70e0bc-chunk-000",
+      "doc-c8ffffb7de3e38f2-chunk-000"
+    ],
+    "count": 8,
+    "update_time": 1783517487,
+    "_id": "benign, non-phishing"
+  },
+  "Vietnamese generic domain": {
+    "chunk_ids": [
+      "doc-fa4fc262d147ebdc-chunk-000",
+      "doc-100a1342d3bd4a9d-chunk-000",
+      "doc-042bb71ee3061f2d-chunk-000"
+    ],
+    "count": 3,
+    "update_time": 1783517465,
+    "_id": "Vietnamese generic domain"
+  },
+  "apfoodsvn.com": {
+    "chunk_ids": [
+      "doc-ded19f0cf2ac7a95-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513048,
+    "update_time": 1783513048,
+    "_id": "apfoodsvn.com"
+  },
+  "canonical address": {
+    "chunk_ids": [
+      "doc-ded19f0cf2ac7a95-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513048,
+    "update_time": 1783513048,
+    "_id": "canonical address"
+  },
+  "protocol": {
+    "chunk_ids": [
+      "doc-ded19f0cf2ac7a95-chunk-000",
+      "doc-6fe89a7d8fc8a05e-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783515768,
+    "_id": "protocol"
+  },
+  "protocol version": {
+    "chunk_ids": [
+      "doc-ded19f0cf2ac7a95-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513048,
+    "update_time": 1783513048,
+    "_id": "protocol version"
+  },
+  "status classification": {
+    "chunk_ids": [
+      "doc-ded19f0cf2ac7a95-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513048,
+    "update_time": 1783513048,
+    "_id": "status classification"
+  },
+  "baohaiphong.vn": {
+    "chunk_ids": [
+      "doc-849eb76d1c05a33f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513058,
+    "update_time": 1783513058,
+    "_id": "baohaiphong.vn"
+  },
+  "TLS/SSL certificate": {
+    "chunk_ids": [
+      "doc-849eb76d1c05a33f-chunk-000",
+      "doc-c947ad0c78451447-chunk-000",
+      "doc-91701b40ca2dcee6-chunk-000",
+      "doc-34d697626ff20256-chunk-000",
+      "doc-aa2537217b70e0bc-chunk-000",
+      "doc-b91e72c760c5786f-chunk-000",
+      "doc-9cd17cb3c2f388b2-chunk-000"
+    ],
+    "count": 7,
+    "update_time": 1783516778,
+    "_id": "TLS/SSL certificate"
+  },
+  "1001gr.com": {
+    "chunk_ids": [
+      "doc-7afabcee470aa9f7-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513064,
+    "update_time": 1783513064,
+    "_id": "1001gr.com"
+  },
+  "resolved_address": {
+    "chunk_ids": [
+      "doc-967d769969397d1d-chunk-000",
+      "doc-0f99606266f1ed0f-chunk-000",
+      "doc-00405cc3faef80b2-chunk-000",
+      "doc-c8ffffb7de3e38f2-chunk-000"
+    ],
+    "count": 4,
+    "update_time": 1783517487,
+    "_id": "resolved_address"
+  },
+  "baoquangtri.vn": {
+    "chunk_ids": [
+      "doc-e763c2dba4fe052c-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513102,
+    "update_time": 1783513102,
+    "_id": "baoquangtri.vn"
+  },
+  "https://baoquangtri.vn/": {
+    "chunk_ids": [
+      "doc-e763c2dba4fe052c-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513102,
+    "update_time": 1783513102,
+    "_id": "https://baoquangtri.vn/"
+  },
+  "baoquangngai.vn": {
+    "chunk_ids": [
+      "doc-f831eb062cd03874-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513106,
+    "update_time": 1783513106,
+    "_id": "baoquangngai.vn"
+  },
+  "benhviendakhoahoaiduc.vn": {
+    "chunk_ids": [
+      "doc-2b202d47040fb93f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513116,
+    "update_time": 1783513116,
+    "_id": "benhviendakhoahoaiduc.vn"
+  },
+  "has_address": {
+    "chunk_ids": [
+      "doc-2b202d47040fb93f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513116,
+    "update_time": 1783513116,
+    "_id": "has_address"
+  },
+  "uses_protocol": {
+    "chunk_ids": [
+      "doc-2b202d47040fb93f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513116,
+    "update_time": 1783513116,
+    "_id": "uses_protocol"
+  },
+  "has_valid_certificate": {
+    "chunk_ids": [
+      "doc-2b202d47040fb93f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513116,
+    "update_time": 1783513116,
+    "_id": "has_valid_certificate"
+  },
+  "used_by": {
+    "chunk_ids": [
+      "doc-2b202d47040fb93f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513116,
+    "update_time": 1783513116,
+    "_id": "used_by"
+  },
+  "is_classified_as": {
+    "chunk_ids": [
+      "doc-2b202d47040fb93f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513116,
+    "update_time": 1783513116,
+    "_id": "is_classified_as"
+  },
+  "attp.thanhhoa.gov.vn": {
+    "chunk_ids": [
+      "doc-3e5deaea04f3ec3a-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513129,
+    "update_time": 1783513129,
+    "_id": "attp.thanhhoa.gov.vn"
+  },
+  "https://attp.thanhhoa.gov.vn/": {
+    "chunk_ids": [
+      "doc-3e5deaea04f3ec3a-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513129,
+    "update_time": 1783513129,
+    "_id": "https://attp.thanhhoa.gov.vn/"
+  },
+  "HTTPS connection required": {
+    "chunk_ids": [
+      "doc-3e5deaea04f3ec3a-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513129,
+    "update_time": 1783513129,
+    "_id": "HTTPS connection required"
+  },
+  "has valid TLS/SSL certificate": {
+    "chunk_ids": [
+      "doc-3e5deaea04f3ec3a-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513129,
+    "update_time": 1783513129,
+    "_id": "has valid TLS/SSL certificate"
+  },
+  "HTTPS protocol used": {
+    "chunk_ids": [
+      "doc-3e5deaea04f3ec3a-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513129,
+    "update_time": 1783513129,
+    "_id": "HTTPS protocol used"
+  },
+  "benhviendkkvngoclac.vn": {
+    "chunk_ids": [
+      "doc-1bb0acd0b8efe587-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513152,
+    "update_time": 1783513152,
+    "_id": "benhviendkkvngoclac.vn"
+  },
+  "HTTP Status Code 200": {
+    "chunk_ids": [
+      "doc-1bb0acd0b8efe587-chunk-000",
+      "doc-ce9f08f8b295ebea-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783514775,
+    "_id": "HTTP Status Code 200"
+  },
+  "https://benhviendkkvngoclac.vn/": {
+    "chunk_ids": [
+      "doc-1bb0acd0b8efe587-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513157,
+    "update_time": 1783513157,
+    "_id": "https://benhviendkkvngoclac.vn/"
+  },
+  "antv.gov.vn": {
+    "chunk_ids": [
+      "doc-64fb0627b58d6d09-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513164,
+    "update_time": 1783513164,
+    "_id": "antv.gov.vn"
+  },
+  "https://antv.gov.vn/": {
+    "chunk_ids": [
+      "doc-64fb0627b58d6d09-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513164,
+    "update_time": 1783513164,
+    "_id": "https://antv.gov.vn/"
+  },
+  "HTTPS protocol": {
+    "chunk_ids": [
+      "doc-64fb0627b58d6d09-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513164,
+    "update_time": 1783513164,
+    "_id": "HTTPS protocol"
+  },
+  "valid TLS/SSL certificate": {
+    "chunk_ids": [
+      "doc-64fb0627b58d6d09-chunk-000",
+      "doc-0a66feaffcd1f561-chunk-000",
+      "doc-bba413a8a4c01f02-chunk-000",
+      "doc-b943dcce7bd42db0-chunk-000"
+    ],
+    "count": 4,
+    "update_time": 1783516788,
+    "_id": "valid TLS/SSL certificate"
+  },
+  "legitimate (benign, non-phishing)": {
+    "chunk_ids": [
+      "doc-64fb0627b58d6d09-chunk-000",
+      "doc-bba413a8a4c01f02-chunk-000",
+      "doc-b91e72c760c5786f-chunk-000"
+    ],
+    "count": 3,
+    "update_time": 1783516751,
+    "_id": "legitimate (benign, non-phishing)"
+  },
+  "TLS/SSL_certificate": {
+    "chunk_ids": [
+      "doc-9e424365f1135b22-chunk-000",
+      "doc-32025ef867b9ee62-chunk-000",
+      "doc-ae532370bc05357a-chunk-000",
+      "doc-c06b3204d80eb3b9-chunk-000",
+      "doc-3cf16d0e8d0edfa0-chunk-000"
+    ],
+    "count": 5,
+    "update_time": 1783517501,
+    "_id": "TLS/SSL_certificate"
+  },
+  "generic_domain_type": {
+    "chunk_ids": [
+      "doc-9e424365f1135b22-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513173,
+    "update_time": 1783513173,
+    "_id": "generic_domain_type"
+  },
+  "bandantoc.caobang.gov.vn": {
+    "chunk_ids": [
+      "doc-32025ef867b9ee62-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513188,
+    "update_time": 1783513188,
+    "_id": "bandantoc.caobang.gov.vn"
+  },
+  "benign": {
+    "chunk_ids": [
+      "doc-32025ef867b9ee62-chunk-000",
+      "doc-f63cd9962bed1f36-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783516735,
+    "_id": "benign"
+  },
+  "angelagold.com.vn": {
+    "chunk_ids": [
+      "doc-bbbebd7b3f5dd91d-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513801,
+    "update_time": 1783513801,
+    "_id": "angelagold.com.vn"
+  },
+  "com.vn": {
+    "chunk_ids": [
+      "doc-bbbebd7b3f5dd91d-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513801,
+    "update_time": 1783513801,
+    "_id": "com.vn"
+  },
+  "https://angelagold.com.vn/": {
+    "chunk_ids": [
+      "doc-bbbebd7b3f5dd91d-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513809,
+    "update_time": 1783513809,
+    "_id": "https://angelagold.com.vn/"
+  },
+  "serves_content_over_https": {
+    "chunk_ids": [
+      "doc-bbbebd7b3f5dd91d-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513809,
+    "update_time": 1783513809,
+    "_id": "serves_content_over_https"
+  },
+  "valid_tls_ssl_certificate": {
+    "chunk_ids": [
+      "doc-bbbebd7b3f5dd91d-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513809,
+    "update_time": 1783513809,
+    "_id": "valid_tls_ssl_certificate"
+  },
+  "baophutho.vn": {
+    "chunk_ids": [
+      "doc-25f4fbb0eb09c0a1-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513820,
+    "update_time": 1783513820,
+    "_id": "baophutho.vn"
+  },
+  "response_status_code": {
+    "chunk_ids": [
+      "doc-25f4fbb0eb09c0a1-chunk-000",
+      "doc-f48bf7d8f868d9fd-chunk-000",
+      "doc-c8ffffb7de3e38f2-chunk-000",
+      "doc-0c00c41a65c1048f-chunk-000"
+    ],
+    "count": 4,
+    "update_time": 1783517523,
+    "_id": "response_status_code"
+  },
+  "baoloc.lamdong.gov.vn": {
+    "chunk_ids": [
+      "doc-aea3bf21ffd12284-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513829,
+    "update_time": 1783513829,
+    "_id": "baoloc.lamdong.gov.vn"
+  },
+  "baodanang.vn": {
+    "chunk_ids": [
+      "doc-a2cf985831eaec4f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513844,
+    "update_time": 1783513844,
+    "_id": "baodanang.vn"
+  },
+  "Vietnamese": {
+    "chunk_ids": [
+      "doc-a2cf985831eaec4f-chunk-000",
+      "doc-d0c6a624584f021c-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783514762,
+    "_id": "Vietnamese"
+  },
+  "HTTP_status_code_200_response": {
+    "chunk_ids": [
+      "doc-a2cf985831eaec4f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513844,
+    "update_time": 1783513844,
+    "_id": "HTTP_status_code_200_response"
+  },
+  "HTTPS_used": {
+    "chunk_ids": [
+      "doc-a2cf985831eaec4f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513844,
+    "update_time": 1783513844,
+    "_id": "HTTPS_used"
+  },
+  "top_level_domain_vn": {
+    "chunk_ids": [
+      "doc-a2cf985831eaec4f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513844,
+    "update_time": 1783513844,
+    "_id": "top_level_domain_vn"
+  },
+  "type_of_website_live_active_Vietnamese_top_level_domain": {
+    "chunk_ids": [
+      "doc-a2cf985831eaec4f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513844,
+    "update_time": 1783513844,
+    "_id": "type_of_website_live_active_Vietnamese_top_level_domain"
+  },
+  "generic_domain_vn": {
+    "chunk_ids": [
+      "doc-a2cf985831eaec4f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513844,
+    "update_time": 1783513844,
+    "_id": "generic_domain_vn"
+  },
+  "domain_serves_content_https": {
+    "chunk_ids": [
+      "doc-a2cf985831eaec4f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513844,
+    "update_time": 1783513844,
+    "_id": "domain_serves_content_https"
+  },
+  "status_code_200_response": {
+    "chunk_ids": [
+      "doc-a2cf985831eaec4f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513844,
+    "update_time": 1783513844,
+    "_id": "status_code_200_response"
+  },
+  "domain_type_vn_top_level_domain": {
+    "chunk_ids": [
+      "doc-a2cf985831eaec4f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513844,
+    "update_time": 1783513844,
+    "_id": "domain_type_vn_top_level_domain"
+  },
+  "baotangdanang.vn": {
+    "chunk_ids": [
+      "doc-4ae6b7d220967dde-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513858,
+    "update_time": 1783513858,
+    "_id": "baotangdanang.vn"
+  },
+  "benhviendalieuthanhhoa.com": {
+    "chunk_ids": [
+      "doc-ec5950921691ee86-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513864,
+    "update_time": 1783513864,
+    "_id": "benhviendalieuthanhhoa.com"
+  },
+  "bachthong.gov.vn": {
+    "chunk_ids": [
+      "doc-4b5b88af3bf1abae-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513874,
+    "update_time": 1783513874,
+    "_id": "bachthong.gov.vn"
+  },
+  "gov.vn": {
+    "chunk_ids": [
+      "doc-4b5b88af3bf1abae-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513874,
+    "update_time": 1783513874,
+    "_id": "gov.vn"
+  },
+  "https://bachthong.gov.vn/": {
+    "chunk_ids": [
+      "doc-4b5b88af3bf1abae-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513874,
+    "update_time": 1783513874,
+    "_id": "https://bachthong.gov.vn/"
+  },
+  "benhvienhadong.vn": {
+    "chunk_ids": [
+      "doc-822ef6d98b2c1fd5-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513882,
+    "update_time": 1783513882,
+    "_id": "benhvienhadong.vn"
+  },
+  "website anninhthudo.vn": {
+    "chunk_ids": [
+      "doc-33b1db841de76bc5-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513892,
+    "update_time": 1783513892,
+    "_id": "website anninhthudo.vn"
+  },
+  "anninhthudo.vn": {
+    "chunk_ids": [
+      "doc-33b1db841de76bc5-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513892,
+    "update_time": 1783513892,
+    "_id": "anninhthudo.vn"
+  },
+  "benhvien199.vn": {
+    "chunk_ids": [
+      "doc-e8e63098e28d1970-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513898,
+    "update_time": 1783513898,
+    "_id": "benhvien199.vn"
+  },
+  "baocao.vinhlong.gov.vn": {
+    "chunk_ids": [
+      "doc-e0c9038a3253135e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513914,
+    "update_time": 1783513914,
+    "_id": "baocao.vinhlong.gov.vn"
+  },
+  "benhviencamranh.khanhhoa.gov.vn": {
+    "chunk_ids": [
+      "doc-726f050eee468a7c-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513923,
+    "update_time": 1783513923,
+    "_id": "benhviencamranh.khanhhoa.gov.vn"
+  },
+  "https://benhviencamranh.khanhhoa.gov.vn/": {
+    "chunk_ids": [
+      "doc-726f050eee468a7c-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513923,
+    "update_time": 1783513923,
+    "_id": "https://benhviencamranh.khanhhoa.gov.vn/"
+  },
+  "https://baocao.vinhlong.gov.vn/": {
+    "chunk_ids": [
+      "doc-e0c9038a3253135e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513928,
+    "update_time": 1783513928,
+    "_id": "https://baocao.vinhlong.gov.vn/"
+  },
+  ".gov.vn/": {
+    "chunk_ids": [
+      "doc-e0c9038a3253135e-chunk-000",
+      "doc-adafd51d6de21c11-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783514598,
+    "_id": ".gov.vn/"
+  },
+  "returns_location": {
+    "chunk_ids": [
+      "doc-642ee8fb62672e69-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783513941,
+    "update_time": 1783513941,
+    "_id": "returns_location"
+  },
+  "baoholaodongtot.com": {
+    "chunk_ids": [
+      "doc-1a0f469fe5359528-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514550,
+    "update_time": 1783514550,
+    "_id": "baoholaodongtot.com"
+  },
+  "https://www.baoholaodongtot.com/": {
+    "chunk_ids": [
+      "doc-1a0f469fe5359528-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514550,
+    "update_time": 1783514550,
+    "_id": "https://www.baoholaodongtot.com/"
+  },
+  "Classified as": {
+    "chunk_ids": [
+      "doc-1a0f469fe5359528-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514550,
+    "update_time": 1783514550,
+    "_id": "Classified as"
+  },
+  "baothuathienhue.vn": {
+    "chunk_ids": [
+      "doc-71448b9b84fb28ae-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514576,
+    "update_time": 1783514576,
+    "_id": "baothuathienhue.vn"
+  },
+  "https://huengaynay.vn/": {
+    "chunk_ids": [
+      "doc-71448b9b84fb28ae-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514576,
+    "update_time": 1783514576,
+    "_id": "https://huengaynay.vn/"
+  },
+  "baolam.lamdong.gov.vn": {
+    "chunk_ids": [
+      "doc-4c5e6435e42ca3ca-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514584,
+    "update_time": 1783514584,
+    "_id": "baolam.lamdong.gov.vn"
+  },
+  "https://baolam.lamdong.gov.vn/": {
+    "chunk_ids": [
+      "doc-4c5e6435e42ca3ca-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514584,
+    "update_time": 1783514584,
+    "_id": "https://baolam.lamdong.gov.vn/"
+  },
+  "antoanthucphamlamdong.gov.vn": {
+    "chunk_ids": [
+      "doc-adafd51d6de21c11-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514598,
+    "update_time": 1783514598,
+    "_id": "antoanthucphamlamdong.gov.vn"
+  },
+  "https://antoanthucphamlamdong.gov.vn/": {
+    "chunk_ids": [
+      "doc-adafd51d6de21c11-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514598,
+    "update_time": 1783514598,
+    "_id": "https://antoanthucphamlamdong.gov.vn/"
+  },
+  "antoanthucphamlamdong.gov.vn/": {
+    "chunk_ids": [
+      "doc-adafd51d6de21c11-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514598,
+    "update_time": 1783514598,
+    "_id": "antoanthucphamlamdong.gov.vn/"
+  },
+  "batdongsanbaria.com": {
+    "chunk_ids": [
+      "doc-20fa7307e419e6b1-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514606,
+    "update_time": 1783514606,
+    "_id": "batdongsanbaria.com"
+  },
+  "bqlctgtqng.vn": {
+    "chunk_ids": [
+      "doc-b1b666d3046217b8-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514612,
+    "update_time": 1783514612,
+    "_id": "bqlctgtqng.vn"
+  },
+  "Website bod.com.vn": {
+    "chunk_ids": [
+      "doc-e0116f2f76b2ea41-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514618,
+    "update_time": 1783514618,
+    "_id": "Website bod.com.vn"
+  },
+  "bvhoaphu.vinhlong.gov.vn": {
+    "chunk_ids": [
+      "doc-c947ad0c78451447-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514628,
+    "update_time": 1783514628,
+    "_id": "bvhoaphu.vinhlong.gov.vn"
+  },
+  "https://bvhoaphu.vinhlong.gov.vn/": {
+    "chunk_ids": [
+      "doc-c947ad0c78451447-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514628,
+    "update_time": 1783514628,
+    "_id": "https://bvhoaphu.vinhlong.gov.vn/"
+  },
+  "HTTPS enabled": {
+    "chunk_ids": [
+      "doc-c947ad0c78451447-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514628,
+    "update_time": 1783514628,
+    "_id": "HTTPS enabled"
+  },
+  "benhvienkhanhhoa.org.vn": {
+    "chunk_ids": [
+      "doc-119890c59d31a045-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514636,
+    "update_time": 1783514636,
+    "_id": "benhvienkhanhhoa.org.vn"
+  },
+  "bvdkhoanghoa.vn": {
+    "chunk_ids": [
+      "doc-2659b627ac95e2bb-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514642,
+    "update_time": 1783514642,
+    "_id": "bvdkhoanghoa.vn"
+  },
+  "bvckmat.vinhlong.gov.vn": {
+    "chunk_ids": [
+      "doc-a2fa8c722e356bef-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514650,
+    "update_time": 1783514650,
+    "_id": "bvckmat.vinhlong.gov.vn"
+  },
+  "bvnhietdoikh.vn": {
+    "chunk_ids": [
+      "doc-ae6a766a2ba0da75-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514660,
+    "update_time": 1783514660,
+    "_id": "bvnhietdoikh.vn"
+  },
+  "benhvienninhhoa.khanhhoa.gov.vn": {
+    "chunk_ids": [
+      "doc-72da5f9ac102a7ea-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514680,
+    "update_time": 1783514680,
+    "_id": "benhvienninhhoa.khanhhoa.gov.vn"
+  },
+  "benhvienninhoa.khanhhoa.gov.vn": {
+    "chunk_ids": [
+      "doc-72da5f9ac102a7ea-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514689,
+    "update_time": 1783514689,
+    "_id": "benhvienninhoa.khanhhoa.gov.vn"
+  },
+  "https://benhvienninhhoa.khanhhoa.gov.vn/": {
+    "chunk_ids": [
+      "doc-72da5f9ac102a7ea-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514689,
+    "update_time": 1783514689,
+    "_id": "https://benhvienninhhoa.khanhhoa.gov.vn/"
+  },
+  "https://benhvienninhoa.khanhhoa.gov.vn/": {
+    "chunk_ids": [
+      "doc-72da5f9ac102a7ea-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514689,
+    "update_time": 1783514689,
+    "_id": "https://benhvienninhoa.khanhhoa.gov.vn/"
+  },
+  "benhvienphusanthanhhoa.vn": {
+    "chunk_ids": [
+      "doc-83e7ff2a3cfbf4ae-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514694,
+    "update_time": 1783514694,
+    "_id": "benhvienphusanthanhhoa.vn"
+  },
+  "bumas.misa.vn": {
+    "chunk_ids": [
+      "doc-96cc68fae2531513-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514700,
+    "update_time": 1783514700,
+    "_id": "bumas.misa.vn"
+  },
+  "HTTPS connection": {
+    "chunk_ids": [
+      "doc-96cc68fae2531513-chunk-000",
+      "doc-a2ab8d14e2d52762-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783515783,
+    "_id": "HTTPS connection"
+  },
+  "TLS/SSL certificate validation": {
+    "chunk_ids": [
+      "doc-96cc68fae2531513-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514700,
+    "update_time": 1783514700,
+    "_id": "TLS/SSL certificate validation"
+  },
+  "Classification as legitimate website": {
+    "chunk_ids": [
+      "doc-96cc68fae2531513-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514700,
+    "update_time": 1783514700,
+    "_id": "Classification as legitimate website"
+  },
+  "bvhttdl.gov.vn": {
+    "chunk_ids": [
+      "doc-0a66feaffcd1f561-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514722,
+    "update_time": 1783514722,
+    "_id": "bvhttdl.gov.vn"
+  },
+  "benign, non-phishing website": {
+    "chunk_ids": [
+      "doc-0a66feaffcd1f561-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514722,
+    "update_time": 1783514722,
+    "_id": "benign, non-phishing website"
+  },
+  "https://bvhttdl.gov.vn/": {
+    "chunk_ids": [
+      "doc-0a66feaffcd1f561-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514722,
+    "update_time": 1783514722,
+    "_id": "https://bvhttdl.gov.vn/"
+  },
+  "HTTPS enabled for security": {
+    "chunk_ids": [
+      "doc-0a66feaffcd1f561-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514722,
+    "update_time": 1783514722,
+    "_id": "HTTPS enabled for security"
+  },
+  "classified as benign, non-phishing website": {
+    "chunk_ids": [
+      "doc-0a66feaffcd1f561-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514722,
+    "update_time": 1783514722,
+    "_id": "classified as benign, non-phishing website"
+  },
+  "benhvientimhanoi.vn": {
+    "chunk_ids": [
+      "doc-5b625e211def9b03-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514736,
+    "update_time": 1783514736,
+    "_id": "benhvientimhanoi.vn"
+  },
+  "bepxanh.com": {
+    "chunk_ids": [
+      "doc-97782ac3af67b112-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514742,
+    "update_time": 1783514742,
+    "_id": "bepxanh.com"
+  },
+  "bqlkkt.gialai.gov.vn": {
+    "chunk_ids": [
+      "doc-26f2e2fa5519ec7f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514752,
+    "update_time": 1783514752,
+    "_id": "bqlkkt.gialai.gov.vn"
+  },
+  "benhvientamthan.quangngai.gov.vn": {
+    "chunk_ids": [
+      "doc-d0c6a624584f021c-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514762,
+    "update_time": 1783514762,
+    "_id": "benhvientamthan.quangngai.gov.vn"
+  },
+  "valid_TLS/SSL_certificate": {
+    "chunk_ids": [
+      "doc-d0c6a624584f021c-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514762,
+    "update_time": 1783514762,
+    "_id": "valid_TLS/SSL_certificate"
+  },
+  "benhvientrieuson.vn": {
+    "chunk_ids": [
+      "doc-ce9f08f8b295ebea-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514775,
+    "update_time": 1783514775,
+    "_id": "benhvientrieuson.vn"
+  },
+  "benhvienungbuoukhanhhoa.vn": {
+    "chunk_ids": [
+      "doc-cdb148760f9947e4-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514783,
+    "update_time": 1783514783,
+    "_id": "benhvienungbuoukhanhhoa.vn"
+  },
+  "benhviendalieu.khanhhoa.gov.vn": {
+    "chunk_ids": [
+      "doc-8724b9ff943bfa51-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514903,
+    "update_time": 1783514903,
+    "_id": "benhviendalieu.khanhhoa.gov.vn"
+  },
+  "blog.hub-js.com": {
+    "chunk_ids": [
+      "doc-82d1e3ac8b538b9e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514909,
+    "update_time": 1783514909,
+    "_id": "blog.hub-js.com"
+  },
+  "bvdkkvnhkt.org.vn": {
+    "chunk_ids": [
+      "doc-fc2c91ccd0db54df-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514916,
+    "update_time": 1783514916,
+    "_id": "bvdkkvnhkt.org.vn"
+  },
+  ".org.vn": {
+    "chunk_ids": [
+      "doc-fc2c91ccd0db54df-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514916,
+    "update_time": 1783514916,
+    "_id": ".org.vn"
+  },
+  "bpmc.mofa.gov.vn": {
+    "chunk_ids": [
+      "doc-9c8ef78b0d12f4ce-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514923,
+    "update_time": 1783514923,
+    "_id": "bpmc.mofa.gov.vn"
+  },
+  "bqlbdcr.khanhhoa.gov.vn": {
+    "chunk_ids": [
+      "doc-a7d1b306b6d6315c-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514950,
+    "update_time": 1783514950,
+    "_id": "bqlbdcr.khanhhoa.gov.vn"
+  },
+  "http://bqlbdcr.khanhhoa.gov.vn/": {
+    "chunk_ids": [
+      "doc-a7d1b306b6d6315c-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514950,
+    "update_time": 1783514950,
+    "_id": "http://bqlbdcr.khanhhoa.gov.vn/"
+  },
+  "khanhhoa.gov.vn": {
+    "chunk_ids": [
+      "doc-a7d1b306b6d6315c-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783514950,
+    "update_time": 1783514950,
+    "_id": "khanhhoa.gov.vn"
+  },
+  "bocongan.gov.vn": {
+    "chunk_ids": [
+      "doc-34dbd33263a610df-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515597,
+    "update_time": 1783515597,
+    "_id": "bocongan.gov.vn"
+  },
+  "bkhost.vn": {
+    "chunk_ids": [
+      "doc-91701b40ca2dcee6-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515646,
+    "update_time": 1783515646,
+    "_id": "bkhost.vn"
+  },
+  "benhvienmathanoi.gov.vn": {
+    "chunk_ids": [
+      "doc-6feb4e6590a160a5-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515663,
+    "update_time": 1783515663,
+    "_id": "benhvienmathanoi.gov.vn"
+  },
+  "HTTPS connection status": {
+    "chunk_ids": [
+      "doc-91701b40ca2dcee6-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515673,
+    "update_time": 1783515673,
+    "_id": "HTTPS connection status"
+  },
+  "Canonical address": {
+    "chunk_ids": [
+      "doc-91701b40ca2dcee6-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515673,
+    "update_time": 1783515673,
+    "_id": "Canonical address"
+  },
+  "https://bkhost.vn/": {
+    "chunk_ids": [
+      "doc-91701b40ca2dcee6-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515673,
+    "update_time": 1783515673,
+    "_id": "https://bkhost.vn/"
+  },
+  "TLS/SSL certificate address": {
+    "chunk_ids": [
+      "doc-91701b40ca2dcee6-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515673,
+    "update_time": 1783515673,
+    "_id": "TLS/SSL certificate address"
+  },
+  "https://benhvienmathanoi.gov.vn/": {
+    "chunk_ids": [
+      "doc-6feb4e6590a160a5-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515677,
+    "update_time": 1783515677,
+    "_id": "https://benhvienmathanoi.gov.vn/"
+  },
+  "valid_certificate_status": {
+    "chunk_ids": [
+      "doc-eda069a334999dea-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515688,
+    "update_time": 1783515688,
+    "_id": "valid_certificate_status"
+  },
+  "bvkvnghison.vn": {
+    "chunk_ids": [
+      "doc-34d697626ff20256-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515719,
+    "update_time": 1783515719,
+    "_id": "bvkvnghison.vn"
+  },
+  "https://bvkvnghison.vn/": {
+    "chunk_ids": [
+      "doc-34d697626ff20256-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515719,
+    "update_time": 1783515719,
+    "_id": "https://bvkvnghison.vn/"
+  },
+  "bvdkmelinh.vn": {
+    "chunk_ids": [
+      "doc-478f3566ee531925-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515727,
+    "update_time": 1783515727,
+    "_id": "bvdkmelinh.vn"
+  },
+  "http status code 200": {
+    "chunk_ids": [
+      "doc-478f3566ee531925-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515727,
+    "update_time": 1783515727,
+    "_id": "http status code 200"
+  },
+  "benhvienungbuouthanhhoa.vn": {
+    "chunk_ids": [
+      "doc-4323f9b4e8a83661-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515747,
+    "update_time": 1783515747,
+    "_id": "benhvienungbuouthanhhoa.vn"
+  },
+  "https://benhvienungbuouthanhhoa.vn/": {
+    "chunk_ids": [
+      "doc-4323f9b4e8a83661-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515747,
+    "update_time": 1783515747,
+    "_id": "https://benhvienungbuouthanhhoa.vn/"
+  },
+  "redirects_to": {
+    "chunk_ids": [
+      "doc-6fe89a7d8fc8a05e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515768,
+    "update_time": 1783515768,
+    "_id": "redirects_to"
+  },
+  "status": {
+    "chunk_ids": [
+      "doc-6fe89a7d8fc8a05e-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515768,
+    "update_time": 1783515768,
+    "_id": "status"
+  },
+  "benhvienranghammatdn.vn": {
+    "chunk_ids": [
+      "doc-a2ab8d14e2d52762-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515783,
+    "update_time": 1783515783,
+    "_id": "benhvienranghammatdn.vn"
+  },
+  "https://benhvienranghammatdn.vn/": {
+    "chunk_ids": [
+      "doc-a2ab8d14e2d52762-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515783,
+    "update_time": 1783515783,
+    "_id": "https://benhvienranghammatdn.vn/"
+  },
+  "HTTP response status": {
+    "chunk_ids": [
+      "doc-a2ab8d14e2d52762-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515783,
+    "update_time": 1783515783,
+    "_id": "HTTP response status"
+  },
+  "HTTP response code": {
+    "chunk_ids": [
+      "doc-a2ab8d14e2d52762-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515783,
+    "update_time": 1783515783,
+    "_id": "HTTP response code"
+  },
+  "website language": {
+    "chunk_ids": [
+      "doc-a2ab8d14e2d52762-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515783,
+    "update_time": 1783515783,
+    "_id": "website language"
+  },
+  "secure connection type": {
+    "chunk_ids": [
+      "doc-a2ab8d14e2d52762-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515783,
+    "update_time": 1783515783,
+    "_id": "secure connection type"
+  },
+  "domain validity": {
+    "chunk_ids": [
+      "doc-a2ab8d14e2d52762-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515783,
+    "update_time": 1783515783,
+    "_id": "domain validity"
+  },
+  "website classification": {
+    "chunk_ids": [
+      "doc-a2ab8d14e2d52762-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515783,
+    "update_time": 1783515783,
+    "_id": "website classification"
+  },
+  "benhvienmyduc.com": {
+    "chunk_ids": [
+      "doc-992189ba1c75a864-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515795,
+    "update_time": 1783515795,
+    "_id": "benhvienmyduc.com"
+  },
+  "binhdinhhospital.com.vn": {
+    "chunk_ids": [
+      "doc-f69f7719252e6f15-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515806,
+    "update_time": 1783515806,
+    "_id": "binhdinhhospital.com.vn"
+  },
+  ".com.vn": {
+    "chunk_ids": [
+      "doc-f69f7719252e6f15-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515806,
+    "update_time": 1783515806,
+    "_id": ".com.vn"
+  },
+  "blockchain.vn": {
+    "chunk_ids": [
+      "doc-bba413a8a4c01f02-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515814,
+    "update_time": 1783515814,
+    "_id": "blockchain.vn"
+  },
+  "https://blockchain.vn/": {
+    "chunk_ids": [
+      "doc-bba413a8a4c01f02-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783515814,
+    "update_time": 1783515814,
+    "_id": "https://blockchain.vn/"
+  },
+  "benhviendakhoatinhphutho.vn": {
+    "chunk_ids": [
+      "doc-491e119c268ecc58-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516440,
+    "update_time": 1783516440,
+    "_id": "benhviendakhoatinhphutho.vn"
+  },
+  "HTTPS_usage": {
+    "chunk_ids": [
+      "doc-fee6f5b1fc23f05f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516448,
+    "update_time": 1783516448,
+    "_id": "HTTPS_usage"
+  },
+  "TLS_certificate_status": {
+    "chunk_ids": [
+      "doc-fee6f5b1fc23f05f-chunk-000",
+      "doc-2756082f9efbab94-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783516815,
+    "_id": "TLS_certificate_status"
+  },
+  "generic_domain": {
+    "chunk_ids": [
+      "doc-fee6f5b1fc23f05f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516448,
+    "update_time": 1783516448,
+    "_id": "generic_domain"
+  },
+  "baotainguyenmoitruong.vn": {
+    "chunk_ids": [
+      "doc-aa2537217b70e0bc-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516475,
+    "update_time": 1783516475,
+    "_id": "baotainguyenmoitruong.vn"
+  },
+  "valid_TLS_SSL_certificate": {
+    "chunk_ids": [
+      "doc-a6e7cfa840b81729-chunk-000",
+      "doc-a480c254969fc7e5-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783517456,
+    "_id": "valid_TLS_SSL_certificate"
+  },
+  "benhvienthanhoai.vn": {
+    "chunk_ids": [
+      "doc-5a8528b13264b470-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516504,
+    "update_time": 1783516504,
+    "_id": "benhvienthanhoai.vn"
+  },
+  "Location": {
+    "chunk_ids": [
+      "doc-5a8528b13264b470-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516504,
+    "update_time": 1783516504,
+    "_id": "Location"
+  },
+  "bvyersinnhatrang.vn": {
+    "chunk_ids": [
+      "doc-d9fe014dcb6d8dce-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516509,
+    "update_time": 1783516509,
+    "_id": "bvyersinnhatrang.vn"
+  },
+  "benhvientamthankhanhhoa.gov.vn": {
+    "chunk_ids": [
+      "doc-0024d9cd64ef46b3-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516523,
+    "update_time": 1783516523,
+    "_id": "benhvientamthankhanhhoa.gov.vn"
+  },
+  "https://benhvientamthankhanhhoa.gov.vn/": {
+    "chunk_ids": [
+      "doc-0024d9cd64ef46b3-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516523,
+    "update_time": 1783516523,
+    "_id": "https://benhvientamthankhanhhoa.gov.vn/"
+  },
+  "website bqldaddcn.tiengiang.gov.vn": {
+    "chunk_ids": [
+      "doc-e4177f1ff5770559-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516538,
+    "update_time": 1783516538,
+    "_id": "website bqldaddcn.tiengiang.gov.vn"
+  },
+  "Organization tiengiang.gov.vn": {
+    "chunk_ids": [
+      "doc-e4177f1ff5770559-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516538,
+    "update_time": 1783516538,
+    "_id": "Organization tiengiang.gov.vn"
+  },
+  "https://bqldaddcn.tiengiang.gov.vn/": {
+    "chunk_ids": [
+      "doc-e4177f1ff5770559-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516538,
+    "update_time": 1783516538,
+    "_id": "https://bqldaddcn.tiengiang.gov.vn/"
+  },
+  "HTTPS address": {
+    "chunk_ids": [
+      "doc-e4177f1ff5770559-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516538,
+    "update_time": 1783516538,
+    "_id": "HTTPS address"
+  },
+  "candientu.vn": {
+    "chunk_ids": [
+      "doc-30f96fde5820e330-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516543,
+    "update_time": 1783516543,
+    "_id": "candientu.vn"
+  },
+  "https://candientu.vn/": {
+    "chunk_ids": [
+      "doc-30f96fde5820e330-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516543,
+    "update_time": 1783516543,
+    "_id": "https://candientu.vn/"
+  },
+  "bvp.vinhlong.gov.vn": {
+    "chunk_ids": [
+      "doc-b4f8e7c8c6e7e2be-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516554,
+    "update_time": 1783516554,
+    "_id": "bvp.vinhlong.gov.vn"
+  },
+  "https://bvp.vinhlong.gov.vn/": {
+    "chunk_ids": [
+      "doc-b4f8e7c8c6e7e2be-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516554,
+    "update_time": 1783516554,
+    "_id": "https://bvp.vinhlong.gov.vn/"
+  },
+  "operated_by": {
+    "chunk_ids": [
+      "doc-f48bf7d8f868d9fd-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516574,
+    "update_time": 1783516574,
+    "_id": "operated_by"
+  },
+  "content_type": {
+    "chunk_ids": [
+      "doc-f48bf7d8f868d9fd-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516574,
+    "update_time": 1783516574,
+    "_id": "content_type"
+  },
+  "operating_protocol": {
+    "chunk_ids": [
+      "doc-f48bf7d8f868d9fd-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516574,
+    "update_time": 1783516574,
+    "_id": "operating_protocol"
+  },
+  "ciscosaigon.com": {
+    "chunk_ids": [
+      "doc-3ea298795f75f1ad-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516582,
+    "update_time": 1783516582,
+    "_id": "ciscosaigon.com"
+  },
+  "education_domain": {
+    "chunk_ids": [
+      "doc-db57d265a6bba579-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516588,
+    "update_time": 1783516588,
+    "_id": "education_domain"
+  },
+  "https://ciscosaigon.com/": {
+    "chunk_ids": [
+      "doc-3ea298795f75f1ad-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516596,
+    "update_time": 1783516596,
+    "_id": "https://ciscosaigon.com/"
+  },
+  "website_chatbinh.kimson.ninhbinh.gov.vn": {
+    "chunk_ids": [
+      "doc-8d7fb4c996bb1da4-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516611,
+    "update_time": 1783516611,
+    "_id": "website_chatbinh.kimson.ninhbinh.gov.vn"
+  },
+  ".khanhoa.edu.vn/": {
+    "chunk_ids": [
+      "doc-d1bad96ab56d4125-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516684,
+    "update_time": 1783516684,
+    "_id": ".khanhoa.edu.vn/"
+  },
+  "chuongduong.hanoi.gov.vn": {
+    "chunk_ids": [
+      "doc-22cb00df0762d235-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516694,
+    "update_time": 1783516694,
+    "_id": "chuongduong.hanoi.gov.vn"
+  },
+  ".ssl": {
+    "chunk_ids": [
+      "doc-22cb00df0762d235-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516694,
+    "update_time": 1783516694,
+    "_id": ".ssl"
+  },
+  "ccdsvinhlonggovvn": {
+    "chunk_ids": [
+      "doc-f8a96672f39cf2e8-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516706,
+    "update_time": 1783516706,
+    "_id": "ccdsvinhlonggovvn"
+  },
+  "httpstatuscode200": {
+    "chunk_ids": [
+      "doc-f8a96672f39cf2e8-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516706,
+    "update_time": 1783516706,
+    "_id": "httpstatuscode200"
+  },
+  "brt.vn": {
+    "chunk_ids": [
+      "doc-100a1342d3bd4a9d-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516717,
+    "update_time": 1783516717,
+    "_id": "brt.vn"
+  },
+  "https://ccds.vinhlong.gov.vn/": {
+    "chunk_ids": [
+      "doc-f8a96672f39cf2e8-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516720,
+    "update_time": 1783516720,
+    "_id": "https://ccds.vinhlong.gov.vn/"
+  },
+  "cchccongan.quangngai.gov.vn": {
+    "chunk_ids": [
+      "doc-b91e72c760c5786f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516751,
+    "update_time": 1783516751,
+    "_id": "cchccongan.quangngai.gov.vn"
+  },
+  "quangngai.gov.vn": {
+    "chunk_ids": [
+      "doc-b91e72c760c5786f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516751,
+    "update_time": 1783516751,
+    "_id": "quangngai.gov.vn"
+  },
+  "https://cchccongan.quangngai.gov.vn/": {
+    "chunk_ids": [
+      "doc-b91e72c760c5786f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516751,
+    "update_time": 1783516751,
+    "_id": "https://cchccongan.quangngai.gov.vn/"
+  },
+  "has_fully_qualified_domain_name": {
+    "chunk_ids": [
+      "doc-b91e72c760c5786f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516751,
+    "update_time": 1783516751,
+    "_id": "has_fully_qualified_domain_name"
+  },
+  "cchc.thanhhoa.gov.vn": {
+    "chunk_ids": [
+      "doc-f63cd9962bed1f36-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516760,
+    "update_time": 1783516760,
+    "_id": "cchc.thanhhoa.gov.vn"
+  },
+  "bvtamthan.vinhlong.gov.vn": {
+    "chunk_ids": [
+      "doc-9cd17cb3c2f388b2-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516778,
+    "update_time": 1783516778,
+    "_id": "bvtamthan.vinhlong.gov.vn"
+  },
+  "Vietnamese government domain": {
+    "chunk_ids": [
+      "doc-9cd17cb3c2f388b2-chunk-000",
+      "doc-b943dcce7bd42db0-chunk-000"
+    ],
+    "count": 2,
+    "update_time": 1783516788,
+    "_id": "Vietnamese government domain"
+  },
+  "Country Code Top-Level Domain (ccTLD)": {
+    "chunk_ids": [
+      "doc-9cd17cb3c2f388b2-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516778,
+    "update_time": 1783516778,
+    "_id": "Country Code Top-Level Domain (ccTLD)"
+  },
+  "canloc.hatinh.gov.vn": {
+    "chunk_ids": [
+      "doc-b943dcce7bd42db0-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516788,
+    "update_time": 1783516788,
+    "_id": "canloc.hatinh.gov.vn"
+  },
+  ".https": {
+    "chunk_ids": [
+      "doc-b943dcce7bd42db0-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516788,
+    "update_time": 1783516788,
+    "_id": ".https"
+  },
+  "https://canloc.hatinh.gov.vn/": {
+    "chunk_ids": [
+      "doc-b943dcce7bd42db0-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516788,
+    "update_time": 1783516788,
+    "_id": "https://canloc.hatinh.gov.vn/"
+  },
+  "certificate_authority": {
+    "chunk_ids": [
+      "doc-2756082f9efbab94-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516799,
+    "update_time": 1783516799,
+    "_id": "certificate_authority"
+  },
+  "user_agent": {
+    "chunk_ids": [
+      "doc-2756082f9efbab94-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516799,
+    "update_time": 1783516799,
+    "_id": "user_agent"
+  },
+  "HTTPS_protocol": {
+    "chunk_ids": [
+      "doc-ae532370bc05357a-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516807,
+    "update_time": 1783516807,
+    "_id": "HTTPS_protocol"
+  },
+  "language": {
+    "chunk_ids": [
+      "doc-2756082f9efbab94-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516811,
+    "update_time": 1783516811,
+    "_id": "language"
+  },
+  "type": {
+    "chunk_ids": [
+      "doc-2756082f9efbab94-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516812,
+    "update_time": 1783516812,
+    "_id": "type"
+  },
+  "legitimacy_classification": {
+    "chunk_ids": [
+      "doc-2756082f9efbab94-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516815,
+    "update_time": 1783516815,
+    "_id": "legitimacy_classification"
+  },
+  "phishing_risk": {
+    "chunk_ids": [
+      "doc-2756082f9efbab94-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516815,
+    "update_time": 1783516815,
+    "_id": "phishing_risk"
+  },
+  "certificate_type": {
+    "chunk_ids": [
+      "doc-522a665cdab02d4d-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516820,
+    "update_time": 1783516820,
+    "_id": "certificate_type"
+  },
+  "The website bvydct.vinhlong.gov.vn": {
+    "chunk_ids": [
+      "doc-0f187f9429535dad-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516831,
+    "update_time": 1783516831,
+    "_id": "The website bvydct.vinhlong.gov.vn"
+  },
+  "bvydct.vinhlong.gov.vn": {
+    "chunk_ids": [
+      "doc-0f187f9429535dad-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516831,
+    "update_time": 1783516831,
+    "_id": "bvydct.vinhlong.gov.vn"
+  },
+  "https://bvydct.vinhlong.gov.vn/": {
+    "chunk_ids": [
+      "doc-0f187f9429535dad-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516831,
+    "update_time": 1783516831,
+    "_id": "https://bvydct.vinhlong.gov.vn/"
+  },
+  "The website bvydct.vinhlong.gov.vn.": {
+    "chunk_ids": [
+      "doc-0f187f9429535dad-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516831,
+    "update_time": 1783516831,
+    "_id": "The website bvydct.vinhlong.gov.vn."
+  },
+  "value": {
+    "chunk_ids": [
+      "doc-522a665cdab02d4d-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516836,
+    "update_time": 1783516836,
+    "_id": "value"
+  },
+  "source_address": {
+    "chunk_ids": [
+      "doc-522a665cdab02d4d-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783516836,
+    "update_time": 1783516836,
+    "_id": "source_address"
+  },
+  "bvtamthankontum.vn": {
+    "chunk_ids": [
+      "doc-55655bf32b279100-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517442,
+    "update_time": 1783517442,
+    "_id": "bvtamthankontum.vn"
+  },
+  "domain_classification": {
+    "chunk_ids": [
+      "doc-a480c254969fc7e5-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517456,
+    "update_time": 1783517456,
+    "_id": "domain_classification"
+  },
+  "HTTPS_access": {
+    "chunk_ids": [
+      "doc-a480c254969fc7e5-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517456,
+    "update_time": 1783517456,
+    "_id": "HTTPS_access"
+  },
+  "user_interface_behavior": {
+    "chunk_ids": [
+      "doc-a480c254969fc7e5-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517456,
+    "update_time": 1783517456,
+    "_id": "user_interface_behavior"
+  },
+  "clean24h.vn": {
+    "chunk_ids": [
+      "doc-042bb71ee3061f2d-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517465,
+    "update_time": 1783517465,
+    "_id": "clean24h.vn"
+  },
+  "content_delivery_protocol": {
+    "chunk_ids": [
+      "doc-042bb71ee3061f2d-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517465,
+    "update_time": 1783517465,
+    "_id": "content_delivery_protocol"
+  },
+  "security_certificate_status": {
+    "chunk_ids": [
+      "doc-042bb71ee3061f2d-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517465,
+    "update_time": 1783517465,
+    "_id": "security_certificate_status"
+  },
+  "chuyendoiso.laocai.gov.vn": {
+    "chunk_ids": [
+      "doc-f9b6fda309f940da-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517469,
+    "update_time": 1783517469,
+    "_id": "chuyendoiso.laocai.gov.vn"
+  },
+  "https://chuyendoiso.laocai.gov.vn/": {
+    "chunk_ids": [
+      "doc-f9b6fda309f940da-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517469,
+    "update_time": 1783517469,
+    "_id": "https://chuyendoiso.laocai.gov.vn/"
+  },
+  "c2cbquat-nt.khanhhoa.edu.vn": {
+    "chunk_ids": [
+      "doc-c8ffffb7de3e38f2-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517487,
+    "update_time": 1783517487,
+    "_id": "c2cbquat-nt.khanhhoa.edu.vn"
+  },
+  ".edu.vn": {
+    "chunk_ids": [
+      "doc-c8ffffb7de3e38f2-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517487,
+    "update_time": 1783517487,
+    "_id": ".edu.vn"
+  },
+  "http://c2cbquat-nt.khanhhoa.edu.vn/": {
+    "chunk_ids": [
+      "doc-c8ffffb7de3e38f2-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517487,
+    "update_time": 1783517487,
+    "_id": "http://c2cbquat-nt.khanhhoa.edu.vn/"
+  },
+  "HTTP_status_code_200": {
+    "chunk_ids": [
+      "doc-3cf16d0e8d0edfa0-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517501,
+    "update_time": 1783517501,
+    "_id": "HTTP_status_code_200"
+  },
+  "benign_website": {
+    "chunk_ids": [
+      "doc-3cf16d0e8d0edfa0-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517501,
+    "update_time": 1783517501,
+    "_id": "benign_website"
+  },
+  "website chuyennhaphuchung.com": {
+    "chunk_ids": [
+      "doc-87c267aefb15ff84-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517505,
+    "update_time": 1783517505,
+    "_id": "website chuyennhaphuchung.com"
+  },
+  "cangsaky.com.vn": {
+    "chunk_ids": [
+      "doc-3cf16d0e8d0edfa0-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517514,
+    "update_time": 1783517514,
+    "_id": "cangsaky.com.vn"
+  },
+  "valid_tls_certificate": {
+    "chunk_ids": [
+      "doc-3cf16d0e8d0edfa0-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517514,
+    "update_time": 1783517514,
+    "_id": "valid_tls_certificate"
+  },
+  "type_classification": {
+    "chunk_ids": [
+      "doc-0c00c41a65c1048f-chunk-000"
+    ],
+    "count": 1,
+    "create_time": 1783517523,
+    "update_time": 1783517523,
+    "_id": "type_classification"
+  }
+}

@@ -1,0 +1,3817 @@
+{
+  "doc-ad84a1fbe13be923": {
+    "status": "processed",
+    "content_summary": "The website actiup.net is a live, active Vietnamese website (network domain, top-level domain .net). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://actiup.net/, with ...",
+    "content_length": 340,
+    "created_at": "2026-07-08T12:03:15.194558+00:00",
+    "updated_at": "2026-07-08T12:03:21.597731+00:00",
+    "file_path": "actiup.net",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "1f146215de480b33155f35a45e671daf",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512195,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512195,
+      "process_end_time": 1783512201,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-ad84a1fbe13be923-chunk-000"
+    ]
+  },
+  "doc-872abca4f7373bdd": {
+    "status": "processed",
+    "content_summary": "The website ascoseco.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://ascosec...",
+    "content_length": 352,
+    "created_at": "2026-07-08T12:03:15.194573+00:00",
+    "updated_at": "2026-07-08T12:03:32.105970+00:00",
+    "file_path": "ascoseco.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "b70be5e93d06513a2775297c2c444e2a",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512195,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512195,
+      "process_end_time": 1783512212,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-872abca4f7373bdd-chunk-000"
+    ]
+  },
+  "doc-a5cc527c9c3aeaa7": {
+    "status": "processed",
+    "content_summary": "The website baolam.caobang.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address i...",
+    "content_length": 379,
+    "created_at": "2026-07-08T12:03:15.194600+00:00",
+    "updated_at": "2026-07-08T12:03:46.490949+00:00",
+    "file_path": "baolam.caobang.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "dffdcdbbd5ec8cf6dec51b6415192c17",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512195,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512195,
+      "process_end_time": 1783512226,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-a5cc527c9c3aeaa7-chunk-000"
+    ]
+  },
+  "doc-552b248f6214b673": {
+    "status": "processed",
+    "content_summary": "The website baotang.thanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address...",
+    "content_length": 383,
+    "created_at": "2026-07-08T12:03:15.194649+00:00",
+    "updated_at": "2026-07-08T12:03:53.428407+00:00",
+    "file_path": "baotang.thanhhoa.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "786002c8ac13254e92bfcdff36e3a5a8",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512195,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512203,
+      "process_end_time": 1783512233,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-552b248f6214b673-chunk-000"
+    ]
+  },
+  "doc-a18f860641b220ca": {
+    "status": "processed",
+    "content_summary": "The website antoanthongtinhaiphong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical a...",
+    "content_length": 395,
+    "created_at": "2026-07-08T12:03:15.194486+00:00",
+    "updated_at": "2026-07-08T12:04:04.407128+00:00",
+    "file_path": "antoanthongtinhaiphong.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "072b5a4e2ad0446f244eb212522f8a11",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512195,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512214,
+      "process_end_time": 1783512244,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-a18f860641b220ca-chunk-000"
+    ]
+  },
+  "doc-25451a36483eecf4": {
+    "status": "processed",
+    "content_summary": "The website bctcnn.vst.mof.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address i...",
+    "content_length": 498,
+    "created_at": "2026-07-08T12:03:15.194709+00:00",
+    "updated_at": "2026-07-08T12:04:16.053996+00:00",
+    "file_path": "bctcnn.vst.mof.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "ab9464ab78563ae003eb55ddd23465ce",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512195,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512228,
+      "process_end_time": 1783512256,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-25451a36483eecf4-chunk-000"
+    ]
+  },
+  "doc-7682b14ad2750b8e": {
+    "status": "processed",
+    "content_summary": "The website benhviendakhoavandinh.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is ht...",
+    "content_length": 378,
+    "created_at": "2026-07-08T12:03:15.194676+00:00",
+    "updated_at": "2026-07-08T12:04:40.625769+00:00",
+    "file_path": "benhviendakhoavandinh.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "721adae4f0f7f6989c0335d247bab682",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512195,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512235,
+      "process_end_time": 1783512280,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-7682b14ad2750b8e-chunk-000"
+    ]
+  },
+  "doc-2ab452fb3bc77863": {
+    "status": "processed",
+    "content_summary": "The website amaassn.org is a live, active Vietnamese website (organization domain, top-level domain .org). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://www.amaassn....",
+    "content_length": 412,
+    "created_at": "2026-07-08T12:03:15.194635+00:00",
+    "updated_at": "2026-07-08T12:04:58.250491+00:00",
+    "file_path": "amaassn.org",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "7903855b73daa7be7a847d33c36ec713",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512195,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512246,
+      "process_end_time": 1783512298,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-2ab452fb3bc77863-chunk-000"
+    ]
+  },
+  "doc-f50a14ef30cd6454": {
+    "status": "processed",
+    "content_summary": "The website benhviennoitietthanhhoa.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https:...",
+    "content_length": 377,
+    "created_at": "2026-07-08T12:03:15.194705+00:00",
+    "updated_at": "2026-07-08T12:05:07.964042+00:00",
+    "file_path": "benhviennoitietthanhhoa.com",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "cd9f2647e8dafcd514c9c2056fd14e4b",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512195,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512258,
+      "process_end_time": 1783512307,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-f50a14ef30cd6454-chunk-000"
+    ]
+  },
+  "doc-9bc60cb5e08494d8": {
+    "status": "processed",
+    "content_summary": "The website alipas.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https:...",
+    "content_length": 363,
+    "created_at": "2026-07-08T12:03:15.194626+00:00",
+    "updated_at": "2026-07-08T12:05:14.979064+00:00",
+    "file_path": "alipas.com.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "491d74f132fc3c95b7682445a8286d39",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512195,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512282,
+      "process_end_time": 1783512314,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-9bc60cb5e08494d8-chunk-000"
+    ]
+  },
+  "doc-f5a18517e45520da": {
+    "status": "processed",
+    "content_summary": "The website ats.vietnamtourism.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addre...",
+    "content_length": 387,
+    "created_at": "2026-07-08T12:03:15.194518+00:00",
+    "updated_at": "2026-07-08T12:05:28.406530+00:00",
+    "file_path": "ats.vietnamtourism.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "622a84f05537327c004b50bee427cc2d",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512195,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512301,
+      "process_end_time": 1783512328,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-f5a18517e45520da-chunk-000"
+    ]
+  },
+  "doc-5a34a0decea5dc73": {
+    "status": "processed",
+    "content_summary": "The website baogiaothong.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bao...",
+    "content_length": 421,
+    "created_at": "2026-07-08T12:03:15.194616+00:00",
+    "updated_at": "2026-07-08T12:05:45.957488+00:00",
+    "file_path": "baogiaothong.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "d18294ec5aa76417aa7a3475fd9c13fa",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512195,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512310,
+      "process_end_time": 1783512345,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-5a34a0decea5dc73-chunk-000"
+    ]
+  },
+  "doc-a688d0ad6521bc9e": {
+    "status": "processed",
+    "content_summary": "The website benhviendongda.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://b...",
+    "content_length": 364,
+    "created_at": "2026-07-08T12:03:15.194684+00:00",
+    "updated_at": "2026-07-08T12:05:56.631586+00:00",
+    "file_path": "benhviendongda.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "6d2c5119dc22c360da2c023dbe89bb31",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512203,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512316,
+      "process_end_time": 1783512356,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-a688d0ad6521bc9e-chunk-000"
+    ]
+  },
+  "doc-2566f219cdc24af5": {
+    "status": "processed",
+    "content_summary": "The website anhlinhmkt.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://anhlinhmkt....",
+    "content_length": 351,
+    "created_at": "2026-07-08T12:03:15.194555+00:00",
+    "updated_at": "2026-07-08T12:06:03.934921+00:00",
+    "file_path": "anhlinhmkt.com",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "de6d6c5323faf3a61d018bad6ec20f12",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512214,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512334,
+      "process_end_time": 1783512363,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-2566f219cdc24af5-chunk-000"
+    ]
+  },
+  "doc-10265bf4c3807964": {
+    "status": "processed",
+    "content_summary": "The website baochinhphu.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baoc...",
+    "content_length": 358,
+    "created_at": "2026-07-08T12:03:15.194562+00:00",
+    "updated_at": "2026-07-08T12:16:23.527495+00:00",
+    "file_path": "baochinhphu.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "be3080b23f91cbce003e40f688952ed3",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512228,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512348,
+      "process_end_time": 1783512983,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-10265bf4c3807964-chunk-000"
+    ]
+  },
+  "doc-71448b9b84fb28ae": {
+    "status": "processed",
+    "content_summary": "The website baothuathienhue.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://...",
+    "content_length": 427,
+    "created_at": "2026-07-08T12:03:15.194692+00:00",
+    "updated_at": "2026-07-08T12:42:56.326785+00:00",
+    "file_path": "baothuathienhue.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "eace83ff35fd8424fbcc4ba7c1e323e5",
+    "metadata": {
+      "parse_start_time": 1783514560,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514560,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514560,
+      "process_end_time": 1783514576,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-71448b9b84fb28ae-chunk-000"
+    ]
+  },
+  "doc-c8b69638d91f5968": {
+    "status": "processed",
+    "content_summary": "The website benhvienphusanhanoi.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is http...",
+    "content_length": 374,
+    "created_at": "2026-07-08T12:03:15.194712+00:00",
+    "updated_at": "2026-07-08T12:16:42.910190+00:00",
+    "file_path": "benhvienphusanhanoi.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "ace479f5aada327350a6579584b808eb",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512246,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512365,
+      "process_end_time": 1783513002,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-c8b69638d91f5968-chunk-000"
+    ]
+  },
+  "doc-61ae5154759c66ca": {
+    "status": "processed",
+    "content_summary": "The website benhviendakhoaquangxuong.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is...",
+    "content_length": 384,
+    "created_at": "2026-07-08T12:03:15.194665+00:00",
+    "updated_at": "2026-07-08T12:16:54.734576+00:00",
+    "file_path": "benhviendakhoaquangxuong.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "ff730c8171abb5559bd06a0f353112b1",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512258,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783512979,
+      "process_end_time": 1783513014,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-61ae5154759c66ca-chunk-000"
+    ]
+  },
+  "doc-35a30896c07fa2ad": {
+    "status": "processed",
+    "content_summary": "The website baoquocte.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baoquo...",
+    "content_length": 354,
+    "created_at": "2026-07-08T12:03:15.194653+00:00",
+    "updated_at": "2026-07-08T12:17:00.367422+00:00",
+    "file_path": "baoquocte.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "a2bf407365922ae40f65bd1f4d31613a",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512282,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513002,
+      "process_end_time": 1783513020,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-35a30896c07fa2ad-chunk-000"
+    ]
+  },
+  "doc-fa4fc262d147ebdc": {
+    "status": "processed",
+    "content_summary": "The website benhviendakhoasontay.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is htt...",
+    "content_length": 376,
+    "created_at": "2026-07-08T12:03:15.194658+00:00",
+    "updated_at": "2026-07-08T12:17:16.263881+00:00",
+    "file_path": "benhviendakhoasontay.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "24b6baad05d5cb27271dbd4fc9210e3b",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512301,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513005,
+      "process_end_time": 1783513036,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-fa4fc262d147ebdc-chunk-000"
+    ]
+  },
+  "doc-ded19f0cf2ac7a95": {
+    "status": "processed",
+    "content_summary": "The website apfoodsvn.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://apfoodsvn.co...",
+    "content_length": 349,
+    "created_at": "2026-07-08T12:03:15.194525+00:00",
+    "updated_at": "2026-07-08T12:17:28.410873+00:00",
+    "file_path": "apfoodsvn.com",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "c10b2067c6881e47e7d7184d29779328",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512310,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513016,
+      "process_end_time": 1783513048,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-ded19f0cf2ac7a95-chunk-000"
+    ]
+  },
+  "doc-849eb76d1c05a33f": {
+    "status": "processed",
+    "content_summary": "The website baohaiphong.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baoh...",
+    "content_length": 358,
+    "created_at": "2026-07-08T12:03:15.194577+00:00",
+    "updated_at": "2026-07-08T12:17:38.100859+00:00",
+    "file_path": "baohaiphong.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "751d81f8a28947ba5f7b2f459e3ccff4",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512316,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513022,
+      "process_end_time": 1783513058,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-849eb76d1c05a33f-chunk-000"
+    ]
+  },
+  "doc-7afabcee470aa9f7": {
+    "status": "processed",
+    "content_summary": "The website 1001gr.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://1001gr.com/, wi...",
+    "content_length": 343,
+    "created_at": "2026-07-08T12:03:15.194608+00:00",
+    "updated_at": "2026-07-08T12:17:53.291931+00:00",
+    "file_path": "1001gr.com",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "6d590a71a0e82bc9adf1df2bfcd36bdb",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512334,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513038,
+      "process_end_time": 1783513073,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-7afabcee470aa9f7-chunk-000"
+    ]
+  },
+  "doc-2c869784d15c17d0": {
+    "status": "processed",
+    "content_summary": "The website anlao.haiphong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address i...",
+    "content_length": 379,
+    "created_at": "2026-07-08T12:03:15.194581+00:00",
+    "updated_at": "2026-07-08T12:17:48.933487+00:00",
+    "file_path": "anlao.haiphong.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "12829b9d2caba33a95a804a386f8dc59",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512348,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513051,
+      "process_end_time": 1783513068,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-2c869784d15c17d0-chunk-000"
+    ]
+  },
+  "doc-967d769969397d1d": {
+    "status": "processed",
+    "content_summary": "The website anhoa.kimson.ninhbinh.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://anhoa.kimson.n...",
+    "content_length": 343,
+    "created_at": "2026-07-08T12:03:15.194585+00:00",
+    "updated_at": "2026-07-08T12:17:59.994206+00:00",
+    "file_path": "anhoa.kimson.ninhbinh.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "349df97065529b0c65ffd996933d47b1",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512359,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513060,
+      "process_end_time": 1783513079,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-967d769969397d1d-chunk-000"
+    ]
+  },
+  "doc-e763c2dba4fe052c": {
+    "status": "processed",
+    "content_summary": "The website baoquangtri.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baoq...",
+    "content_length": 358,
+    "created_at": "2026-07-08T12:03:15.194631+00:00",
+    "updated_at": "2026-07-08T12:18:22.632810+00:00",
+    "file_path": "baoquangtri.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "84719e0bc654f3f00769d8f8c74689c8",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512365,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513071,
+      "process_end_time": 1783513102,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-e763c2dba4fe052c-chunk-000"
+    ]
+  },
+  "doc-f831eb062cd03874": {
+    "status": "processed",
+    "content_summary": "The website baoquangngai.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bao...",
+    "content_length": 360,
+    "created_at": "2026-07-08T12:03:15.194638+00:00",
+    "updated_at": "2026-07-08T12:18:26.980110+00:00",
+    "file_path": "baoquangngai.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "53b41285156e183b09b08cfd6a6674a7",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783512979,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513075,
+      "process_end_time": 1783513106,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-f831eb062cd03874-chunk-000"
+    ]
+  },
+  "doc-2b202d47040fb93f": {
+    "status": "processed",
+    "content_summary": "The website benhviendakhoahoaiduc.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is ht...",
+    "content_length": 378,
+    "created_at": "2026-07-08T12:03:15.194689+00:00",
+    "updated_at": "2026-07-08T12:18:37.004344+00:00",
+    "file_path": "benhviendakhoahoaiduc.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "c6e466ec8b1c91f92f4ecfcde577c1f7",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513002,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513082,
+      "process_end_time": 1783513117,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-2b202d47040fb93f-chunk-000"
+    ]
+  },
+  "doc-3e5deaea04f3ec3a": {
+    "status": "processed",
+    "content_summary": "The website attp.thanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is...",
+    "content_length": 377,
+    "created_at": "2026-07-08T12:03:15.194612+00:00",
+    "updated_at": "2026-07-08T12:18:49.679182+00:00",
+    "file_path": "attp.thanhhoa.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "fb0a788910161056b4d49bb7d2d5719b",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513005,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513104,
+      "process_end_time": 1783513129,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-3e5deaea04f3ec3a-chunk-000"
+    ]
+  },
+  "doc-3d937b77adbe255a": {
+    "status": "processed",
+    "content_summary": "The website baolac.caobang.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address i...",
+    "content_length": 379,
+    "created_at": "2026-07-08T12:03:15.194620+00:00",
+    "updated_at": "2026-07-08T12:19:16.521554+00:00",
+    "file_path": "baolac.caobang.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "89cf2acab7630d65a056db94b9da13fb",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513016,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513108,
+      "process_end_time": 1783513156,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-3d937b77adbe255a-chunk-000"
+    ]
+  },
+  "doc-1bb0acd0b8efe587": {
+    "status": "processed",
+    "content_summary": "The website benhviendkkvngoclac.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is http...",
+    "content_length": 374,
+    "created_at": "2026-07-08T12:03:15.194672+00:00",
+    "updated_at": "2026-07-08T12:19:18.981798+00:00",
+    "file_path": "benhviendkkvngoclac.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "f0054e3c9e2d2dbc51c3e837a0ec8382",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513022,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513119,
+      "process_end_time": 1783513158,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-1bb0acd0b8efe587-chunk-000"
+    ]
+  },
+  "doc-64fb0627b58d6d09": {
+    "status": "processed",
+    "content_summary": "The website antv.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://...",
+    "content_length": 359,
+    "created_at": "2026-07-08T12:03:15.194543+00:00",
+    "updated_at": "2026-07-08T12:19:24.896172+00:00",
+    "file_path": "antv.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "1b4f6684d72c3d5e8a9e577ed9c919cc",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513038,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513133,
+      "process_end_time": 1783513164,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-64fb0627b58d6d09-chunk-000"
+    ]
+  },
+  "doc-9e424365f1135b22": {
+    "status": "processed",
+    "content_summary": "The website amis.misa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://amis.m...",
+    "content_length": 354,
+    "created_at": "2026-07-08T12:03:15.194505+00:00",
+    "updated_at": "2026-07-08T12:19:33.050387+00:00",
+    "file_path": "amis.misa.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "b37fb66c4a2c85771c7d8702c37b9c62",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513051,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513158,
+      "process_end_time": 1783513173,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-9e424365f1135b22-chunk-000"
+    ]
+  },
+  "doc-32025ef867b9ee62": {
+    "status": "processed",
+    "content_summary": "The website bandantoc.caobang.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addres...",
+    "content_length": 385,
+    "created_at": "2026-07-08T12:03:15.194536+00:00",
+    "updated_at": "2026-07-08T12:29:52.920667+00:00",
+    "file_path": "bandantoc.caobang.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "9d72efd35afc71d86d338c89fb2852c7",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513060,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513161,
+      "process_end_time": 1783513792,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-32025ef867b9ee62-chunk-000"
+    ]
+  },
+  "doc-4c5e6435e42ca3ca": {
+    "status": "processed",
+    "content_summary": "The website baolam.lamdong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address i...",
+    "content_length": 379,
+    "created_at": "2026-07-08T12:03:15.194595+00:00",
+    "updated_at": "2026-07-08T12:43:04.742022+00:00",
+    "file_path": "baolam.lamdong.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "c77241d53d31b6af0b0e3c7bc6795f88",
+    "metadata": {
+      "parse_start_time": 1783514560,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514560,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514561,
+      "process_end_time": 1783514584,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-4c5e6435e42ca3ca-chunk-000"
+    ]
+  },
+  "doc-bbbebd7b3f5dd91d": {
+    "status": "processed",
+    "content_summary": "The website angelagold.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is ht...",
+    "content_length": 371,
+    "created_at": "2026-07-08T12:03:15.194514+00:00",
+    "updated_at": "2026-07-08T12:30:09.534621+00:00",
+    "file_path": "angelagold.com.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "f6f97ffd05d7302cb07dd3ebc0b58e8d",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513075,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513175,
+      "process_end_time": 1783513809,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-bbbebd7b3f5dd91d-chunk-000"
+    ]
+  },
+  "doc-25f4fbb0eb09c0a1": {
+    "status": "processed",
+    "content_summary": "The website baophutho.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baophu...",
+    "content_length": 354,
+    "created_at": "2026-07-08T12:03:15.194604+00:00",
+    "updated_at": "2026-07-08T12:30:20.452543+00:00",
+    "file_path": "baophutho.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "7ab60bb3d86e94e0c326ce8ed6b0c547",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513082,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513789,
+      "process_end_time": 1783513820,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-25f4fbb0eb09c0a1-chunk-000"
+    ]
+  },
+  "doc-aea3bf21ffd12284": {
+    "status": "processed",
+    "content_summary": "The website baoloc.lamdong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address i...",
+    "content_length": 379,
+    "created_at": "2026-07-08T12:03:15.194589+00:00",
+    "updated_at": "2026-07-08T12:30:29.687398+00:00",
+    "file_path": "baoloc.lamdong.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "313a0dfed810313ef6d45f69613060ae",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513104,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513809,
+      "process_end_time": 1783513829,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-aea3bf21ffd12284-chunk-000"
+    ]
+  },
+  "doc-a2cf985831eaec4f": {
+    "status": "processed",
+    "content_summary": "The website baodanang.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://baodan...",
+    "content_length": 354,
+    "created_at": "2026-07-08T12:03:15.194532+00:00",
+    "updated_at": "2026-07-08T12:30:44.594380+00:00",
+    "file_path": "baodanang.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "565cb8ab0c6ef76268be544eddef443e",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513108,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513812,
+      "process_end_time": 1783513844,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-a2cf985831eaec4f-chunk-000"
+    ]
+  },
+  "doc-4ae6b7d220967dde": {
+    "status": "processed",
+    "content_summary": "The website baotangdanang.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://ba...",
+    "content_length": 362,
+    "created_at": "2026-07-08T12:03:15.194642+00:00",
+    "updated_at": "2026-07-08T12:30:58.429676+00:00",
+    "file_path": "baotangdanang.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "410d1008dbe959664636c3e929a59b42",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513119,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513823,
+      "process_end_time": 1783513858,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-4ae6b7d220967dde-chunk-000"
+    ]
+  },
+  "doc-ec5950921691ee86": {
+    "status": "processed",
+    "content_summary": "The website benhviendalieuthanhhoa.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https:/...",
+    "content_length": 375,
+    "created_at": "2026-07-08T12:03:15.194681+00:00",
+    "updated_at": "2026-07-08T12:31:04.446997+00:00",
+    "file_path": "benhviendalieuthanhhoa.com",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "d01319202d401be03a9848e6995f372b",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513133,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513832,
+      "process_end_time": 1783513864,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-ec5950921691ee86-chunk-000"
+    ]
+  },
+  "doc-4b5b88af3bf1abae": {
+    "status": "processed",
+    "content_summary": "The website bachthong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is htt...",
+    "content_length": 369,
+    "created_at": "2026-07-08T12:03:15.194550+00:00",
+    "updated_at": "2026-07-08T12:31:14.870111+00:00",
+    "file_path": "bachthong.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "ec9efe20a8e0987c043aeb0626845a63",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513158,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513851,
+      "process_end_time": 1783513874,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-4b5b88af3bf1abae-chunk-000"
+    ]
+  },
+  "doc-822ef6d98b2c1fd5": {
+    "status": "processed",
+    "content_summary": "The website benhvienhadong.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://b...",
+    "content_length": 364,
+    "created_at": "2026-07-08T12:03:15.194696+00:00",
+    "updated_at": "2026-07-08T12:31:22.326722+00:00",
+    "file_path": "benhvienhadong.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "772fb5a2987284140c4f735ba4426797",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513161,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513860,
+      "process_end_time": 1783513882,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-822ef6d98b2c1fd5-chunk-000"
+    ]
+  },
+  "doc-33b1db841de76bc5": {
+    "status": "processed",
+    "content_summary": "The website anninhthudo.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://anni...",
+    "content_length": 358,
+    "created_at": "2026-07-08T12:03:15.194539+00:00",
+    "updated_at": "2026-07-08T12:31:32.897630+00:00",
+    "file_path": "anninhthudo.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "f106e7e77eebf005dfe6efbc34fba5fb",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513167,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513866,
+      "process_end_time": 1783513892,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-33b1db841de76bc5-chunk-000"
+    ]
+  },
+  "doc-e8e63098e28d1970": {
+    "status": "processed",
+    "content_summary": "The website benhvien199.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://benh...",
+    "content_length": 358,
+    "created_at": "2026-07-08T12:03:15.194669+00:00",
+    "updated_at": "2026-07-08T12:31:38.899540+00:00",
+    "file_path": "benhvien199.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "1a8a7181f3bf55c31aa71224a8ce1814",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513175,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513878,
+      "process_end_time": 1783513898,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-e8e63098e28d1970-chunk-000"
+    ]
+  },
+  "doc-e0c9038a3253135e": {
+    "status": "processed",
+    "content_summary": "The website baocao.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address ...",
+    "content_length": 381,
+    "created_at": "2026-07-08T12:03:15.194567+00:00",
+    "updated_at": "2026-07-08T12:32:08.415135+00:00",
+    "file_path": "baocao.vinhlong.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "4624a2322de6970690395603422c747d",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513789,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513884,
+      "process_end_time": 1783513928,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-e0c9038a3253135e-chunk-000"
+    ]
+  },
+  "doc-726f050eee468a7c": {
+    "status": "processed",
+    "content_summary": "The website benhviencamranh.khanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical...",
+    "content_length": 399,
+    "created_at": "2026-07-08T12:03:15.194662+00:00",
+    "updated_at": "2026-07-08T12:32:03.133923+00:00",
+    "file_path": "benhviencamranh.khanhhoa.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "2aad0131aa6652dd9cbb35e7af4b44b5",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513809,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513895,
+      "process_end_time": 1783513923,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-726f050eee468a7c-chunk-000"
+    ]
+  },
+  "doc-642ee8fb62672e69": {
+    "status": "processed",
+    "content_summary": "The website baocao.moj.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is ht...",
+    "content_length": 490,
+    "created_at": "2026-07-08T12:03:15.194701+00:00",
+    "updated_at": "2026-07-08T12:32:21.407109+00:00",
+    "file_path": "baocao.moj.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "a015a3957f616b5936be9bcd1c4d2332",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513812,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513901,
+      "process_end_time": 1783513941,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-642ee8fb62672e69-chunk-000"
+    ]
+  },
+  "doc-adafd51d6de21c11": {
+    "status": "processed",
+    "content_summary": "The website antoanthucphamlamdong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical ad...",
+    "content_length": 393,
+    "created_at": "2026-07-08T12:03:15.194547+00:00",
+    "updated_at": "2026-07-08T12:43:18.173704+00:00",
+    "file_path": "antoanthucphamlamdong.gov.vn",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "25c6dbdf9501249a953b490d664f7963",
+    "metadata": {
+      "parse_start_time": 1783514560,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514560,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514562,
+      "process_end_time": 1783514598,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-adafd51d6de21c11-chunk-000"
+    ]
+  },
+  "doc-1a0f469fe5359528": {
+    "status": "processed",
+    "content_summary": "The website baoholaodongtot.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://www.ba...",
+    "content_length": 442,
+    "created_at": "2026-07-08T12:03:15.194646+00:00",
+    "updated_at": "2026-07-08T12:42:30.601519+00:00",
+    "file_path": "baoholaodongtot.com",
+    "track_id": "insert_20260708_190315_5bf0237c",
+    "content_hash": "a07247da5dc048eda837b02ebde3563a",
+    "metadata": {
+      "parse_start_time": 1783512195,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783513832,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783513932,
+      "process_end_time": 1783514550,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-1a0f469fe5359528-chunk-000"
+    ]
+  },
+  "doc-20fa7307e419e6b1": {
+    "status": "processed",
+    "content_summary": "The website batdongsanbaria.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://batdon...",
+    "content_length": 361,
+    "created_at": "2026-07-08T12:42:40.698224+00:00",
+    "updated_at": "2026-07-08T12:43:26.383240+00:00",
+    "file_path": "batdongsanbaria.com",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "83ab402c1f71dc43ddbd786ea2153d25",
+    "metadata": {
+      "parse_start_time": 1783514560,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514560,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514578,
+      "process_end_time": 1783514606,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-20fa7307e419e6b1-chunk-000"
+    ]
+  },
+  "doc-b1b666d3046217b8": {
+    "status": "processed",
+    "content_summary": "The website bqlctgtqng.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bqlct...",
+    "content_length": 356,
+    "created_at": "2026-07-08T12:42:40.698170+00:00",
+    "updated_at": "2026-07-08T12:43:32.122093+00:00",
+    "file_path": "bqlctgtqng.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "110cf6634a170936e557c070378f7abe",
+    "metadata": {
+      "parse_start_time": 1783514560,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514560,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514587,
+      "process_end_time": 1783514612,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-b1b666d3046217b8-chunk-000"
+    ]
+  },
+  "doc-e0116f2f76b2ea41": {
+    "status": "processed",
+    "content_summary": "The website bod.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://b...",
+    "content_length": 357,
+    "created_at": "2026-07-08T12:42:40.698163+00:00",
+    "updated_at": "2026-07-08T12:43:38.535454+00:00",
+    "file_path": "bod.com.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "1f8a40fc39aa5d7b22398ad289d6b06b",
+    "metadata": {
+      "parse_start_time": 1783514560,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514560,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514600,
+      "process_end_time": 1783514618,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-e0116f2f76b2ea41-chunk-000"
+    ]
+  },
+  "doc-c947ad0c78451447": {
+    "status": "processed",
+    "content_summary": "The website bvhoaphu.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addres...",
+    "content_length": 385,
+    "created_at": "2026-07-08T12:42:40.698429+00:00",
+    "updated_at": "2026-07-08T12:43:48.612804+00:00",
+    "file_path": "bvhoaphu.vinhlong.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "3138e0d3f6788de45f25bebe4daa9c73",
+    "metadata": {
+      "parse_start_time": 1783514560,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514560,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514608,
+      "process_end_time": 1783514628,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-c947ad0c78451447-chunk-000"
+    ]
+  },
+  "doc-119890c59d31a045": {
+    "status": "processed",
+    "content_summary": "The website benhvienkhanhhoa.org.vn is a live, active Vietnamese website (Vietnamese organization domain, top-level domain .org.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addre...",
+    "content_length": 385,
+    "created_at": "2026-07-08T12:42:40.697985+00:00",
+    "updated_at": "2026-07-08T12:43:56.596193+00:00",
+    "file_path": "benhvienkhanhhoa.org.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "e4f71305ac8c25e7019606c191040e2e",
+    "metadata": {
+      "parse_start_time": 1783514560,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514561,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514614,
+      "process_end_time": 1783514636,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-119890c59d31a045-chunk-000"
+    ]
+  },
+  "doc-2659b627ac95e2bb": {
+    "status": "processed",
+    "content_summary": "The website bvdkhoanghoa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvd...",
+    "content_length": 360,
+    "created_at": "2026-07-08T12:42:40.698349+00:00",
+    "updated_at": "2026-07-08T12:44:02.625733+00:00",
+    "file_path": "bvdkhoanghoa.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "6807bffb5ce8b64f396ff182bf3258cb",
+    "metadata": {
+      "parse_start_time": 1783514560,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514561,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514620,
+      "process_end_time": 1783514642,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-2659b627ac95e2bb-chunk-000"
+    ]
+  },
+  "doc-a2fa8c722e356bef": {
+    "status": "processed",
+    "content_summary": "The website bvckmat.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address...",
+    "content_length": 383,
+    "created_at": "2026-07-08T12:42:40.698335+00:00",
+    "updated_at": "2026-07-08T12:44:10.273414+00:00",
+    "file_path": "bvckmat.vinhlong.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "d2b73bfd636d7f25c8abaa8fc46bf8e2",
+    "metadata": {
+      "parse_start_time": 1783514560,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514561,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514631,
+      "process_end_time": 1783514650,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-a2fa8c722e356bef-chunk-000"
+    ]
+  },
+  "doc-ae6a766a2ba0da75": {
+    "status": "processed",
+    "content_summary": "The website bvnhietdoikh.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvn...",
+    "content_length": 360,
+    "created_at": "2026-07-08T12:42:40.698445+00:00",
+    "updated_at": "2026-07-08T12:44:44.582620+00:00",
+    "file_path": "bvnhietdoikh.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "68a09882a1d0ec876d2f3f0801a04249",
+    "metadata": {
+      "parse_start_time": 1783514560,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514561,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514638,
+      "process_end_time": 1783514684,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-ae6a766a2ba0da75-chunk-000"
+    ]
+  },
+  "doc-72da5f9ac102a7ea": {
+    "status": "processed",
+    "content_summary": "The website benhvienninhhoa.khanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical...",
+    "content_length": 399,
+    "created_at": "2026-07-08T12:42:40.698003+00:00",
+    "updated_at": "2026-07-08T12:44:49.398455+00:00",
+    "file_path": "benhvienninhhoa.khanhhoa.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "e0515174cce098953f8b3896611aeb23",
+    "metadata": {
+      "parse_start_time": 1783514560,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514561,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514644,
+      "process_end_time": 1783514689,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-72da5f9ac102a7ea-chunk-000"
+    ]
+  },
+  "doc-83e7ff2a3cfbf4ae": {
+    "status": "processed",
+    "content_summary": "The website benhvienphusanthanhhoa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is h...",
+    "content_length": 380,
+    "created_at": "2026-07-08T12:42:40.697950+00:00",
+    "updated_at": "2026-07-08T12:44:54.531799+00:00",
+    "file_path": "benhvienphusanthanhhoa.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "7dc445cdfed68b999180c31fcc555334",
+    "metadata": {
+      "parse_start_time": 1783514561,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514578,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514652,
+      "process_end_time": 1783514694,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-83e7ff2a3cfbf4ae-chunk-000"
+    ]
+  },
+  "doc-96cc68fae2531513": {
+    "status": "processed",
+    "content_summary": "The website bumas.misa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bumas...",
+    "content_length": 356,
+    "created_at": "2026-07-08T12:42:40.698240+00:00",
+    "updated_at": "2026-07-08T12:45:00.534350+00:00",
+    "file_path": "bumas.misa.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "781419d2ae9cee92a519a64651f42020",
+    "metadata": {
+      "parse_start_time": 1783514561,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514587,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514686,
+      "process_end_time": 1783514700,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-96cc68fae2531513-chunk-000"
+    ]
+  },
+  "doc-89afc1f304f9434f": {
+    "status": "processed",
+    "content_summary": "The website bttp.moj.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is http...",
+    "content_length": 474,
+    "created_at": "2026-07-08T12:42:40.698414+00:00",
+    "updated_at": "2026-07-08T12:45:11.707256+00:00",
+    "file_path": "bttp.moj.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "b6d9421c8a5f45c700087ff59a6a9e2d",
+    "metadata": {
+      "parse_start_time": 1783514561,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514600,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514692,
+      "process_end_time": 1783514711,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-89afc1f304f9434f-chunk-000"
+    ]
+  },
+  "doc-0a66feaffcd1f561": {
+    "status": "processed",
+    "content_summary": "The website bvhttdl.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https...",
+    "content_length": 365,
+    "created_at": "2026-07-08T12:42:40.698406+00:00",
+    "updated_at": "2026-07-08T12:45:22.591396+00:00",
+    "file_path": "bvhttdl.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "8a7d97ab44f3666bad600ca79a2beb0c",
+    "metadata": {
+      "parse_start_time": 1783514561,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514608,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514696,
+      "process_end_time": 1783514722,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-0a66feaffcd1f561-chunk-000"
+    ]
+  },
+  "doc-8ecc4e5fc12a0fcc": {
+    "status": "processed",
+    "content_summary": "The website bichdao.tpninhbinh.ninhbinh.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://bichdao....",
+    "content_length": 355,
+    "created_at": "2026-07-08T12:42:40.698136+00:00",
+    "updated_at": "2026-07-08T12:45:29.702146+00:00",
+    "file_path": "bichdao.tpninhbinh.ninhbinh.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "15bef22024971ab82ace559c6b0c65ef",
+    "metadata": {
+      "parse_start_time": 1783514561,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514614,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514703,
+      "process_end_time": 1783514729,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-8ecc4e5fc12a0fcc-chunk-000"
+    ]
+  },
+  "doc-5b625e211def9b03": {
+    "status": "processed",
+    "content_summary": "The website benhvientimhanoi.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https:/...",
+    "content_length": 368,
+    "created_at": "2026-07-08T12:42:40.697977+00:00",
+    "updated_at": "2026-07-08T12:45:36.286903+00:00",
+    "file_path": "benhvientimhanoi.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "aa74e6d23f8d15667af2af8e2f3e1433",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514620,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514713,
+      "process_end_time": 1783514736,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-5b625e211def9b03-chunk-000"
+    ]
+  },
+  "doc-97782ac3af67b112": {
+    "status": "processed",
+    "content_summary": "The website bepxanh.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bepxanh.com/, ...",
+    "content_length": 345,
+    "created_at": "2026-07-08T12:42:40.698099+00:00",
+    "updated_at": "2026-07-08T12:45:42.536621+00:00",
+    "file_path": "bepxanh.com",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "c2f395669a43ec9db7374c1c4d9203bb",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514631,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514725,
+      "process_end_time": 1783514742,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-97782ac3af67b112-chunk-000"
+    ]
+  },
+  "doc-26f2e2fa5519ec7f": {
+    "status": "processed",
+    "content_summary": "The website bqlkkt.gialai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is...",
+    "content_length": 377,
+    "created_at": "2026-07-08T12:42:40.698217+00:00",
+    "updated_at": "2026-07-08T12:45:52.139603+00:00",
+    "file_path": "bqlkkt.gialai.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "3c245d90a235e4b17ffa8e1c2884301f",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514638,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514731,
+      "process_end_time": 1783514752,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-26f2e2fa5519ec7f-chunk-000"
+    ]
+  },
+  "doc-d0c6a624584f021c": {
+    "status": "processed",
+    "content_summary": "The website benhvientamthan.quangngai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonica...",
+    "content_length": 401,
+    "created_at": "2026-07-08T12:42:40.697919+00:00",
+    "updated_at": "2026-07-08T12:46:02.690168+00:00",
+    "file_path": "benhvientamthan.quangngai.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "47f51bdefed889be8113bae9d6211407",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514644,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514738,
+      "process_end_time": 1783514762,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-d0c6a624584f021c-chunk-000"
+    ]
+  },
+  "doc-ce9f08f8b295ebea": {
+    "status": "processed",
+    "content_summary": "The website benhvientrieuson.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https:/...",
+    "content_length": 368,
+    "created_at": "2026-07-08T12:42:40.698027+00:00",
+    "updated_at": "2026-07-08T12:46:15.743128+00:00",
+    "file_path": "benhvientrieuson.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "858dcdb7039f192650a219256a8a42cc",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514652,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514744,
+      "process_end_time": 1783514775,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-ce9f08f8b295ebea-chunk-000"
+    ]
+  },
+  "doc-cdb148760f9947e4": {
+    "status": "processed",
+    "content_summary": "The website benhvienungbuoukhanhhoa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is ...",
+    "content_length": 382,
+    "created_at": "2026-07-08T12:42:40.698020+00:00",
+    "updated_at": "2026-07-08T12:46:23.482665+00:00",
+    "file_path": "benhvienungbuoukhanhhoa.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "b1debe3cbad849f3da7f196660181427",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514686,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514754,
+      "process_end_time": 1783514783,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-cdb148760f9947e4-chunk-000"
+    ]
+  },
+  "doc-8724b9ff943bfa51": {
+    "status": "processed",
+    "content_summary": "The website benhviendalieu.khanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical ...",
+    "content_length": 397,
+    "created_at": "2026-07-08T12:42:40.698051+00:00",
+    "updated_at": "2026-07-08T12:48:23.656756+00:00",
+    "file_path": "benhviendalieu.khanhhoa.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "99a8df67522926b8fc7ed39aa2c1a860",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514692,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514766,
+      "process_end_time": 1783514903,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-8724b9ff943bfa51-chunk-000"
+    ]
+  },
+  "doc-82d1e3ac8b538b9e": {
+    "status": "processed",
+    "content_summary": "The website blog.hub-js.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://blog.hub-j...",
+    "content_length": 353,
+    "created_at": "2026-07-08T12:42:40.698202+00:00",
+    "updated_at": "2026-07-08T12:48:29.893074+00:00",
+    "file_path": "blog.hub-js.com",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "ed321909797e026df3681fada4b77f5d",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514696,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514777,
+      "process_end_time": 1783514909,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-82d1e3ac8b538b9e-chunk-000"
+    ]
+  },
+  "doc-fc2c91ccd0db54df": {
+    "status": "processed",
+    "content_summary": "The website bvdkkvnhkt.org.vn is a live, active Vietnamese website (Vietnamese organization domain, top-level domain .org.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is ...",
+    "content_length": 373,
+    "created_at": "2026-07-08T12:42:40.698372+00:00",
+    "updated_at": "2026-07-08T12:48:36.183282+00:00",
+    "file_path": "bvdkkvnhkt.org.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "d68bda3d762ccbe07b325c8fb902db31",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514703,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514785,
+      "process_end_time": 1783514916,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-fc2c91ccd0db54df-chunk-000"
+    ]
+  },
+  "doc-9c8ef78b0d12f4ce": {
+    "status": "processed",
+    "content_summary": "The website bpmc.mofa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is htt...",
+    "content_length": 369,
+    "created_at": "2026-07-08T12:42:40.698128+00:00",
+    "updated_at": "2026-07-08T12:48:43.596641+00:00",
+    "file_path": "bpmc.mofa.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "6a4c697f7d68d0a05ace5711c680cc59",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514713,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514906,
+      "process_end_time": 1783514923,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-9c8ef78b0d12f4ce-chunk-000"
+    ]
+  },
+  "doc-68150371c7e04307": {
+    "status": "processed",
+    "content_summary": "The website bqldagt.lamdong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address ...",
+    "content_length": 381,
+    "created_at": "2026-07-08T12:42:40.698145+00:00",
+    "updated_at": "2026-07-08T12:48:48.421619+00:00",
+    "file_path": "bqldagt.lamdong.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "2a65dd4310cbf499556f0ee4525a66ad",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514725,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514912,
+      "process_end_time": 1783514928,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-68150371c7e04307-chunk-000"
+    ]
+  },
+  "doc-a7d1b306b6d6315c": {
+    "status": "processed",
+    "content_summary": "The website bqlbdcr.khanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://bqlbdcr.khanhhoa.go...",
+    "content_length": 333,
+    "created_at": "2026-07-08T12:42:40.698248+00:00",
+    "updated_at": "2026-07-08T12:49:10.282163+00:00",
+    "file_path": "bqlbdcr.khanhhoa.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "03f746957c09b84208f50092866b4020",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514731,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514918,
+      "process_end_time": 1783514950,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-a7d1b306b6d6315c-chunk-000"
+    ]
+  },
+  "doc-0024d9cd64ef46b3": {
+    "status": "processed",
+    "content_summary": "The website benhvientamthankhanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical ...",
+    "content_length": 397,
+    "created_at": "2026-07-08T12:42:40.697994+00:00",
+    "updated_at": "2026-07-08T13:15:23.101627+00:00",
+    "file_path": "benhvientamthankhanhhoa.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "5cdab2560a87f0e667a370321bd02a33",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516506,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516507,
+      "process_end_time": 1783516523,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-0024d9cd64ef46b3-chunk-000"
+    ]
+  },
+  "doc-ebd33284405c65c8": {
+    "status": "processed",
+    "content_summary": "The website bvcamthuy.ytethanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical ad...",
+    "content_length": 393,
+    "created_at": "2026-07-08T12:42:40.698308+00:00",
+    "updated_at": "2026-07-08T13:00:04.327083+00:00",
+    "file_path": "bvcamthuy.ytethanhhoa.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "0269bebc6ae0a73e16f9d7af68ed5e7e",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514744,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514931,
+      "process_end_time": 1783515604,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-ebd33284405c65c8-chunk-000"
+    ]
+  },
+  "doc-34dbd33263a610df": {
+    "status": "processed",
+    "content_summary": "The website bocongan.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is http...",
+    "content_length": 367,
+    "created_at": "2026-07-08T12:42:40.698210+00:00",
+    "updated_at": "2026-07-08T13:00:18.406376+00:00",
+    "file_path": "bocongan.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "9adb8c97dba279858b8602dbf2159ba0",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514754,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783514953,
+      "process_end_time": 1783515618,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-34dbd33263a610df-chunk-000"
+    ]
+  },
+  "doc-91701b40ca2dcee6": {
+    "status": "processed",
+    "content_summary": "The website bkhost.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bkhost.vn...",
+    "content_length": 348,
+    "created_at": "2026-07-08T12:42:40.698120+00:00",
+    "updated_at": "2026-07-08T13:01:13.255513+00:00",
+    "file_path": "bkhost.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "24ac34bd237f663df925045ee045ca99",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514766,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783515550,
+      "process_end_time": 1783515673,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-91701b40ca2dcee6-chunk-000"
+    ]
+  },
+  "doc-6feb4e6590a160a5": {
+    "status": "processed",
+    "content_summary": "The website benhvienmathanoi.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address...",
+    "content_length": 383,
+    "created_at": "2026-07-08T12:42:40.698011+00:00",
+    "updated_at": "2026-07-08T13:01:17.950893+00:00",
+    "file_path": "benhvienmathanoi.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "f622639fe32e62120450142ce329b4d6",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514777,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783515618,
+      "process_end_time": 1783515677,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-6feb4e6590a160a5-chunk-000"
+    ]
+  },
+  "doc-eda069a334999dea": {
+    "status": "processed",
+    "content_summary": "The website bienhoa.dongnai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address ...",
+    "content_length": 381,
+    "created_at": "2026-07-08T12:42:40.698066+00:00",
+    "updated_at": "2026-07-08T13:01:28.557549+00:00",
+    "file_path": "bienhoa.dongnai.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "13906de56ba23facdff8cc32fb8f58f4",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514785,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783515619,
+      "process_end_time": 1783515688,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-eda069a334999dea-chunk-000"
+    ]
+  },
+  "doc-34d697626ff20256": {
+    "status": "processed",
+    "content_summary": "The website bvkvnghison.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvkv...",
+    "content_length": 358,
+    "created_at": "2026-07-08T12:42:40.698452+00:00",
+    "updated_at": "2026-07-08T13:01:59.452332+00:00",
+    "file_path": "bvkvnghison.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "a03585683d3de132a5606184ffaae747",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514906,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783515676,
+      "process_end_time": 1783515719,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-34d697626ff20256-chunk-000"
+    ]
+  },
+  "doc-478f3566ee531925": {
+    "status": "processed",
+    "content_summary": "The website bvdkmelinh.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvdkm...",
+    "content_length": 356,
+    "created_at": "2026-07-08T12:42:40.698380+00:00",
+    "updated_at": "2026-07-08T13:02:07.405467+00:00",
+    "file_path": "bvdkmelinh.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "f3b53d2b64abc78b3f6202bd3b4151cf",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514912,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783515680,
+      "process_end_time": 1783515727,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-478f3566ee531925-chunk-000"
+    ]
+  },
+  "doc-0f99606266f1ed0f": {
+    "status": "processed",
+    "content_summary": "The website bvdkquanson.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://bvdkquanson.com.vn/ (sch...",
+    "content_length": 323,
+    "created_at": "2026-07-08T12:42:40.698437+00:00",
+    "updated_at": "2026-07-08T13:02:33.912802+00:00",
+    "file_path": "bvdkquanson.com.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "cfc978e7012d1de17b59ab01454f75ff",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514918,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783515691,
+      "process_end_time": 1783515753,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-0f99606266f1ed0f-chunk-000"
+    ]
+  },
+  "doc-4323f9b4e8a83661": {
+    "status": "processed",
+    "content_summary": "The website benhvienungbuouthanhhoa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is ...",
+    "content_length": 382,
+    "created_at": "2026-07-08T12:42:40.698035+00:00",
+    "updated_at": "2026-07-08T13:02:27.201400+00:00",
+    "file_path": "benhvienungbuouthanhhoa.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "df16026e7324c6daebe13cdf73cd1b0b",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514925,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783515722,
+      "process_end_time": 1783515747,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-4323f9b4e8a83661-chunk-000"
+    ]
+  },
+  "doc-6fe89a7d8fc8a05e": {
+    "status": "processed",
+    "content_summary": "The website binhminh.kimson.ninhbinh.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical...",
+    "content_length": 482,
+    "created_at": "2026-07-08T12:42:40.698387+00:00",
+    "updated_at": "2026-07-08T13:02:48.863730+00:00",
+    "file_path": "binhminh.kimson.ninhbinh.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "c4d946a2f8022fc360d60852318cc2ce",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514931,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783515729,
+      "process_end_time": 1783515768,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-6fe89a7d8fc8a05e-chunk-000"
+    ]
+  },
+  "doc-a2ab8d14e2d52762": {
+    "status": "processed",
+    "content_summary": "The website benhvienranghammatdn.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is htt...",
+    "content_length": 376,
+    "created_at": "2026-07-08T12:42:40.698043+00:00",
+    "updated_at": "2026-07-08T13:03:03.629487+00:00",
+    "file_path": "benhvienranghammatdn.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "02ec1d44b3de7c7c8516ef4366aadc37",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783514953,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783515749,
+      "process_end_time": 1783515783,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-a2ab8d14e2d52762-chunk-000"
+    ]
+  },
+  "doc-992189ba1c75a864": {
+    "status": "processed",
+    "content_summary": "The website benhvienmyduc.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain is reachable over HTTPS at https://www.benhvienmyduc.com/, but an SSL/TLS c...",
+    "content_length": 504,
+    "created_at": "2026-07-08T12:42:40.698187+00:00",
+    "updated_at": "2026-07-08T13:03:15.803716+00:00",
+    "file_path": "benhvienmyduc.com",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "69163938c341627187d6abd5a6f57f8d",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783515550,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783515756,
+      "process_end_time": 1783515795,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-992189ba1c75a864-chunk-000"
+    ]
+  },
+  "doc-f69f7719252e6f15": {
+    "status": "processed",
+    "content_summary": "The website binhdinhhospital.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://binhdinhhospital.co...",
+    "content_length": 333,
+    "created_at": "2026-07-08T12:42:40.698232+00:00",
+    "updated_at": "2026-07-08T13:03:26.089172+00:00",
+    "file_path": "binhdinhhospital.com.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "75826884821e1ff3136b892a603bc88e",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783515618,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783515772,
+      "process_end_time": 1783515806,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-f69f7719252e6f15-chunk-000"
+    ]
+  },
+  "doc-bba413a8a4c01f02": {
+    "status": "processed",
+    "content_summary": "The website blockchain.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://block...",
+    "content_length": 356,
+    "created_at": "2026-07-08T12:42:40.698178+00:00",
+    "updated_at": "2026-07-08T13:13:37.900966+00:00",
+    "file_path": "blockchain.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "aeba517d2bb13f68de7395cf44b61955",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783515619,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783515786,
+      "process_end_time": 1783516417,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-bba413a8a4c01f02-chunk-000"
+    ]
+  },
+  "doc-e4177f1ff5770559": {
+    "status": "processed",
+    "content_summary": "The website bqldaddcn.tiengiang.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addr...",
+    "content_length": 389,
+    "created_at": "2026-07-08T12:42:40.698194+00:00",
+    "updated_at": "2026-07-08T13:15:38.913606+00:00",
+    "file_path": "bqldaddcn.tiengiang.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "a1a18097c88c7036db97bafb8b335db0",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516506,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516507,
+      "process_end_time": 1783516538,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-e4177f1ff5770559-chunk-000"
+    ]
+  },
+  "doc-d60f966ac82ee55c": {
+    "status": "processed",
+    "content_summary": "The website bqldann.khanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://bqldann.khanhhoa.go...",
+    "content_length": 333,
+    "created_at": "2026-07-08T12:42:40.698270+00:00",
+    "updated_at": "2026-07-08T13:13:52.324879+00:00",
+    "file_path": "bqldann.khanhhoa.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "8507ac3da5049165b53fe0dc97ec52b4",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783515680,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783515808,
+      "process_end_time": 1783516432,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-d60f966ac82ee55c-chunk-000"
+    ]
+  },
+  "doc-491e119c268ecc58": {
+    "status": "processed",
+    "content_summary": "The website benhviendakhoatinhphutho.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is...",
+    "content_length": 384,
+    "created_at": "2026-07-08T12:42:40.698059+00:00",
+    "updated_at": "2026-07-08T13:14:00.488925+00:00",
+    "file_path": "benhviendakhoatinhphutho.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "3567e7947fde7693895e12cdff359ec5",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783515691,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516414,
+      "process_end_time": 1783516440,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-491e119c268ecc58-chunk-000"
+    ]
+  },
+  "doc-fee6f5b1fc23f05f": {
+    "status": "processed",
+    "content_summary": "The website bvdksocson.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://bvdks...",
+    "content_length": 356,
+    "created_at": "2026-07-08T12:42:40.698396+00:00",
+    "updated_at": "2026-07-08T13:14:08.375785+00:00",
+    "file_path": "bvdksocson.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "415e0682ce17003f8988d5c36ed0a0da",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783515722,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516432,
+      "process_end_time": 1783516448,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-fee6f5b1fc23f05f-chunk-000"
+    ]
+  },
+  "doc-356b2dfb5eb3d881": {
+    "status": "processed",
+    "content_summary": "The website benhvienphcnthanhhoa.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is htt...",
+    "content_length": 376,
+    "created_at": "2026-07-08T12:42:40.697960+00:00",
+    "updated_at": "2026-07-08T13:14:28.505017+00:00",
+    "file_path": "benhvienphcnthanhhoa.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "bee7afed597eca790ecbf7e96b525438",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783515729,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516433,
+      "process_end_time": 1783516468,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-356b2dfb5eb3d881-chunk-000"
+    ]
+  },
+  "doc-2b67a75e9a78ae82": {
+    "status": "processed",
+    "content_summary": "The website bvdktinh.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addres...",
+    "content_length": 385,
+    "created_at": "2026-07-08T12:42:40.698421+00:00",
+    "updated_at": "2026-07-08T13:14:29.280675+00:00",
+    "file_path": "bvdktinh.vinhlong.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "6adcf07fa0b14fee5e92101f4f3a3f90",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783515749,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516442,
+      "process_end_time": 1783516469,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-2b67a75e9a78ae82-chunk-000"
+    ]
+  },
+  "doc-aa2537217b70e0bc": {
+    "status": "processed",
+    "content_summary": "The website baotainguyenmoitruong.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is ht...",
+    "content_length": 457,
+    "created_at": "2026-07-08T12:42:40.698074+00:00",
+    "updated_at": "2026-07-08T13:14:55.771674+00:00",
+    "file_path": "baotainguyenmoitruong.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "8429936d45ecf1c8aba099b45dceb249",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783515756,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516451,
+      "process_end_time": 1783516495,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-aa2537217b70e0bc-chunk-000"
+    ]
+  },
+  "doc-a6e7cfa840b81729": {
+    "status": "processed",
+    "content_summary": "The website bqldadd.hanoi.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is...",
+    "content_length": 377,
+    "created_at": "2026-07-08T12:42:40.698155+00:00",
+    "updated_at": "2026-07-08T13:14:46.114500+00:00",
+    "file_path": "bqldadd.hanoi.gov.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "35992ceb63e57fe647c508a08074bf4b",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783515772,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516470,
+      "process_end_time": 1783516486,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-a6e7cfa840b81729-chunk-000"
+    ]
+  },
+  "doc-5a8528b13264b470": {
+    "status": "processed",
+    "content_summary": "The website benhvienthanhoai.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https:/...",
+    "content_length": 368,
+    "created_at": "2026-07-08T12:42:40.697969+00:00",
+    "updated_at": "2026-07-08T13:15:04.423223+00:00",
+    "file_path": "benhvienthanhoai.vn",
+    "track_id": "insert_20260708_194240_b1e02db3",
+    "content_hash": "c0b2ab1b671664c1aff9598362680a46",
+    "metadata": {
+      "parse_start_time": 1783514562,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783515786,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516470,
+      "process_end_time": 1783516504,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-5a8528b13264b470-chunk-000"
+    ]
+  },
+  "doc-d9fe014dcb6d8dce": {
+    "status": "processed",
+    "content_summary": "The website bvyersinnhatrang.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https:/...",
+    "content_length": 368,
+    "created_at": "2026-07-08T13:15:06.167441+00:00",
+    "updated_at": "2026-07-08T13:15:09.876979+00:00",
+    "file_path": "bvyersinnhatrang.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "184f9d1aae67a2a3821829449d1aad9e",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516506,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516506,
+      "process_end_time": 1783516509,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-d9fe014dcb6d8dce-chunk-000"
+    ]
+  },
+  "doc-30f96fde5820e330": {
+    "status": "processed",
+    "content_summary": "The website candientu.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://candie...",
+    "content_length": 354,
+    "created_at": "2026-07-08T13:15:06.167933+00:00",
+    "updated_at": "2026-07-08T13:15:43.014713+00:00",
+    "file_path": "candientu.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "843fb1b38bc0c1fbd4b9e741e6f939a6",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516506,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516511,
+      "process_end_time": 1783516543,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-30f96fde5820e330-chunk-000"
+    ]
+  },
+  "doc-5c2eb54537704402": {
+    "status": "processed",
+    "content_summary": "The website cchc.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is...",
+    "content_length": 377,
+    "created_at": "2026-07-08T13:15:06.168660+00:00",
+    "updated_at": "2026-07-08T13:16:02.164899+00:00",
+    "file_path": "cchc.vinhlong.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "722f1daf985bea2b1a1d6cb4cb92dd43",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516506,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516525,
+      "process_end_time": 1783516562,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-5c2eb54537704402-chunk-000"
+    ]
+  },
+  "doc-b4f8e7c8c6e7e2be": {
+    "status": "processed",
+    "content_summary": "The website bvp.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is ...",
+    "content_length": 375,
+    "created_at": "2026-07-08T13:15:06.167972+00:00",
+    "updated_at": "2026-07-08T13:16:04.195290+00:00",
+    "file_path": "bvp.vinhlong.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "075774cf8ca933b03d84f6444e83744c",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516506,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516541,
+      "process_end_time": 1783516564,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-b4f8e7c8c6e7e2be-chunk-000"
+    ]
+  },
+  "doc-f48bf7d8f868d9fd": {
+    "status": "processed",
+    "content_summary": "The website chukyso.caobang.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address ...",
+    "content_length": 381,
+    "created_at": "2026-07-08T13:15:06.168696+00:00",
+    "updated_at": "2026-07-08T13:16:14.091076+00:00",
+    "file_path": "chukyso.caobang.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "f2de50e71c1ed6a63f8c034e5e20ef0b",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516506,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516544,
+      "process_end_time": 1783516574,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-f48bf7d8f868d9fd-chunk-000"
+    ]
+  },
+  "doc-3ea298795f75f1ad": {
+    "status": "processed",
+    "content_summary": "The website ciscosaigon.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://ciscosaigo...",
+    "content_length": 353,
+    "created_at": "2026-07-08T13:15:06.168790+00:00",
+    "updated_at": "2026-07-08T13:16:36.665985+00:00",
+    "file_path": "ciscosaigon.com",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "a12bd31682c3ab96ea8ef51165966899",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516506,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516564,
+      "process_end_time": 1783516596,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-3ea298795f75f1ad-chunk-000"
+    ]
+  },
+  "doc-db57d265a6bba579": {
+    "status": "processed",
+    "content_summary": "The website cdktcnnt.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https...",
+    "content_length": 366,
+    "created_at": "2026-07-08T13:15:06.168767+00:00",
+    "updated_at": "2026-07-08T13:16:54.756504+00:00",
+    "file_path": "cdktcnnt.edu.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "5bf4c17e6ab9df557b974fcde85897b4",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516506,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516566,
+      "process_end_time": 1783516614,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-db57d265a6bba579-chunk-000"
+    ]
+  },
+  "doc-8d7fb4c996bb1da4": {
+    "status": "processed",
+    "content_summary": "The website chatbinh.kimson.ninhbinh.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical...",
+    "content_length": 482,
+    "created_at": "2026-07-08T13:15:06.168719+00:00",
+    "updated_at": "2026-07-08T13:16:51.588366+00:00",
+    "file_path": "chatbinh.kimson.ninhbinh.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "78a8dfff8995f40878c916aec163b556",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516506,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516577,
+      "process_end_time": 1783516611,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-8d7fb4c996bb1da4-chunk-000"
+    ]
+  },
+  "doc-8792fdaeb7aed1db": {
+    "status": "processed",
+    "content_summary": "The website ccttbvtv.gialai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address ...",
+    "content_length": 381,
+    "created_at": "2026-07-08T13:15:06.168674+00:00",
+    "updated_at": "2026-07-08T13:17:11.621855+00:00",
+    "file_path": "ccttbvtv.gialai.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "9574dba5e6545c0d2d75dd37c6b5de17",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516506,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516599,
+      "process_end_time": 1783516631,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-8792fdaeb7aed1db-chunk-000"
+    ]
+  },
+  "doc-00405cc3faef80b2": {
+    "status": "processed",
+    "content_summary": "The website chupah.gialai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://chupah.gialai.gov.vn/ ...",
+    "content_length": 327,
+    "created_at": "2026-07-08T13:15:06.168866+00:00",
+    "updated_at": "2026-07-08T13:17:04.972157+00:00",
+    "file_path": "chupah.gialai.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "3ab48322a3dc7a2ef9eeedc1445acdf3",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516507,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516613,
+      "process_end_time": 1783516624,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-00405cc3faef80b2-chunk-000"
+    ]
+  },
+  "doc-630ce520141981e6": {
+    "status": "processed",
+    "content_summary": "The website cchc.lamdong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is ...",
+    "content_length": 375,
+    "created_at": "2026-07-08T13:15:06.168616+00:00",
+    "updated_at": "2026-07-08T13:17:34.854146+00:00",
+    "file_path": "cchc.lamdong.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "8c22f2c56c2e71bab335f678c5adb14a",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516511,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516617,
+      "process_end_time": 1783516654,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-630ce520141981e6-chunk-000"
+    ]
+  },
+  "doc-10ec44d5abf9ae1b": {
+    "status": "processed",
+    "content_summary": "The website chuyendoiso.dienbien.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://chuyendoiso.die...",
+    "content_length": 341,
+    "created_at": "2026-07-08T13:15:06.168801+00:00",
+    "updated_at": "2026-07-08T13:17:35.733392+00:00",
+    "file_path": "chuyendoiso.dienbien.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "40e61aafebf2e6c29b35a2a3cf90ead4",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516525,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516627,
+      "process_end_time": 1783516655,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-10ec44d5abf9ae1b-chunk-000"
+    ]
+  },
+  "doc-191774558ba9be5c": {
+    "status": "processed",
+    "content_summary": "The website c1psai-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addres...",
+    "content_length": 386,
+    "created_at": "2026-07-08T13:15:06.167492+00:00",
+    "updated_at": "2026-07-08T13:17:46.274939+00:00",
+    "file_path": "c1psai-nt.khanhhoa.edu.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "93d100d1432a75a8db7536d2f808b816",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516541,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516633,
+      "process_end_time": 1783516666,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-191774558ba9be5c-chunk-000"
+    ]
+  },
+  "doc-79de1908ee0de157": {
+    "status": "processed",
+    "content_summary": "The website cammy.dongnai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is...",
+    "content_length": 377,
+    "created_at": "2026-07-08T13:15:06.167879+00:00",
+    "updated_at": "2026-07-08T13:17:51.848906+00:00",
+    "file_path": "cammy.dongnai.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "294d2f563026dd45a0afbace324ebab2",
+    "metadata": {
+      "parse_start_time": 1783516506,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516544,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516657,
+      "process_end_time": 1783516671,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-79de1908ee0de157-chunk-000"
+    ]
+  },
+  "doc-d1bad96ab56d4125": {
+    "status": "processed",
+    "content_summary": "The website c2vtsau-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addre...",
+    "content_length": 388,
+    "created_at": "2026-07-08T13:15:06.167456+00:00",
+    "updated_at": "2026-07-08T13:18:04.313167+00:00",
+    "file_path": "c2vtsau-nt.khanhhoa.edu.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "022e979eb030dc8a6198327146eac1fe",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516564,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516657,
+      "process_end_time": 1783516684,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-d1bad96ab56d4125-chunk-000"
+    ]
+  },
+  "doc-22cb00df0762d235": {
+    "status": "processed",
+    "content_summary": "The website chuongduong.hanoi.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addres...",
+    "content_length": 385,
+    "created_at": "2026-07-08T13:15:06.168685+00:00",
+    "updated_at": "2026-07-08T13:18:14.094062+00:00",
+    "file_path": "chuongduong.hanoi.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "5f4330ffbb6ddb7b6d1718e079ad23b9",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516566,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516668,
+      "process_end_time": 1783516694,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-22cb00df0762d235-chunk-000"
+    ]
+  },
+  "doc-f8a96672f39cf2e8": {
+    "status": "processed",
+    "content_summary": "The website ccds.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is...",
+    "content_length": 377,
+    "created_at": "2026-07-08T13:15:06.168075+00:00",
+    "updated_at": "2026-07-08T13:18:40.455906+00:00",
+    "file_path": "ccds.vinhlong.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "a02ee9b316fac96ffcfe41529d51f4b6",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516577,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516674,
+      "process_end_time": 1783516720,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-f8a96672f39cf2e8-chunk-000"
+    ]
+  },
+  "doc-100a1342d3bd4a9d": {
+    "status": "processed",
+    "content_summary": "The website brt.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://htv.vn/, wit...",
+    "content_length": 389,
+    "created_at": "2026-07-08T13:15:06.167381+00:00",
+    "updated_at": "2026-07-08T13:18:48.193596+00:00",
+    "file_path": "brt.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "3d4215f519d22f81f017bbc5a9873ee9",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516599,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516687,
+      "process_end_time": 1783516728,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-100a1342d3bd4a9d-chunk-000"
+    ]
+  },
+  "doc-f63cd9962bed1f36": {
+    "status": "processed",
+    "content_summary": "The website cchc.thanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is...",
+    "content_length": 377,
+    "created_at": "2026-07-08T13:15:06.168627+00:00",
+    "updated_at": "2026-07-08T13:19:20.212804+00:00",
+    "file_path": "cchc.thanhhoa.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "e6bee7d39b23fdcf3b0a23f42064b61c",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516613,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516696,
+      "process_end_time": 1783516760,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-f63cd9962bed1f36-chunk-000"
+    ]
+  },
+  "doc-b91e72c760c5786f": {
+    "status": "processed",
+    "content_summary": "The website cchccongan.quangngai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical add...",
+    "content_length": 391,
+    "created_at": "2026-07-08T13:15:06.168054+00:00",
+    "updated_at": "2026-07-08T13:19:11.334161+00:00",
+    "file_path": "cchccongan.quangngai.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "99ae9e50ed6310a62d8f6005d6c21d86",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516617,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516723,
+      "process_end_time": 1783516751,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-b91e72c760c5786f-chunk-000"
+    ]
+  },
+  "doc-9cd17cb3c2f388b2": {
+    "status": "processed",
+    "content_summary": "The website bvtamthan.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addre...",
+    "content_length": 387,
+    "created_at": "2026-07-08T13:15:06.167429+00:00",
+    "updated_at": "2026-07-08T13:19:38.343882+00:00",
+    "file_path": "bvtamthan.vinhlong.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "8dea190e87c37cbf7b4191e97fbd846f",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516627,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516730,
+      "process_end_time": 1783516778,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-9cd17cb3c2f388b2-chunk-000"
+    ]
+  },
+  "doc-b943dcce7bd42db0": {
+    "status": "processed",
+    "content_summary": "The website canloc.hatinh.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is...",
+    "content_length": 377,
+    "created_at": "2026-07-08T13:15:06.167995+00:00",
+    "updated_at": "2026-07-08T13:19:48.771568+00:00",
+    "file_path": "canloc.hatinh.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "c36d77eb7036722e2b4a47b5fb2f5e14",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516633,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516755,
+      "process_end_time": 1783516788,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-b943dcce7bd42db0-chunk-000"
+    ]
+  },
+  "doc-2756082f9efbab94": {
+    "status": "processed",
+    "content_summary": "The website c2cthang-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addr...",
+    "content_length": 390,
+    "created_at": "2026-07-08T13:15:06.168065+00:00",
+    "updated_at": "2026-07-08T13:20:15.764346+00:00",
+    "file_path": "c2cthang-nt.khanhhoa.edu.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "341ea69ca796b026c8cb1a3896c2a1db",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516657,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516762,
+      "process_end_time": 1783516815,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-2756082f9efbab94-chunk-000"
+    ]
+  },
+  "doc-ae532370bc05357a": {
+    "status": "processed",
+    "content_summary": "The website caodangcsnd2.bocongan.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical ad...",
+    "content_length": 393,
+    "created_at": "2026-07-08T13:15:06.168044+00:00",
+    "updated_at": "2026-07-08T13:20:11.165104+00:00",
+    "file_path": "caodangcsnd2.bocongan.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "89d7fa1b58e88798ad8433d976dbd6c6",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516657,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516781,
+      "process_end_time": 1783516811,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-ae532370bc05357a-chunk-000"
+    ]
+  },
+  "doc-522a665cdab02d4d": {
+    "status": "processed",
+    "content_summary": "The website bvnongcong.ytethanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical a...",
+    "content_length": 395,
+    "created_at": "2026-07-08T13:15:06.166786+00:00",
+    "updated_at": "2026-07-08T13:20:36.691697+00:00",
+    "file_path": "bvnongcong.ytethanhhoa.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "114cb7dc2ab0eb4ac6574bd219dbadfd",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516668,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516790,
+      "process_end_time": 1783516836,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-522a665cdab02d4d-chunk-000"
+    ]
+  },
+  "doc-0f187f9429535dad": {
+    "status": "processed",
+    "content_summary": "The website bvydct.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address ...",
+    "content_length": 381,
+    "created_at": "2026-07-08T13:15:06.168022+00:00",
+    "updated_at": "2026-07-08T13:20:31.526427+00:00",
+    "file_path": "bvydct.vinhlong.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "c7f8f1bb94331cfbfa1f037d149daf89",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516674,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516816,
+      "process_end_time": 1783516831,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-0f187f9429535dad-chunk-000"
+    ]
+  },
+  "doc-05d33e390f653109": {
+    "status": "failed",
+    "content_summary": "The website bvqdy.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address i...",
+    "content_length": 379,
+    "created_at": "2026-07-08T13:15:06.167396+00:00",
+    "updated_at": "2026-07-08T13:30:36.595194+00:00",
+    "file_path": "bvqdy.vinhlong.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "076fb6eee4bb1d9238c2b684d29518bd",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516687,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516817,
+      "process_end_time": 1783517436
+    },
+    "error_msg": "C[1/1]: doc-05d33e390f653109-chunk-000: extract LLM func: Worker execution timeout after 600s",
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-05d33e390f653109-chunk-000"
+    ]
+  },
+  "doc-55655bf32b279100": {
+    "status": "processed",
+    "content_summary": "The website bvtamthankontum.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://...",
+    "content_length": 366,
+    "created_at": "2026-07-08T13:15:06.167418+00:00",
+    "updated_at": "2026-07-08T13:30:42.285687+00:00",
+    "file_path": "bvtamthankontum.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "024239d031aac32ad5e63ca41fa2affb",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516696,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516834,
+      "process_end_time": 1783517442,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-55655bf32b279100-chunk-000"
+    ]
+  },
+  "doc-a480c254969fc7e5": {
+    "status": "processed",
+    "content_summary": "The website camkhe.phutho.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is...",
+    "content_length": 520,
+    "created_at": "2026-07-08T13:15:06.168649+00:00",
+    "updated_at": "2026-07-08T13:30:56.421071+00:00",
+    "file_path": "camkhe.phutho.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "4fa0687e78d753c7c3f5dffcda8a9cbe",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516723,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783516839,
+      "process_end_time": 1783517456,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-a480c254969fc7e5-chunk-000"
+    ]
+  },
+  "doc-042bb71ee3061f2d": {
+    "status": "processed",
+    "content_summary": "The website clean24h.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://clean24...",
+    "content_length": 352,
+    "created_at": "2026-07-08T13:15:06.168855+00:00",
+    "updated_at": "2026-07-08T13:31:05.786280+00:00",
+    "file_path": "clean24h.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "9dc5ac813260ba4624c26015a26fe597",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516730,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783517436,
+      "process_end_time": 1783517465,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-042bb71ee3061f2d-chunk-000"
+    ]
+  },
+  "doc-f9b6fda309f940da": {
+    "status": "processed",
+    "content_summary": "The website chuyendoiso.laocai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addre...",
+    "content_length": 387,
+    "created_at": "2026-07-08T13:15:06.168756+00:00",
+    "updated_at": "2026-07-08T13:31:09.585331+00:00",
+    "file_path": "chuyendoiso.laocai.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "0a55e2c1d036d8ddaaee7ac9a0050c2c",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516755,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783517456,
+      "process_end_time": 1783517469,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-f9b6fda309f940da-chunk-000"
+    ]
+  },
+  "doc-c06b3204d80eb3b9": {
+    "status": "processed",
+    "content_summary": "The website c2tqtoan-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addr...",
+    "content_length": 390,
+    "created_at": "2026-07-08T13:15:06.167481+00:00",
+    "updated_at": "2026-07-08T13:31:17.247267+00:00",
+    "file_path": "c2tqtoan-nt.khanhhoa.edu.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "ef62ea2734e4838b5f7bd4ed056bbf4c",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516762,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783517459,
+      "process_end_time": 1783517477,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-c06b3204d80eb3b9-chunk-000"
+    ]
+  },
+  "doc-c8ffffb7de3e38f2": {
+    "status": "processed",
+    "content_summary": "The website c2cbquat-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://c2cbquat-nt.khan...",
+    "content_length": 340,
+    "created_at": "2026-07-08T13:15:06.167922+00:00",
+    "updated_at": "2026-07-08T13:31:27.804045+00:00",
+    "file_path": "c2cbquat-nt.khanhhoa.edu.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "b0cced2fb537109ab69b31d93bc19d5e",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516781,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783517468,
+      "process_end_time": 1783517487,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-c8ffffb7de3e38f2-chunk-000"
+    ]
+  },
+  "doc-3cf16d0e8d0edfa0": {
+    "status": "processed",
+    "content_summary": "The website cangsaky.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is http...",
+    "content_length": 367,
+    "created_at": "2026-07-08T13:15:06.167946+00:00",
+    "updated_at": "2026-07-08T13:31:54.918102+00:00",
+    "file_path": "cangsaky.com.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "d3ee4e1a91975c2bcb3d17182600bad9",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516790,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783517471,
+      "process_end_time": 1783517514,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-3cf16d0e8d0edfa0-chunk-000"
+    ]
+  },
+  "doc-87c267aefb15ff84": {
+    "status": "processed",
+    "content_summary": "The website chuyennhaphuchung.com is a live, active Vietnamese website (commercial domain, top-level domain .com). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://chuy...",
+    "content_length": 365,
+    "created_at": "2026-07-08T13:15:06.168778+00:00",
+    "updated_at": "2026-07-08T13:31:45.851741+00:00",
+    "file_path": "chuyennhaphuchung.com",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "54090a4b4256e94896f45583e00c94dd",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516816,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783517479,
+      "process_end_time": 1783517505,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-87c267aefb15ff84-chunk-000"
+    ]
+  },
+  "doc-0c00c41a65c1048f": {
+    "status": "processed",
+    "content_summary": "The website bvdktinhthanhhoa.com.vn is a live, active Vietnamese website (Vietnamese commercial domain, top-level domain .com.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address...",
+    "content_length": 383,
+    "created_at": "2026-07-08T13:15:06.167408+00:00",
+    "updated_at": "2026-07-08T13:32:03.817388+00:00",
+    "file_path": "bvdktinhthanhhoa.com.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "7904dd0b08b3cee27e8417560ce0e986",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516817,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783517490,
+      "process_end_time": 1783517523,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-0c00c41a65c1048f-chunk-000"
+    ]
+  },
+  "doc-15316b19ac675903": {
+    "status": "processing",
+    "content_summary": "The website canhsatquanlyhanhchinh.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical a...",
+    "content_length": 395,
+    "created_at": "2026-07-08T13:15:06.167909+00:00",
+    "updated_at": "2026-07-08T13:31:47.872290+00:00",
+    "file_path": "canhsatquanlyhanhchinh.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "bf40aa6fa3147eb65bfece2e3aa756b4",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516834,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783517507,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-15316b19ac675903-chunk-000"
+    ]
+  },
+  "doc-a78c02370f70d6d2": {
+    "status": "processing",
+    "content_summary": "The website c1pson-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addres...",
+    "content_length": 386,
+    "created_at": "2026-07-08T13:15:06.168591+00:00",
+    "updated_at": "2026-07-08T13:31:57.322032+00:00",
+    "file_path": "c1pson-nt.khanhhoa.edu.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "9c58e1c5e15e5444c0ec92a94aeed6c7",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783516839,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783517517,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-a78c02370f70d6d2-chunk-000"
+    ]
+  },
+  "doc-97d3addf224ebfab": {
+    "status": "processing",
+    "content_summary": "The website cchc.khanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is...",
+    "content_length": 377,
+    "created_at": "2026-07-08T13:15:06.168708+00:00",
+    "updated_at": "2026-07-08T13:32:06.408652+00:00",
+    "file_path": "cchc.khanhhoa.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "e99a16d7500135c40032b4be96284385",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783517436,
+      "analyzing_stage_skipped": true,
+      "process_start_time": 1783517526,
+      "chunk_method": "legacy_chunking_func",
+      "chunk_opts": "size=1200, split_only=False, overlap=100"
+    },
+    "chunks_count": 1,
+    "chunks_list": [
+      "doc-97d3addf224ebfab-chunk-000"
+    ]
+  },
+  "doc-ce4600e70964ebda": {
+    "status": "analyzing",
+    "content_summary": "The website c1vinhthanh-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical a...",
+    "content_length": 396,
+    "created_at": "2026-07-08T13:15:06.167468+00:00",
+    "updated_at": "2026-07-08T13:30:56.391635+00:00",
+    "file_path": "c1vinhthanh-nt.khanhhoa.edu.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "1c964a6e99d54196189bfccba0b13767",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783517456,
+      "analyzing_stage_skipped": true
+    },
+    "chunks_list": []
+  },
+  "doc-206d1d21fe3d5947": {
+    "status": "analyzing",
+    "content_summary": "The website camgiang.bachthong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://camgiang.bachthon...",
+    "content_length": 337,
+    "created_at": "2026-07-08T13:15:06.167983+00:00",
+    "updated_at": "2026-07-08T13:30:59.028908+00:00",
+    "file_path": "camgiang.bachthong.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "234ea46504eb40720850f73cb01f61a7",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783517459,
+      "analyzing_stage_skipped": true
+    },
+    "chunks_list": []
+  },
+  "doc-39bd717db982b977": {
+    "status": "analyzing",
+    "content_summary": "The website camranh.khanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. Its resolved address after redirects is http://camranh.khanhhoa.go...",
+    "content_length": 333,
+    "created_at": "2026-07-08T13:15:06.168007+00:00",
+    "updated_at": "2026-07-08T13:31:08.112327+00:00",
+    "file_path": "camranh.khanhhoa.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "3607349a70475ad8e402bc24d616c00e",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783517468,
+      "analyzing_stage_skipped": true
+    },
+    "chunks_list": []
+  },
+  "doc-2c4bbd581cceb81b": {
+    "status": "analyzing",
+    "content_summary": "The website casso.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://casso.vn/,...",
+    "content_length": 346,
+    "created_at": "2026-07-08T13:15:06.168033+00:00",
+    "updated_at": "2026-07-08T13:31:11.574570+00:00",
+    "file_path": "casso.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "0353f6f2f347e162a4f3463f0f00d41b",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783517471,
+      "analyzing_stage_skipped": true
+    },
+    "chunks_list": []
+  },
+  "doc-a7ffec8f9fdabcc9": {
+    "status": "analyzing",
+    "content_summary": "The website c1vphuoc1-nt.khanhhoa.edu.vn is a live, active Vietnamese website (Vietnamese education domain, top-level domain .edu.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical add...",
+    "content_length": 392,
+    "created_at": "2026-07-08T13:15:06.167896+00:00",
+    "updated_at": "2026-07-08T13:31:19.439680+00:00",
+    "file_path": "c1vphuoc1-nt.khanhhoa.edu.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "f446bd8f142b6472ca3e9752d2a117ad",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783517479,
+      "analyzing_stage_skipped": true
+    },
+    "chunks_list": []
+  },
+  "doc-8d6755b5fa904189": {
+    "status": "analyzing",
+    "content_summary": "The website cattien.lamdong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address ...",
+    "content_length": 381,
+    "created_at": "2026-07-08T13:15:06.168604+00:00",
+    "updated_at": "2026-07-08T13:31:30.709229+00:00",
+    "file_path": "cattien.lamdong.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "690b2f77afef4b325e1d5a85119d9913",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783517490,
+      "analyzing_stage_skipped": true
+    },
+    "chunks_list": []
+  },
+  "doc-6033f4677c65fba6": {
+    "status": "analyzing",
+    "content_summary": "The website ccatvstp.vinhlong.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addres...",
+    "content_length": 385,
+    "created_at": "2026-07-08T13:15:06.168567+00:00",
+    "updated_at": "2026-07-08T13:31:47.860939+00:00",
+    "file_path": "ccatvstp.vinhlong.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "75b5113c0cf86d6f9ae3bcad876b8fac",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783517507,
+      "analyzing_stage_skipped": true
+    },
+    "chunks_list": []
+  },
+  "doc-99f67d70e98fc226": {
+    "status": "analyzing",
+    "content_summary": "The website chuthapdo.quangngai.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical addr...",
+    "content_length": 389,
+    "created_at": "2026-07-08T13:15:06.168741+00:00",
+    "updated_at": "2026-07-08T13:31:57.316480+00:00",
+    "file_path": "chuthapdo.quangngai.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "9f93ae613b1f089be36699c3d5ee4b02",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783517517,
+      "analyzing_stage_skipped": true
+    },
+    "chunks_list": []
+  },
+  "doc-3848cd8289c68a7d": {
+    "status": "analyzing",
+    "content_summary": "The website checkinangiang.vn is a live, active Vietnamese website (Vietnamese generic domain, top-level domain .vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is https://c...",
+    "content_length": 364,
+    "created_at": "2026-07-08T13:15:06.168730+00:00",
+    "updated_at": "2026-07-08T13:32:06.400761+00:00",
+    "file_path": "checkinangiang.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "71289c0a4dd20b52df2dadbae31e2c3f",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy",
+      "analyzing_start_time": 1783517526,
+      "analyzing_stage_skipped": true
+    },
+    "chunks_list": []
+  },
+  "doc-b2660cab2fc1cce5": {
+    "status": "parsing",
+    "content_summary": "The website camlam.khanhhoa.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address ...",
+    "content_length": 381,
+    "created_at": "2026-07-08T13:15:06.167958+00:00",
+    "updated_at": "2026-07-08T13:15:07.483680+00:00",
+    "file_path": "camlam.khanhhoa.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "adda7f02bd916ef816e1eb0bca640d88",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy"
+    },
+    "chunks_list": []
+  },
+  "doc-226c13482779da7b": {
+    "status": "parsing",
+    "content_summary": "The website cchc.laichau.gov.vn is a live, active Vietnamese website (Vietnamese government domain, top-level domain .gov.vn). It responded successfully with HTTP status code 200. The domain serves its content over HTTPS and its canonical address is ...",
+    "content_length": 375,
+    "created_at": "2026-07-08T13:15:06.168638+00:00",
+    "updated_at": "2026-07-08T13:15:07.483878+00:00",
+    "file_path": "cchc.laichau.gov.vn",
+    "track_id": "insert_20260708_201506_629fb8e5",
+    "content_hash": "470c2a9ad6aa3136e886d44d701fc696",
+    "metadata": {
+      "parse_start_time": 1783516507,
+      "parse_stage_skipped": true,
+      "parse_format": "raw",
+      "parse_engine": "legacy"
+    },
+    "chunks_list": []
+  }
+}
