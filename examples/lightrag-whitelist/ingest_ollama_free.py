@@ -18,7 +18,7 @@ from lightrag.utils import EmbeddingFunc, setup_logger
 from lightrag.kg.shared_storage import initialize_pipeline_status
 
 setup_logger("lightrag", level="INFO")
-WORKING_DIR = "./rag_storage_vn_benign"
+WORKING_DIR = "./rag_storage_whitelist"
 DOCS_FILE   = "lightrag_docs.jsonl"
 OLLAMA_HOST = "http://localhost:11434"
 EMBED_DIM   = 1024   # bge-m3 = 1024 chiều
